@@ -21,6 +21,27 @@ uv run persons.py
 ```
 
 
+## Wiener Oper
+
+Code and data for the [Spielplan der Wiener Oper 1869 bis 1955](https://www.mdw.ac.at/imi/operapolitics/spielplan-wiener-oper/web/) are in `oper/`.
+
+```bash
+uv run oper/crawl.py   # raw HTML to oper/html/ (not in git, skips existing files)
+uv run oper/parse.py   # CSVs to oper/data/, checks year, work and person pages against each other
+uv run oper/check_listevent.py   # opera events in listevent.xml one or two days off the Spielplan
+uv run oper/make_pmb_csv.py      # PMB import plan in oper/data/pmb/
+```
+
+`oper/data/pmb/` has, for persons, works and events: `*_uri.csv` (already in the PMB, add the Spielplan URI), `*_check.csv` (PMB candidates, decide by hand) and `*_new.csv` (to be created), plus `event_persons_new.csv`. New entries refer to PMB ids where known, otherwise to Spielplan ids (`opera:<id>`). Only performances up to March 1945 are included. The URI of an event is its work page plus `#pmb<event id>` (already in the PMB) or `#<performance_id>` (new).
+
+* `works.csv`: works with composers, librettists, genre, languages, premiere; works entered twice on the site are merged (`MERGED_WORKS` in `parse.py`, listed in `merged_work_ids`)
+* `work_titles.csv`: all titles of a work; `source` is `standard`, `performance`, `derived` (split from a title like `Don Juan (Don Giovanni)`), `note` or `comment`
+* `persons.csv`, `work_persons.csv`: persons and their role in a work; `Unbekannt` and `Diverse` are placeholders (`is_placeholder`)
+* `performances.csv`, `performance_persons.csv`: performances and their conductor, director, stage designer
+
+The site has no IDs for performances, `performance_id` is built from date and work. A work listed twice on the same day is a double entry and merged into one row, except for real afternoon and evening performances (`REAL_DOUBLE_PERFORMANCES`, second one with suffix `_2`); performances that did not take place (`REMOVED_PERFORMANCES`), works without performances and persons linked to nothing are left out. The venue is only given in free-text comments, an empty `venue_from_comment` means unknown.
+
+
 ## entrypoints
 
 ### list-view by year

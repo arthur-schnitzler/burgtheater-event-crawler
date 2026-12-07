@@ -21,6 +21,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import pandas as pd
+import requests
 
 HERE = Path(__file__).parent
 ROOT = HERE.parent
@@ -34,7 +35,7 @@ IBSEN = "person__11798"
 # wird (meist die deutsche Fassung); None = in der PMB nicht vorhanden
 WORKS = {
     "8528": "pmb31395",  # A Doll's House – Nora oder ein Puppenheim
-    "8529": None,  # The Burial Mound – Das Hünengrab (Kjæmpehøien)
+    "8529": "pmb630834",  # The Burial Mound – Das Hünengrab (Kjæmpehøien)
     "8532": "pmb164120",  # The Feast at Solhaug – Das Fest auf Solhaug
     "8534": "pmb164133",  # The Vikings at Helgeland – Nordische Heerfahrt
     "8535": "pmb32604",  # The Pretenders – Die Kronprätendenten
@@ -70,6 +71,12 @@ OTHER_PMB = {
     "8548": ["pmb182282"],
     "8551": ["pmb31489"],
 }
+
+# nach dem Export in der PMB angelegt: werden über die TEI-Schnittstelle
+# geladen, solange sie in listbibl.xml / listevent.xml fehlen
+NACHTRAG_WORKS = ["pmb630834"]  # Das Hünengrab
+NACHTRAG_EVENTS = ["pmb630838"]  # Technikeraufführung, Volkstheater 24.2.1900
+PMB_TEI = "https://pmb.acdh.oeaw.ac.at/apis/tei/{kind}/{id}"
 
 # IbsenStage-Venue -> PMB-Ort (nur Wien und die in der PMB vorkommenden Orte)
 VENUES = {
@@ -127,19 +134,40 @@ def dates_from_text(text):
     return found
 
 
+def fetch_tei(kind, pmb_id):
+    """Einzelnes PMB-Objekt als TEI; die Schnittstelle liefert es ohne
+    Namensraum, der wird hier ergänzt."""
+    r = requests.get(PMB_TEI.format(kind=kind, id=pmb_id[3:]), timeout=60)
+    r.raise_for_status()
+    xml = re.sub(r"^\s*<(\w+)", rf'<\1 xmlns="{T[1:-1]}"', r.text, count=1)
+    return ET.fromstring(xml)
+
+
 def read_pmb_works():
     works = {}
-    for b in ET.parse(ROOT / "listbibl.xml").getroot().iter(T + "bibl"):
+    bibls = list(ET.parse(ROOT / "listbibl.xml").getroot().iter(T + "bibl"))
+    known = {"pmb" + b.get(XML_ID).split("__")[1] for b in bibls if b.get(XML_ID)}
+    bibls += [fetch_tei("work", k) for k in NACHTRAG_WORKS if k not in known]
+    for b in bibls:
         if b.get(XML_ID) and any(a.get("key") == IBSEN for a in b.findall(T + "author")):
             works["pmb" + b.get(XML_ID).split("__")[1]] = b.findtext(T + "title").strip()
     return works
 
 
+def pmb_events():
+    seen = set()
+    for _, el in ET.iterparse(ROOT / "listevent.xml"):
+        if el.tag == T + "event":
+            seen.add("pmb" + el.get(XML_ID).split("__")[1])
+            yield el
+    for k in NACHTRAG_EVENTS:
+        if k not in seen:
+            yield fetch_tei("event", k)
+
+
 def read_pmb_events(ibsen_works):
     rows = []
-    for _, el in ET.iterparse(ROOT / "listevent.xml"):
-        if el.tag != T + "event":
-            continue
+    for el in pmb_events():
         keys = [t.get("key") for t in el.iter(T + "title") if t.get("key")]
         hit = [k for k in keys if k in ibsen_works]
         if hit:

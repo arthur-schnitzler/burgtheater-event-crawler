@@ -75,7 +75,11 @@ OTHER_PMB = {
 # nach dem Export in der PMB angelegt: werden über die TEI-Schnittstelle
 # geladen, solange sie in listbibl.xml / listevent.xml fehlen
 NACHTRAG_WORKS = ["pmb630834"]  # Das Hünengrab
-NACHTRAG_EVENTS = ["pmb630838"]  # Technikeraufführung, Volkstheater 24.2.1900
+NACHTRAG_EVENTS = [
+    "pmb630838",  # Das Hünengrab, Technikeraufführung, Volkstheater 24.2.1900
+    "pmb630864",  # Die Stützen der Gesellschaft, Burgtheater 25.11.1894
+    "pmb630868",  # Ein Puppenheim, Burgtheater 23.1.1936
+]
 PMB_TEI = "https://pmb.acdh.oeaw.ac.at/apis/tei/{kind}/{id}"
 
 # IbsenStage-Venue -> PMB-Ort (nur Wien und die in der PMB vorkommenden Orte)

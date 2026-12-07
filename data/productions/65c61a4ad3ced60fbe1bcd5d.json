@@ -1,0 +1,513 @@
+[
+  {
+    "_id": "65c61a4ad3ced60fbe1bcd5d",
+    "uid": "3e3e4f4e-9c80-4c2d-970b-3544ccb8369a",
+    "productionId": "3e3e4f4e-9c80-4c2d-970b-3544ccb8369a",
+    "title": "Ein liebenswürdiger Jüngling",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "5",
+    "date": "1868-04-22T12:00:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Herr Lefrileur",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Lefrileur",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Frau Vermeil",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Christine Tabarry",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Amable de La Raclée",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Valroger",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Girafier",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Flavien",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5cc",
+        "additional": "1832-1872",
+        "firstName": "Ludowika",
+        "lastName": "Benedix",
+        "role": "Jacinthe",
+        "fullName": "Ludowika Benedix"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ba",
+        "additional": "Pseud. f. Marie Gordon",
+        "firstName": "Alexander",
+        "lastName": "Bergen",
+        "fullName": "Alexander Bergen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0296.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-04-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664db322e027ead1c1be15d3",
+    "uid": "6b306e3a-d6d7-464e-95b1-7dfa079418c5",
+    "productionId": "3e3e4f4e-9c80-4c2d-970b-3544ccb8369a",
+    "title": "Ein liebenswürdiger Jüngling",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-04-23T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Herr Lefrileur",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Lefrileur",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Frau Vermeil",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Christine Tabarry",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Amable de La Raclée",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Valroger",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Girafier",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Flavien",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5cc",
+        "additional": "1832-1872",
+        "firstName": "Ludowika",
+        "lastName": "Benedix",
+        "role": "Jacinthe",
+        "fullName": "Ludowika Benedix"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ba",
+        "additional": "Pseud. f. Marie Gordon",
+        "firstName": "Alexander",
+        "lastName": "Bergen",
+        "fullName": "Alexander Bergen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-04-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664dbab0e027ead1c1bebd1d",
+    "uid": "be036e22-ad25-40bd-9895-000f29e38e59",
+    "productionId": "3e3e4f4e-9c80-4c2d-970b-3544ccb8369a",
+    "title": "Ein liebenswürdiger Jüngling",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-05-06T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Herr Lefrileur",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Lefrileur",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Frau Vermeil",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Christine Tabarry",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Amable de La Raclée",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Valroger",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Girafier",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Flavien",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5cc",
+        "additional": "1832-1872",
+        "firstName": "Ludowika",
+        "lastName": "Benedix",
+        "role": "Jacinthe",
+        "fullName": "Ludowika Benedix"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ba",
+        "additional": "Pseud. f. Marie Gordon",
+        "firstName": "Alexander",
+        "lastName": "Bergen",
+        "fullName": "Alexander Bergen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-05-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664dbf4ce027ead1c1bff144",
+    "uid": "08beb63c-7c00-4489-b639-98a26d1cd3cf",
+    "productionId": "3e3e4f4e-9c80-4c2d-970b-3544ccb8369a",
+    "title": "Ein liebenswürdiger Jüngling",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-05-13T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Herr Lefrileur",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Lefrileur",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Frau Vermeil",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Christine Tabarry",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Amable de La Raclée",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Valroger",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Girafier",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Flavien",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5cc",
+        "additional": "1832-1872",
+        "firstName": "Ludowika",
+        "lastName": "Benedix",
+        "role": "Jacinthe",
+        "fullName": "Ludowika Benedix"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ba",
+        "additional": "Pseud. f. Marie Gordon",
+        "firstName": "Alexander",
+        "lastName": "Bergen",
+        "fullName": "Alexander Bergen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-05-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664dc70fe027ead1c1c0a451",
+    "uid": "fb9b2410-1aea-45f1-81e1-31f7dd280213",
+    "productionId": "3e3e4f4e-9c80-4c2d-970b-3544ccb8369a",
+    "title": "Ein liebenswürdiger Jüngling",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-06-05T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Herr Lefrileur",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Lefrileur",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Frau Vermeil",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Christine Tabarry",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Amable de La Raclée",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Valroger",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Girafier",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Flavien",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5cc",
+        "additional": "1832-1872",
+        "firstName": "Ludowika",
+        "lastName": "Benedix",
+        "role": "Jacinthe",
+        "fullName": "Ludowika Benedix"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ba",
+        "additional": "Pseud. f. Marie Gordon",
+        "firstName": "Alexander",
+        "lastName": "Bergen",
+        "fullName": "Alexander Bergen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-06-05.jpeg"
+    ],
+    "comment": ""
+  }
+]

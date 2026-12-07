@@ -1,0 +1,598 @@
+[
+  {
+    "_id": "65c61ba5d3ced60fbe20c498",
+    "uid": "6bbdce47-b54b-40b9-81ed-d021b73a1265",
+    "productionId": "6bbdce47-b54b-40b9-81ed-d021b73a1265",
+    "title": "Die verhängnisvolle Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "5",
+    "date": "1926-04-28T12:00:00.000Z",
+    "season": "1925/1926",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Pleyard",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Coussol",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Claire",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b178",
+        "additional": "1923-1926",
+        "firstName": "Hilde",
+        "lastName": "Wall",
+        "role": "Fanny",
+        "fullName": "Hilde Wall"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Taleuil",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Junger Mensch",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kellner",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Briefträger",
+        "fullName": "Eduard Heller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6c8",
+        "additional": "",
+        "firstName": "Grete",
+        "lastName": "Fantl",
+        "fullName": "Grete Fantl",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62e",
+        "additional": "",
+        "firstName": "Andre",
+        "lastName": "Birabeau",
+        "fullName": "Andre Birabeau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0506.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1926/00000122.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668ea9a96af2b0e29ff345f6",
+    "uid": "b3f4f443-10af-4803-b7a5-c2e9b1842289",
+    "productionId": "6bbdce47-b54b-40b9-81ed-d021b73a1265",
+    "title": "Die verhängnisvolle Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1926-04-30T11:00:00.000Z",
+    "season": "1925/1926",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Pleyard",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Coussol",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Claire",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b178",
+        "additional": "1923-1926",
+        "firstName": "Hilde",
+        "lastName": "Wall",
+        "role": "Fanny",
+        "fullName": "Hilde Wall"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Taleuil",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kellner",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Junger Mensch",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Briefträger",
+        "fullName": "Wilhelm Schmidt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6c8",
+        "additional": "",
+        "firstName": "Grete",
+        "lastName": "Fantl",
+        "fullName": "Grete Fantl",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62e",
+        "additional": "",
+        "firstName": "Andre",
+        "lastName": "Birabeau",
+        "fullName": "Andre Birabeau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1926/00000124.jpg"
+    ],
+    "comment": "Besondere Vorstellung"
+  },
+  {
+    "_id": "668ea9ed6af2b0e29ff34d27",
+    "uid": "97a2482f-a6d5-444c-ba64-94e47307a264",
+    "productionId": "6bbdce47-b54b-40b9-81ed-d021b73a1265",
+    "title": "Die verhängnisvolle Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1926-05-02T11:00:00.000Z",
+    "season": "1925/1926",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Pleyard",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Coussol",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Claire",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b178",
+        "additional": "1923-1926",
+        "firstName": "Hilde",
+        "lastName": "Wall",
+        "role": "Fanny",
+        "fullName": "Hilde Wall"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Taleuil",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kellner",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Junger Mensch",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Briefträger",
+        "fullName": "Eduard Heller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6c8",
+        "additional": "",
+        "firstName": "Grete",
+        "lastName": "Fantl",
+        "fullName": "Grete Fantl",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62e",
+        "additional": "",
+        "firstName": "Andre",
+        "lastName": "Birabeau",
+        "fullName": "Andre Birabeau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1926/00000126.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668eaa6c6af2b0e29ff35a81",
+    "uid": "df62dc76-645d-40b6-9d1b-a8bf4db38b23",
+    "productionId": "6bbdce47-b54b-40b9-81ed-d021b73a1265",
+    "title": "Die verhängnisvolle Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1926-05-04T11:00:00.000Z",
+    "season": "1925/1926",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Jean Pleyard",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Robert Coussol",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Claire, seine Frau",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b178",
+        "additional": "1923-1926",
+        "firstName": "Hilde",
+        "lastName": "Wall",
+        "role": "Fanny le Doublon",
+        "fullName": "Hilde Wall"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Taleuil",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kellner",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Junger Mensch",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Briefträger",
+        "fullName": "Eduard Heller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6c8",
+        "additional": "",
+        "firstName": "Grete",
+        "lastName": "Fantl",
+        "fullName": "Grete Fantl",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62e",
+        "additional": "",
+        "firstName": "Andre",
+        "lastName": "Birabeau",
+        "fullName": "Andre Birabeau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1926/00000128.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668eaa856af2b0e29ff35cda",
+    "uid": "54e4e29a-ec92-48b9-a5ac-a969aa6fe696",
+    "productionId": "6bbdce47-b54b-40b9-81ed-d021b73a1265",
+    "title": "Die verhängnisvolle Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1926-05-05T11:00:00.000Z",
+    "season": "1925/1926",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Jean Pleyard",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Robert Coussol",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Claire, seine Frau",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b178",
+        "additional": "1923-1926",
+        "firstName": "Hilde",
+        "lastName": "Wall",
+        "role": "Fanny le Doublon",
+        "fullName": "Hilde Wall"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Taleuil",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kellner",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Junger Mensch",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Briefträger",
+        "fullName": "Eduard Heller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6c8",
+        "additional": "",
+        "firstName": "Grete",
+        "lastName": "Fantl",
+        "fullName": "Grete Fantl",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62e",
+        "additional": "",
+        "firstName": "Andre",
+        "lastName": "Birabeau",
+        "fullName": "Andre Birabeau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1926/00000129.jpg"
+    ],
+    "comment": ""
+  }
+]

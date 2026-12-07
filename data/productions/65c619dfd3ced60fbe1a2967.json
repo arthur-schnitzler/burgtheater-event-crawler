@@ -1,0 +1,851 @@
+[
+  {
+    "_id": "65c619dfd3ced60fbe1a2967",
+    "uid": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1851-04-02T12:00:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "Catharine",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0239.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-04-02.jpeg"
+    ],
+    "comment": "nach dem Englischen von Grandjean, Moritz Anton"
+  },
+  {
+    "_id": "66311a4debcc6a947c83cac9",
+    "uid": "5a849558-bdb7-4a57-bee2-6ea97c805d18",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-04-03T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "Catharine",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-04-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66310bd6ebcc6a947c8299ce",
+    "uid": "1ebb1d64-c21e-40cd-8761-887db3758efb",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-04-12T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "Catharine",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-04-12.jpeg"
+    ],
+    "comment": "Ort der Handlung: Versailles. Zeit: 1746."
+  },
+  {
+    "_id": "663136a1ebcc6a947c861f9a",
+    "uid": "f523a2d4-3e87-47f5-ad36-72b597fe4454",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-05-27T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Catharine",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-05-27.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-05-27_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6631413febcc6a947c8707e8",
+    "uid": "5f238332-9739-4b29-8339-eacf461c62da",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-08-12T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Catharine",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-08-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663149c8ebcc6a947c87bde7",
+    "uid": "bc4e50ec-caa1-4221-a6f0-d680c099c08d",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-09-06T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Catharine",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-09-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66321c52ebcc6a947c97d2e6",
+    "uid": "1f169b36-06b6-4bc6-813e-1551860b37e4",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-11-27T11:07:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "Catharine",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-11-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66322707ebcc6a947c98adb4",
+    "uid": "5555f096-1ab0-4a88-9ed9-a3ff00b5c3c3",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-12-19T11:07:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "Catharine",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-12-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66366e79f0392a8e792a11ea",
+    "uid": "03645c50-5faa-41d3-a7e1-ba1a7b9bb9b3",
+    "productionId": "3579685e-0e44-459b-93aa-05d7557d6730",
+    "title": "Das Pamphlet",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-03-17T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Graf von Maurepas",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Marquis von Remontado",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Griffet",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Pierre Pica",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Madame Girard",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "Catharine",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa6c",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Just",
+        "role": "Huissier",
+        "fullName": "Wilhelm Just"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-03-17.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-03-17_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

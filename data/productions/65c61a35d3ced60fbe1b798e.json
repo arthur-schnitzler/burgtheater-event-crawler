@@ -1,0 +1,1534 @@
+[
+  {
+    "_id": "65c61a35d3ced60fbe1b798e",
+    "uid": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "15",
+    "date": "1864-01-18T12:00:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Antoinette",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0283.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-01-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664af641e027ead1c184c88c",
+    "uid": "0740c380-06dd-4f9e-8669-737bd70f9fc4",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-01-19T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Antoinette",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-01-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664af83fe027ead1c184f223",
+    "uid": "d387eeb4-bd14-44b1-9f12-a32a75723782",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-01-22T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Antoinette",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-01-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664afaeae027ead1c18528ef",
+    "uid": "0d75fa3b-0546-4211-bd22-f981af0ddefb",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-01-25T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Antoinette",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-01-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664afbc4e027ead1c1853baf",
+    "uid": "9bed586b-687d-4e44-b63e-848c4494fff2",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-01-28T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Antoinette",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-01-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664afdf5e027ead1c1856985",
+    "uid": "4f9dffb5-4026-48ba-93f8-8b50f3ee6adc",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-02-01T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Antoinette",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-02-01.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b471ee027ead1c18b8257",
+    "uid": "45c7d599-5804-43d2-9df9-eb585971b25c",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-10-07T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Antoinette",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-10-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b9a1fe027ead1c192892f",
+    "uid": "11804966-df68-46f9-a29a-81b7e8c36061",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-02-24T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Antoinette",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Hannchen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Hans",
+        "fullName": "August Fricke"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-02-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c81e8e027ead1c1a4fde6",
+    "uid": "5af7caa0-1fec-4544-9ac0-249d08214626",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-06-19T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Christiane",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Antoinette",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Buschmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Hannchen",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Hans",
+        "fullName": "Josef Altmann"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-06-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6653b0224e119021470c4748",
+    "uid": "56460bfe-69c7-4ffc-b24e-21b8deb6a3cc",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1872-09-19T10:55:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Christiane",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Antoinette",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acfe",
+        "additional": "1824-1894",
+        "firstName": "August",
+        "lastName": "Neumann",
+        "role": "Buschmann",
+        "fullName": "August Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Hannchen",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Hans",
+        "fullName": "Josef Lippert"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1872/1872-09-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66543ed84e11902147173e47",
+    "uid": "3087cc55-c828-4cda-a745-859d3795a939",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1872-10-14T10:55:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "August",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Christiane",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Antoinette",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acfe",
+        "additional": "1824-1894",
+        "firstName": "August",
+        "lastName": "Neumann",
+        "role": "Buschmann",
+        "fullName": "August Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Hannchen",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Hans",
+        "fullName": "Josef Lippert"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1872/1872-10-14.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1872/1872-10-14_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655d83c4e119021473919ad",
+    "uid": "3f0e2399-dfd0-45b4-999a-5db4e8248382",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1875-09-06T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "August",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Christiane",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Antoinette",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae68",
+        "additional": "1826-1881",
+        "firstName": "Theodor",
+        "lastName": "Reusche",
+        "role": "Buschmann",
+        "fullName": "Theodor Reusche"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Philipp",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Hannchen",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Hans",
+        "fullName": "Josef Lippert"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1875/1875-09-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665646464e11902147426a27",
+    "uid": "8b34eb18-4eef-4d62-a0ea-345adcb6f699",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-06-28T11:07:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "August, Kammerdiener",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Christiane, Köchin",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Antoinette, Kammerjungfer",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae68",
+        "additional": "1826-1881",
+        "firstName": "Theodor",
+        "lastName": "Reusche",
+        "role": "Buschmann, Kutscher",
+        "fullName": "Theodor Reusche"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Philipp, Reitknecht",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Hannchen, Stubenmädchen",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas, Bäckerjunge",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen, Milchmädchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Hans, Fleischerbursche",
+        "fullName": "Josef Lippert"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-06-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66588e864e1190214770312a",
+    "uid": "33acb950-c1aa-4862-9f05-b145919b82c5",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1878-05-17T10:55:00.000Z",
+    "season": "1877/1878",
+    "cast": [
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "August, Kammerdiener",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Christiane, Köchin",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Antoinette, Kammerjungfer",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae68",
+        "additional": "1826-1881",
+        "firstName": "Theodor",
+        "lastName": "Reusche",
+        "role": "Buschmann, Kutscher",
+        "fullName": "Theodor Reusche"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp, Reitknecht",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Hannchen, Stubenmädchen",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas, Bäckerjunge",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen, Milchmädchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Hans, Fleischerbursche",
+        "fullName": "Josef Lippert"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1878/1878-05-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6658a5d84e119021477222b5",
+    "uid": "c18fb0af-4573-4ab3-ace4-5dc0e4447ab2",
+    "productionId": "e61d80d8-be26-4c95-853b-7da80212f4c9",
+    "title": "Die Dienstboten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1878-09-16T10:55:00.000Z",
+    "season": "1878/1879",
+    "cast": [
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "August, Kammerdiener",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Christiane, Köchin",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Antoinette, Kammerjungfer",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae68",
+        "additional": "1826-1881",
+        "firstName": "Theodor",
+        "lastName": "Reusche",
+        "role": "Buschmann, Kutscher",
+        "fullName": "Theodor Reusche"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Philipp, Reitknecht",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Hannchen, Stubenmädchen",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Andreas, Bäckerjunge",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Gretchen, Milchmädchen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Hans, Fleischerbursche",
+        "fullName": "Josef Lippert"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1878/1878-09-16.jpeg"
+    ],
+    "comment": ""
+  }
+]

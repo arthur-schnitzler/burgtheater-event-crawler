@@ -1,0 +1,5432 @@
+[
+  {
+    "_id": "65c61bc0d3ced60fbe212088",
+    "uid": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Erstaufführung",
+    "count": "19",
+    "date": "1928-05-17T12:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "von dem Knesebeck, Generaladjutant des Königs",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst, sein Sohn",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline, Gneisenaus Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Staatskanzler von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Staatsrat Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann Winter",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein freiwilliger Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Ein Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Ein Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Eine Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Eine Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0520.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917bd36af2b0e29f2d8b0a",
+    "uid": "233adb06-2217-45df-85a7-383825121892",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-05-18T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917bef6af2b0e29f2d8dde",
+    "uid": "cbed1eb9-6d4a-4b61-97ba-8acb3594fcb7",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-05-19T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917c3b6af2b0e29f2d9469",
+    "uid": "ea00c821-702b-4d5e-b68e-f84ac86f8a9f",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-05-20T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917cbe6af2b0e29f2da088",
+    "uid": "140f0b0b-f5e7-4fc7-aadc-673463b01745",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-05-23T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917d766af2b0e29f2db020",
+    "uid": "51a7606d-1474-4226-89b7-bbdd9ba7bfbe",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-05-27T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917e146af2b0e29f2dbc60",
+    "uid": "61645105-2db2-4b40-a410-246e87f86c61",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-05-29T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-29.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917e666af2b0e29f2dc379",
+    "uid": "dd521ce6-09d6-4d5b-ae3d-2f43d9f0be59",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-05-30T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Caroline",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Gefreiter",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-05-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917f076af2b0e29f2dd225",
+    "uid": "dad3907c-ca32-44f7-84a0-b52419a84524",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-04T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917f7f6af2b0e29f2ddbdc",
+    "uid": "3e94b9c6-0843-4099-a718-4d148a050ceb",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-05T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66917fbd6af2b0e29f2de1a5",
+    "uid": "dc14f939-1306-459c-8b8e-0b89b06c4e15",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-07T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669180a56af2b0e29f2df4fd",
+    "uid": "c9304536-ef9d-435f-94d8-63f0d8981cd7",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-10T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669180e56af2b0e29f2dfabd",
+    "uid": "b5d9fc75-b3ad-49e2-9d6b-e7000f5cabfa",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-12T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6691818c6af2b0e29f2e094c",
+    "uid": "08d9b42e-9cb6-431f-adb3-24c2434258a9",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-14T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6691822e6af2b0e29f2e16d6",
+    "uid": "0f308d7d-8b66-455a-9af1-c630f492b858",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-18T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66923e816af2b0e29f3c2d8d",
+    "uid": "5dd35f76-f6f8-4ddd-af88-76e0caf608e3",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-06-30T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Franz II.",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-06-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6692434d6af2b0e29f3c9595",
+    "uid": "c7115359-73d9-43f1-95ab-512b272bb6e0",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-09-15T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Caroline",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-09-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693d9276af2b0e29f5cdc98",
+    "uid": "ecb4f4e8-60cd-49d8-921a-a814a2de0636",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-04-27T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Leutnant",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1929/1929-04-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693d9dc6af2b0e29f5ced54",
+    "uid": "58839914-dddd-4270-b453-a64d1cb73209",
+    "productionId": "a1b3264e-ed0a-4aa9-955c-60841ccd4118",
+    "title": "Neithardt von Gneisenau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-03T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Neithardt von Gneisenau",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Alexander I.",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Franz II.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Friedrich Wilhelm III.",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Von Dem Knesebeck",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Feldmarschall von Kalckreuth",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Feldmarschall von Möllendorf",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "General von Scharnhorst",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Leutnant von Scharnhorst",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "General von Blücher",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "General von Köckeritz",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Generalleutnant von Yorck",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Oberst Müffling",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Major von Clausewitz",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hauptmann von Wallmoden",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Rittmeister von Zastrow",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Hauptmann von Stosch",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Caroline",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Von Hardenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Scharnweber",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Landwehrmann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Ein Leutnant",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Adjutant",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Jäger",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Unteroffizier",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Gefreiter",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Ordonnanz",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Soldat",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Marketenderin",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b713",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Goetz",
+        "fullName": "Wolfgang Goetz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1929/1929-05-03.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,813 @@
+[
+  {
+    "_id": "65c619fcd3ced60fbe1a99c3",
+    "uid": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1854-09-19T12:00:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schliegelius",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Angelika",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Kammerdiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0255.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-09-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a7050f0392a8e797c08fd",
+    "uid": "b197a7ae-96b8-4b6f-94e6-54e168816ebf",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-09-20T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schliegelius",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Angelika",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Kammerdiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-09-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a7567f0392a8e797c718c",
+    "uid": "daec2714-2610-4247-ab7d-43e7cd8750ed",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-09-25T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schliegelius",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Angelika",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Kammerdiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-09-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a8877f0392a8e797df7b3",
+    "uid": "257cae78-f54e-474d-bbe4-4d73039475b4",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-09-28T11:07:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Der Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schliegelius, sein Schwiedervater",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin von Braunthal",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann, Kammerdeputirter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Angelika, seine Frau",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Wilhelm Désiré, Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Kammerdiener des Ministers",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-09-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663bb591f0392a8e7995dc00",
+    "uid": "b14b13d3-d0a7-4dc6-bbc0-cfb4b2fb8f54",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-11-04T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Der Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schliegelius, sein Schwiedervater",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin von Braunthal",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann, Kammerdeputirter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Angelika, seine Frau",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Wilhelm Désiré, Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Kammerdiener des Ministers",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-11-04.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-11-04_00000002.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-11-04_00000003.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b3480f0392a8e798b7ab1",
+    "uid": "6a6b8118-101b-4688-933a-f1e1fef23e18",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-12-29T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schliegelius",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Angelika",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Kammerdiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-12-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66408a89e027ead1c1afd8df",
+    "uid": "5d383b6c-31b3-47e9-86ec-670f35fe9f92",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-10-27T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schliegelius",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a896",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Genée",
+        "role": "Angelika",
+        "fullName": "Ottilie Genée"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Kammerdiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-10-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66447f34e027ead1c100188d",
+    "uid": "dd378124-713f-4bc3-9349-a7e81cb7756a",
+    "productionId": "5fe5e272-45bc-4202-b836-c904d4fcfbca",
+    "title": "Der Salzdirektor",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-12-02T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Minister",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Auguste",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Schliegelius",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Obristin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wankelmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Angelika",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Assessor",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Kammerdiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b845",
+        "additional": "",
+        "firstName": "Gustav zu",
+        "lastName": "Putlitz",
+        "fullName": "Gustav zu Putlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b285",
+        "additional": "",
+        "firstName": "Willibald",
+        "lastName": "Alexis",
+        "fullName": "Willibald Alexis"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-12-02.jpeg"
+    ],
+    "comment": ""
+  }
+]

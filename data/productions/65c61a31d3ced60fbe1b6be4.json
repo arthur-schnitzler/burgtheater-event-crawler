@@ -1,0 +1,692 @@
+[
+  {
+    "_id": "65c61a31d3ced60fbe1b6be4",
+    "uid": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1863-05-13T12:00:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0282.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-05-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649befce027ead1c16c09eb",
+    "uid": "61827125-f9aa-49a2-9452-65cd9cad7bb9",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-05-14T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-05-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649bf95e027ead1c16c17ce",
+    "uid": "d651e2d9-a6bd-45a5-a0ec-72238c6e4d1a",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-05-17T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-05-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649c0b2e027ead1c16c3053",
+    "uid": "3dbfb3da-abdf-4504-9c21-bdafbe9d0752",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-05-20T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-05-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649c1a9e027ead1c16c4795",
+    "uid": "706bcdaf-f5e3-488e-837f-4cebd87b7025",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-05-25T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-05-25.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-05-25_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649c66fe027ead1c16cb3a5",
+    "uid": "1fb1b1e2-0462-4661-9aa9-2008950e27ec",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-06-02T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-06-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649cb2ce027ead1c16d2078",
+    "uid": "4bb411cc-61d5-48d1-9056-c5f0af1e9343",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-06-17T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-06-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649e3fae027ead1c16f2e7e",
+    "uid": "33550def-fc8d-423a-bed3-549ebf35694f",
+    "productionId": "5fe82d09-f7c8-4726-8372-68c00aa51a10",
+    "title": "Die Veilchen (Ebner-Eschenbach)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-06-26T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Graf Andlau",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Franziska",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Gräfin Platen",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Gräfin Neuberg",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin Wolf",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Rath",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6b3",
+        "additional": "",
+        "firstName": "Marie von",
+        "lastName": "Ebner-Eschenbach",
+        "fullName": "Marie von Ebner-Eschenbach"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-06-26.jpeg"
+    ],
+    "comment": ""
+  }
+]

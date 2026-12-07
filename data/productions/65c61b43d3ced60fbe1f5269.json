@@ -1,0 +1,1739 @@
+[
+  {
+    "_id": "65c61b43d3ced60fbe1f5269",
+    "uid": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "17",
+    "date": "1914-12-22T12:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0444.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c6454cd334071f7526a1e",
+    "uid": "2ecdcfd3-d10c-4f67-9d83-267782b4cbc4",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-12-31T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c7898cd334071f753f8b3",
+    "uid": "d236c946-8017-4175-8fbf-5ce876d8f9fe",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-01-12T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Doktor Bruno Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler, Musikschriftsteller",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Heinz Hagedorn, Maler",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Waldemar Scholz, Techniker",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora Lenz",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie Siebert",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni Leitenberger",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth Gerlach",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan, Diener",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-01-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667cf534cd334071f75d7213",
+    "uid": "3f921792-d011-4473-9332-3699698741fe",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-02-14T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Doktor Bruno Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler, Musikschriftsteller",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Heinz Hagedorn, Maler",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Waldemar Scholz, Techniker",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Dora Lenz",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie Siebert",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni Leitenberger",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth Gerlach",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan, Diener",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-02-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d01abcd334071f75e6897",
+    "uid": "24d66c99-5d3c-4f18-ac84-2a0d4572e348",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-05-06T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-05-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d2811cd334071f761c6f9",
+    "uid": "0d262ff1-2bd1-4916-94f5-6ada347a8d42",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-09-30T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-09-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d3ad7cd334071f7638089",
+    "uid": "a8d97ce6-6dfa-4fa8-b6f0-1f8e4b61d482",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-11-30T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-11-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d4f28cd334071f7656cb2",
+    "uid": "606d3e3b-c1ca-4dbd-acf8-9ec71ca3952e",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-02-11T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-02-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d5988cd334071f766834a",
+    "uid": "1756e314-abad-4e10-ba7c-0ee6cb1a6d25",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-05-28T10:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-05-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d651dcd334071f767a702",
+    "uid": "6d0d0586-e996-4978-ac83-00469f4ada20",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-10-08T11:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-10-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d8ba5cd334071f76b0757",
+    "uid": "9275073b-4239-4302-b7ba-bf833f5b28fe",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1917-01-26T11:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1917/1917-01-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667db2fdcd334071f76e42f3",
+    "uid": "c3e16ff2-0495-4eb8-b22c-07ffc9e7c84d",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1917-05-25T10:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1917/1917-05-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c2b26cd334071f74dc800",
+    "uid": "7e79031e-96af-42d1-81cc-0ab141d8ba83",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-06-18T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d067ecd334071f75ece4f",
+    "uid": "e9d0103f-f1cd-458a-b39a-9e5e54762def",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-10-07T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hagedorn",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Scholz",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-10-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d2f19cd334071f762674d",
+    "uid": "11918bb3-1c69-4540-a1ba-c29672c9858f",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-01-12T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Bruno Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler, Musikschriftsteller",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Heinz Hagedorn, Maler",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Waldemar Scholz, Techniker",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora Lenz",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie Siebert",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni Leitenberger",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth Gerlach",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan, Diener",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-01-12.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-01-12_00000002.jpg"
+    ],
+    "comment": "Matinee Märchen (Nachmittags 11 Uhr)\nVortragsordnung\n1. Frau Albach-Retty . . . Brüder Grimm: Der treue Johannes - Die zertanzten Schuhe\n2. Herr Arndt . . . a) Chinesisch: Der herzlose Gatte - b) Melanesisch: Drei\nGeschichten von den Brüdern To Kabinana und To Karwuwu\n3. Frau Senders . . .Strindberg: Jubal ohne Ich - Brüder Grimm: Der Wolf und die\nsieben Geißlein - Läuschen und Flöhehen \n4. Frau Witt . . . Wilde: Der\nselbstsüchtige Riese - Andersen: Der standhafte Zinnsoldat"
+  },
+  {
+    "_id": "667d500acd334071f76582cf",
+    "uid": "5f6b7a04-f2b2-4e7f-bcfe-f10319887e01",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-04-20T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Bruno Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler, Musikschriftsteller",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Heinz Hagedorn, Maler",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Waldemar Scholz, Techniker",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora Lenz",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie Siebert",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni Leitenberger",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth Gerlach",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan, Diener",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-04-20.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-04-20_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667e8af4cd334071f77fca4d",
+    "uid": "9d74d038-2e00-45ec-a5ad-48ffbfbe5f5a",
+    "productionId": "10fa8ec8-96a2-4c35-b025-a2ff8f1eabca",
+    "title": "Jugendfreunde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-06-12T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Dr. Bruno Martens",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Philipp Winkler, Musikschriftsteller",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Heinz Hagedorn, Maler",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Waldemar Scholz, Techniker",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dora Lenz",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Amelie Siebert",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Toni Leitenberger",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lisbeth Gerlach",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Stephan, Diener",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-06-12.jpg"
+    ],
+    "comment": ""
+  }
+]

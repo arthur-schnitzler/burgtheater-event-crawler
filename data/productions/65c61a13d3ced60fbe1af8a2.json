@@ -1,0 +1,379 @@
+[
+  {
+    "_id": "65c61a13d3ced60fbe1af8a2",
+    "uid": "b84e81f4-6976-4890-9cd1-ff624ded4d4b",
+    "productionId": "b84e81f4-6976-4890-9cd1-ff624ded4d4b",
+    "title": "Die Anna-Lise",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "4",
+    "date": "1858-12-14T12:00:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Leopold",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Henriette",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Gottlieb",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Anna-Lise",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Marquis",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Staatsrat",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Georg",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Kammerdiener",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b744",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Hersch",
+        "fullName": "Hermann Hersch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0268.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-12-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675544bcd334071f7bf6615",
+    "uid": "f1205246-75c3-4db6-9da1-4eaccca80acf",
+    "productionId": "b84e81f4-6976-4890-9cd1-ff624ded4d4b",
+    "title": "Die Anna-Lise",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-12-15T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Leopold",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Henriette",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Gottlieb",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Anna-Lise",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Marquis",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Staatsrat",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Georg",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Kammerdiener",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b744",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Hersch",
+        "fullName": "Hermann Hersch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-12-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6644cd3ae027ead1c1062f39",
+    "uid": "c3b20e8e-f922-4a90-9a24-695b028de4a0",
+    "productionId": "b84e81f4-6976-4890-9cd1-ff624ded4d4b",
+    "title": "Die Anna-Lise",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-12-20T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Leopold",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Henriette",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Gottlieb",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Anna-Lise",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Marquis",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Staatsrat",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Georg",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Kammerdiener",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b744",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Hersch",
+        "fullName": "Hermann Hersch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-12-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667554ffcd334071f7bf75cf",
+    "uid": "5000ccc8-ca24-4ad7-a86f-6f9a75b3fb20",
+    "productionId": "b84e81f4-6976-4890-9cd1-ff624ded4d4b",
+    "title": "Die Anna-Lise",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-12-27T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Leopold",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Henriette",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Gottlieb",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Anna-Lise",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Marquis",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Staatsrat",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Georg",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Kammerdiener",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b744",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Hersch",
+        "fullName": "Hermann Hersch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-12-27.jpeg"
+    ],
+    "comment": ""
+  }
+]

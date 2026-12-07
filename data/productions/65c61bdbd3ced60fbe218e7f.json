@@ -1,0 +1,6578 @@
+[
+  {
+    "_id": "65c61bdbd3ced60fbe218e7f",
+    "uid": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "27",
+    "date": "1931-01-10T12:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Ein Radikaler Giessener Burschenschafter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Doktor Siebenpfeiffer",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b221",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Wlasak",
+        "role": "Seidensticker",
+        "fullName": "Hans Wlasak"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Der Frankfurter",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Loyale",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0534.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6696d9c36af2b0e29f9b265e",
+    "uid": "439ee660-e4cd-41ab-ba21-9286b6073215",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-11T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I. von Österreich",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Staatskanzler Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine, seine Tochter",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari, ihre Mutter",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job, ein Jesuit",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat, dirigierender Konferenzminister",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Alfred Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky, Polizeipräsident",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis, Konferenzminister",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston, englischer Premierminister",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Meier Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Meier Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Meier Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Meier Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Meier Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Baronin Gudula von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer, rothschildischer Prokurist",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey, rothschildischer Prokurist",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin, rothschildischer Prokurist",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Ein radikaler Giessener Burschenschafter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Doktor Siebenpfeiffer",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b221",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Wlasak",
+        "role": "Seidensticker, ein Mitglied der \"Amis du peuple\"",
+        "fullName": "Hans Wlasak"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Der Frankfurter",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Loyale",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Ein Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-11.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-11_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669678766af2b0e29f93411a",
+    "uid": "b0cede80-a505-4af5-b63a-abff8778c479",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-14T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Ein Radikaler Giessener Burschenschafter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Doktor Siebenpfeiffer",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024b221",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Wlasak",
+        "role": "Seidensticker",
+        "fullName": "Hans Wlasak"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Der Frankfurter",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Loyale",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66977aa76af2b0e29fa78513",
+    "uid": "025b774f-d0e1-435c-874f-b481b325c739",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-17T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66967d276af2b0e29f93a1d3",
+    "uid": "92182bdf-0290-42c4-aed7-931e957fb296",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-21T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66967e8e6af2b0e29f93bfa3",
+    "uid": "00b18d89-a0d7-47d7-bd46-397954df60cf",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-22T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66977fee6af2b0e29fa80236",
+    "uid": "b8f1f055-c774-43ab-8192-e9029fa149d3",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-25T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-25.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-25_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669686716af2b0e29f946774",
+    "uid": "562029ef-f58f-49e9-9383-fbb31cf8246c",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-29T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-29.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669689cb6af2b0e29f94b209",
+    "uid": "a5ffa876-6ce1-4053-81d9-4ec4c8dfd5f8",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-01-31T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-01-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66968c7a6af2b0e29f94f384",
+    "uid": "55d4b958-6a4c-4d16-b813-b484d6fd088c",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-02-04T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-02-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669770b96af2b0e29fa69e36",
+    "uid": "ebb3ab2e-ab5f-45c6-a93e-5b8a64b7650f",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-02-06T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-02-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6697732e6af2b0e29fa6d707",
+    "uid": "dfa4b492-d8a5-4933-88ca-c6285d3a7245",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-02-11T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-02-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6696ab8f6af2b0e29f978949",
+    "uid": "0e9f1660-29ed-450e-8bdb-da520b46aea7",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-02-19T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-02-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6696ac406af2b0e29f9797c6",
+    "uid": "184e9289-a611-428b-92de-ee86fe55c771",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-02-26T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-02-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6696acb46af2b0e29f97a164",
+    "uid": "1cc3d9b0-1d54-4d4b-a513-545d6abe65fd",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-03-03T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Hofrat Saborsky",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-03-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669780426af2b0e29fa80b3d",
+    "uid": "fa8b3f06-6640-4d00-bfa6-2d09663dcef0",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-03-30T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-03-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6696d1e96af2b0e29f9a7dc4",
+    "uid": "4757da99-f2f5-4229-af3c-ddd87bc13951",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-04-11T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-04-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6696d77a6af2b0e29f9af4ac",
+    "uid": "6e339aeb-1a48-4e64-b65b-fd5390b2f83c",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-04-23T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-04-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6697721f6af2b0e29fa6becc",
+    "uid": "90288830-9368-448a-b634-f9e65797da58",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-05-08T11:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6584482e51cd38b410e8c968",
+        "firstName": "Hanna",
+        "lastName": "Hoessrich (Hössrich)",
+        "additional": "1925-1931",
+        "role": "Prinzessin Leontine",
+        "fullName": "Hanna Hoessrich (Hössrich)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa1a",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Hufnagl",
+        "role": "Leibjäger",
+        "fullName": "Wilhelm Hufnagl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-05-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669797a36af2b0e29faa2e76",
+    "uid": "fdd62231-7790-433b-a5d2-c284584e2ad0",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-09-15T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-09-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6697994c6af2b0e29faa52c3",
+    "uid": "962a825a-e1d6-4175-9e2e-a1a8ca85085c",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-09-19T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-09-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66979b706af2b0e29faa860f",
+    "uid": "464e4ad3-65c0-4730-b9bc-7794a1adfe72",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-09-27T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-09-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66979bf96af2b0e29faa93e1",
+    "uid": "94c2ff1b-b6bd-4ad2-9be7-85b1a42d8355",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-09-28T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Graf Wallis",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Hofrat Saborsky",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-09-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6697affb6af2b0e29fac4a98",
+    "uid": "2dbfc778-468d-486c-8bd9-3ef494ff3b47",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-10-11T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Graf Kolowrat",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Hofrat Saborsky",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-10-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669832926af2b0e29fb7465b",
+    "uid": "45b6a033-2858-454c-9033-b2761bd59619",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-11-13T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I. von Österreich",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Staatskanzler Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine, seine Tochter",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari, ihre Mutter",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job, ein Jesuit",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat, dirigierender Konferenzminister",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Alfred Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Graf Sedlnitzky, Polizeipräsident",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis, Konferenzminister",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston, englischer Premierminister",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Meier Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Meier Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Meier Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Meier Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Meier Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Baronin Gudula von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer, rothschildischer Prokurist",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey, rothschildischer Prokurist",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin, rothschildischer Prokurist",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Hofrat Saborsky",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-11-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e60126af2b0e29f3461cc",
+    "uid": "abb4af0b-acba-48bb-8e61-3ab949e30c48",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1931-12-30T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I. von Österreich",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Staatskanzler Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine, seine Tochter",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari, ihre Mutter",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job, ein Jesuit",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat, dirigierender Konferenzminister",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Alfred Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Graf Sedlnitzky, Polizeipräsident",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis, Konferenzminister",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston, englischer Premierminister",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Meier Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Meier Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Meier Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Meier Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Meier Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Baronin Gudula von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer, rothschildischer Prokurist",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Salicey, rothschildischer Prokurist",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin, rothschildischer Prokurist",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Hofrat Saborsky",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-12-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66982e556af2b0e29fb6ec05",
+    "uid": "83382641-c8cc-4974-835c-6b20906f773e",
+    "productionId": "b2d9e880-b6ca-434f-a34c-978b4d86493e",
+    "title": "Haus Rothschild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-01-22T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Kaiser Franz I.",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Fürst Metternich",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Prinzessin Leontine",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Melanie Zichy-Ferrari",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gräfin Molly Zichy-Ferrari",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Pater Job",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Hofrat Gentz",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Graf Kolowrat",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Fürst Windischgrätz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Graf Sedlnitzky",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Graf Wallis",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Lord Palmerston",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Amschel Baron von Rothschild",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Salomon Baron von Rothschild",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "James Baron von Rothschild",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Nathan Baron von Rothschild",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Carl Baron von Rothschild",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Gudula Baronin von Rothschild",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Geisenheimer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Salicey",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Belin",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Hofrat Saborsky",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Obersthofmeister",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Leibjäger",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b877",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Sassmann",
+        "fullName": "Hans Sassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-01-22.jpg"
+    ],
+    "comment": ""
+  }
+]

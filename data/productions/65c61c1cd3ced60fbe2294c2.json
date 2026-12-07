@@ -1,0 +1,5297 @@
+[
+  {
+    "_id": "65c61c1cd3ced60fbe2294c2",
+    "uid": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "18",
+    "date": "1935-12-07T12:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0575.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0576.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a1fa006af2b0e29f7ea350",
+    "uid": "54efe92f-07a9-48b6-bea6-ed79825d31cb",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-08T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-08.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-08_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a1fe746af2b0e29f7efbb5",
+    "uid": "afcfd785-ac80-4e9e-81e7-cffab4fc414d",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-11T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a200266af2b0e29f7f1f3b",
+    "uid": "25091fe9-74ec-4359-ab08-9e5d15daade6",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-17T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a200fd6af2b0e29f7f3124",
+    "uid": "488ae527-fc66-4e81-85a4-9b796298f62a",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-18T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-18.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-18_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a203b36af2b0e29f7f6f98",
+    "uid": "bddca4ca-d3fa-4ff6-820e-a59fa54a16a4",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-22T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-22.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-22_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a205e86af2b0e29f7fa08f",
+    "uid": "20ed69f9-571e-45ff-b7d0-e089adfbdb06",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-26T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-26.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-26_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a209c26af2b0e29f7ffab1",
+    "uid": "c0ba12b3-cb6f-400a-85eb-1a00cad683f0",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-30T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a20ad86af2b0e29f8016ac",
+    "uid": "6a8366e8-e167-47c9-a618-7cfb6cb114fe",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-02T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a20b1c6af2b0e29f801d7a",
+    "uid": "29cdf8b9-f2ab-4989-b8c2-4d908acf5f95",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-03T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a20fca6af2b0e29f808abd",
+    "uid": "1017936d-94f4-4398-8524-cc61da0e5438",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-07T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pilger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a2124e6af2b0e29f80c7de",
+    "uid": "70ae53cb-633a-4397-b4e9-a99efc716352",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-09T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pilger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a215036af2b0e29f810f2c",
+    "uid": "acdbd80c-ad1e-4052-9f5a-dd1c84e9dc0e",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-13T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pilger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a21bb26af2b0e29f81b9d0",
+    "uid": "835c96c0-1853-4b1c-a2d9-a3c897c4c8f0",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-22T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Markuald von Annweiler",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Bischof von Neapel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Bogen",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pilger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a21e5a6af2b0e29f81fce5",
+    "uid": "adc5e403-6ac9-4814-a54c-d0a3682fcce6",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-26T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markuald von Annweiler",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Bischof von Neapel",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Graf Bogen",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Pilger",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-26.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-26_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a2a6046af2b0e29f8d3cb5",
+    "uid": "ea8b292f-c0a2-4555-bee0-9c9063f07d37",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-02-08T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Konstanze, seine Gemahlin",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Adolf Graf von Dassel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Markuald von Annweiler",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Bischof von Neapel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Bogen",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Diener",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Diener",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pilger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Pilger",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-02-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a2c5366af2b0e29f8fb188",
+    "uid": "e5f14739-0b3a-42f9-81a1-7cf2404d2ff0",
+    "productionId": "0881892e-5d4f-4d41-abfd-566cc9a472a4",
+    "title": "Der sechste Heinrich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-04-05T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Erzbischof Alfonso Airolo von Eraclia",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Eine Stimme",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "König Heinrich, nachmaliger Kaiser Heinrich VI.",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Konstanze, Gemahlin König Heinrichs",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7fe",
+        "additional": "",
+        "firstName": "Evelyn",
+        "lastName": "Flassig",
+        "role": "König Friedrich, Sohn Kaiser Heinrichs, nachmaliger Kaiser Friedrich II.",
+        "fullName": "Evelyn Flassig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Kardinal Lothar Conti, nachmaliger Papst Innozenz III.",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Herzog Heinrich der Löwe von Braunschweig",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Heinrich von Braunschweig, dessen Sohn",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Graf Adolf von Dassel, Kanzler des Reichs",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Erzbischof Philipp von Köln",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Reichsmarschall Testa",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Markuald von Annweiler, Statthalter in Messina",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "König Tancred von Sizilien",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Wilhelm, sein minderjähriger Sohn, nachmaliger König",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof Walter von Palermo",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Kanzler Matthäus von Palermo",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Graf von Celano",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Bischof von Neapel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof von Salerno",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Margaritone, Befehlshaber der sizilianischen Flotte",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00e",
+        "additional": "Lore",
+        "firstName": "Eleonore",
+        "lastName": "Solvis",
+        "role": "Herzogin von Spoleto",
+        "fullName": "Eleonore Solvis"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Bogen",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Ein Prälat im Lateran",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Der Kastellan des Schlosses zu Braunschweig",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Der Kastellan des Schlosses Kalatabellota",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Hauptmann der Palastwache in Augsburg",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "1. Diener im Schloss zu Braunschweig",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "2. Diener im Schloss zu Braunschweig",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "1. Pilger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "2. Pilger",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Kämmerer des Kaisers",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Kämmerer im Lateran",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ae8d",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Rosenthal",
+        "fullName": "Friedrich Rosenthal",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b916",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Wenter",
+        "fullName": "Josef Wenter"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-04-05.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-04-05_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

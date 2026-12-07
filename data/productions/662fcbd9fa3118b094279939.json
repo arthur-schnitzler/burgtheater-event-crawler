@@ -1,0 +1,4712 @@
+[
+  {
+    "_id": "65c619c0d3ced60fbe19b180",
+    "uid": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "48",
+    "date": "1847-04-14T12:00:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Ernst",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0219.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-04-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a30488325f47547aacdfc",
+    "uid": "5e023eb1-20c3-4a8e-9743-c804bee84375",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-04-15T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Ernst",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-04-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a32858325f47547aed242",
+    "uid": "d45bae1d-9435-4c14-b5c5-c50505b887d9",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-04-17T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Ernst",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-04-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a37b28325f47547b8268e",
+    "uid": "8084744a-88dc-42f3-b6b1-80fee52720b0",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-04-20T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Ernst",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-04-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a42de8325f47547d07ad6",
+    "uid": "3b8f96e0-627a-4981-84f1-a122c101093d",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-04-25T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Ernst",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-04-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a8cd88325f47547608969",
+    "uid": "3858f8b0-ddce-4b61-9fbf-473f940fafb1",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-05-13T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Ernst",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-05-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a91b98325f47547686f19",
+    "uid": "507f093a-57cb-4a31-b389-9727632e3068",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-05-27T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Ernst",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-05-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a9fd68325f475477f8347",
+    "uid": "1fadbdc6-9811-45b7-bb00-00b03945b433",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-06-29T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Wilhelm",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-06-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662ab2c68325f475479e752e",
+    "uid": "8e6f3f7b-0a4f-4e60-99d4-f8fdf7f3d4c9",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-09-11T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, verehel. Koberwein",
+        "firstName": "Auguste",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Auguste Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-09-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662ab4548325f47547a105fd",
+    "uid": "9ffdd9d3-65e7-40a5-8d76-c3d5ec8dfc78",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Schönbrunner Schlosstheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-09-16T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, verehel. Koberwein",
+        "firstName": "Auguste",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Auguste Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-09-16.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-09-16_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662ad4e28325f47547d44573",
+    "uid": "fed7429e-ea45-4a66-8cbb-8bc6da48de9c",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-09-29T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, verehel. Koberwein",
+        "firstName": "Auguste",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Auguste Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-09-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662b588d8325f47547bc8ba7",
+    "uid": "6a0b3645-6388-45ff-b583-f3fc30950bb0",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-10-21T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-10-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662bcc5d8325f47547a8ab99",
+    "uid": "244b7cc6-869b-463a-91d6-6a4df0a2d43e",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-11-16T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-11-16.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-11-16_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662b9dd28325f475474e2f55",
+    "uid": "7dc5f154-6918-4e73-80f7-257f0a84d635",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-12-01T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-12-01.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6626b6bf8325f47547d11f6c",
+    "uid": "32d93ab4-6cd6-45d1-85bb-3500b061993e",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-01-13T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise, Haushälterin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Ein Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-01-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662bf5828325f47547ecc404",
+    "uid": "b39625ef-3e80-4c69-8f3c-9b6d92a0061e",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-02-14T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b079",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Strampfer",
+        "role": "Ernst",
+        "fullName": "Friedrich Strampfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise, Haushälterin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Ein Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-02-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662c8f1e8325f47547d74e66",
+    "uid": "6cc1da8b-a08b-47e6-9da1-664a755c1beb",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-06-03T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6fb",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Deetz",
+        "role": "Ernst",
+        "fullName": "Arthur Deetz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Pauline",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise, Haushälterin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Ein Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-06-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662c95028325f47547dfdc9c",
+    "uid": "9de35f0e-f439-4262-b826-609047608f29",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-06-24T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6fb",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Deetz",
+        "role": "Ernst",
+        "fullName": "Arthur Deetz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Pauline",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise, Haushälterin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Ein Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-06-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662ca2748325f47547f4630e",
+    "uid": "f2caa40b-4d5f-4f34-95c2-9795c5e92a08",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-07-31T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6fb",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Deetz",
+        "role": "Ernst",
+        "fullName": "Arthur Deetz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Pauline",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise, Haushälterin",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Ein Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-07-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662cd56c8325f4754741cae0",
+    "uid": "8e74afb2-ca2d-4e2a-85e0-460118a8bf83",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-10-04T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6fb",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Deetz",
+        "role": "Ernst",
+        "fullName": "Arthur Deetz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Pauline",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-10-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662cf1de8325f475476e0afa",
+    "uid": "1f25931f-81cf-42bd-b1b5-de34ab258939",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-12-16T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b21a",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Witthoff",
+        "role": "Ernst",
+        "fullName": "Heinrich Witthoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Pauline",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-12-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662d456f8325f47547ed4b25",
+    "uid": "ef3d9450-ebc7-4c64-8394-b1a75f29a549",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-03-13T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab0f",
+        "additional": "1782-1854",
+        "firstName": "Maximilian",
+        "lastName": "Korn",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Maximilian Korn"
+      },
+      {
+        "_id": "6504166ba47588ad6024b21a",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Witthoff",
+        "role": "Ernst",
+        "fullName": "Heinrich Witthoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f1",
+        "additional": "verehel. Arnsburg",
+        "firstName": "Marie",
+        "lastName": "Fichtner",
+        "role": "Pauline",
+        "fullName": "Marie Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-03-13.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-03-13_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662e52be8325f4754780dd0d",
+    "uid": "08dc5f48-d09c-49d2-b430-7c0b2adef8d9",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-08-06T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afa0",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Schulz",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "August Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a732",
+        "additional": "1826-1908",
+        "firstName": "Eduard",
+        "lastName": "Dorn",
+        "role": "Ernst",
+        "fullName": "Eduard Dorn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f1",
+        "additional": "verehel. Arnsburg",
+        "firstName": "Marie",
+        "lastName": "Fichtner",
+        "role": "Pauline",
+        "fullName": "Marie Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-08-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662e8a658325f47547d75a0b",
+    "uid": "39ec5696-c4ef-485c-8a32-a2331815d83e",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-08-26T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afa0",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Schulz",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "August Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a732",
+        "additional": "1826-1908",
+        "firstName": "Eduard",
+        "lastName": "Dorn",
+        "role": "Ernst",
+        "fullName": "Eduard Dorn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f1",
+        "additional": "verehel. Arnsburg",
+        "firstName": "Marie",
+        "lastName": "Fichtner",
+        "role": "Pauline",
+        "fullName": "Marie Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-08-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662f93f5fa3118b09423059e",
+    "uid": "6aaabfe6-5734-4d29-b47d-bde26bb6a069",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-12-07T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afa0",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Schulz",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "August Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f1",
+        "additional": "verehel. Arnsburg",
+        "firstName": "Marie",
+        "lastName": "Fichtner",
+        "role": "Pauline",
+        "fullName": "Marie Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-12-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662fa122fa3118b0942424f5",
+    "uid": "1be7de6b-8df3-4061-82bc-6286b70d3c51",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-12-31T11:07:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afa0",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Schulz",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "August Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f1",
+        "additional": "verehel. Arnsburg",
+        "firstName": "Marie",
+        "lastName": "Fichtner",
+        "role": "Pauline",
+        "fullName": "Marie Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-12-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662fcbd9fa3118b094279939",
+    "uid": "78aeefb3-304c-4941-ade9-a87867006c74",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-06-01T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afa0",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Schulz",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "August Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f1",
+        "additional": "verehel. Arnsburg",
+        "firstName": "Marie",
+        "lastName": "Fichtner",
+        "role": "Pauline",
+        "fullName": "Marie Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-06-01.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66307dd8fa3118b094354e92",
+    "uid": "be0617d8-3352-4530-ad97-9f8d2c77e802",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-08-13T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afa0",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Schulz",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "August Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-08-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6630aba6fa3118b094390573",
+    "uid": "1f8f7747-6da6-4f8b-b55b-4bed83a3e5d5",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-11-06T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afa0",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Schulz",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "August Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6630aa21fddd7a426cb108af",
+        "firstName": "Herr",
+        "lastName": "Grauert",
+        "additional": "vom ständischen Theater in Prag",
+        "role": "Siegel",
+        "fullName": "Herr Grauert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a725",
+        "additional": "1799-1872",
+        "firstName": "Carl",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Carl Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-11-06.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-11-06_00000002.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-11-06_00000003.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6630ab72fa3118b0943900de",
+    "uid": "de63ecc6-8e34-4b39-9f5c-b3e20539bc17",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-11-09T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Wilhelm",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6630aa21fddd7a426cb108af",
+        "firstName": "Herr",
+        "lastName": "Grauert",
+        "additional": "vom ständischen Theater in Prag",
+        "role": "Siegel",
+        "fullName": "Herr Grauert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Buchheim",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-11-09.jpeg"
+    ],
+    "comment": "Herr Grauert, vom ständischen Theater in Prag, in den beiden obenangezeigten Rollen zum Letzten Male als Gast."
+  },
+  {
+    "_id": "66328894f0392a8e79dbcff3",
+    "uid": "107581d2-2d4d-46ea-9399-d91623347501",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-04-14T11:07:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Wilhelm",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "655132010080658502b5b894",
+        "firstName": "Carl",
+        "lastName": "Holm",
+        "additional": "(eigtl. Sonntag)",
+        "role": "Buchheim",
+        "fullName": "Carl Holm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-14.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-14_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6632994ff0392a8e79dd3963",
+    "uid": "07d137d8-ab8a-4abd-b2d5-d84c5bcc0e80",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-08-07T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Pauline",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Wilhelm",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Buchheim",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Louise",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-08-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663bbfe0f0392a8e7996bc89",
+    "uid": "1ea3ec9b-6651-464f-af5d-6213bcb8c13e",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-04-27T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Pauline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Wilhelm",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Buchheim",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Louise",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-04-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640c628e027ead1c1b48b99",
+    "uid": "5892035f-ebeb-40cd-9e54-07baef4e35d3",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-12-05T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Pauline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Wilhelm",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Buchheim",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Louise",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-12-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664200dfe027ead1c1cd76b2",
+    "uid": "ca30bf22-d5b4-4fee-9fe8-9b488e2e68da",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-06-29T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Pauline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Wilhelm",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Buchheim",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Louise",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-06-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6643577ae027ead1c1e8ae61",
+    "uid": "21d11394-838f-4288-8a5a-4399eb7f80c6",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-05-26T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Pauline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Wilhelm",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Louise",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-05-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6644ecaae027ead1c108be23",
+    "uid": "5759800d-2cb9-425a-ac37-335c0004b3f9",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-02-24T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Pauline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Wilhelm",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Louise",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-02-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66487c73e027ead1c152014d",
+    "uid": "1597deba-2fc7-4078-80bd-fec1fdd16063",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-11-16T11:07:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Pauline",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Louise",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-11-16.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-11-16_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66488be4e027ead1c1535c9d",
+    "uid": "85fa5e2e-6540-4785-871b-12a3b3bfdbb2",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1862-01-07T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Pauline",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Louise",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1862/1862-01-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b44aee027ead1c18b4bb8",
+    "uid": "3a462db9-1da7-4caa-a676-517037d83211",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-09-28T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Pauline",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Louise",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Bedienter",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-09-28.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-09-28_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c86e3e027ead1c1a56f25",
+    "uid": "7be89604-7062-4fbf-bdcf-1bddaa1c63c5",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-10-05T11:07:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ernst, sein Kind",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Pauline, sein Kind",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Louise, Haushälterin",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-10-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664d2cf8e027ead1c1b36fa6",
+    "uid": "2c3e93f1-dc59-41d5-b2c8-2cfe34e8b04f",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1867-05-16T11:07:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ernst, sein Kind",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Pauline, sein Kind",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "664d2cc82ab4d9095fc3cb17",
+        "firstName": "Herr",
+        "lastName": "Martinius",
+        "additional": "Gast",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Herr Martinius"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1867/1867-05-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664dce16e027ead1c1c13be9",
+    "uid": "b81aeafc-0bfe-4567-bc30-1b8565df3fc7",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-06-23T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein Grosshändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ernst, sein Kind",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Pauline, sein Kind",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-06-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664e5977e027ead1c1cc942b",
+    "uid": "9c48aa57-641b-44e4-8776-d946c28e48ce",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-08-20T11:07:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein reicher Großhändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ernst, sein Kind",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Pauline, sein Kind",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-08-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f58e1e027ead1c1e133cb",
+    "uid": "98422a1c-8b26-40c5-b4a2-f86e72df97cd",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-12-17T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein reicher Großhändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ernst, sein Kind",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Pauline, sein Kind",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-12-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f3222e027ead1c1ddec6c",
+    "uid": "31f69e41-c35e-4dff-bd0a-9e49b0381b95",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1869-05-31T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein reicher Großhändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Ernst, sein Kind",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b003",
+        "additional": "Gast aus Krefeld",
+        "firstName": "Fräulein",
+        "lastName": "Singer",
+        "role": "Pauline, sein Kind",
+        "fullName": "Fräulein Singer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-05-31.jpeg"
+    ],
+    "comment": "Frln Singer, vom Stadttheater in Krefeld, \"Pauline\", als Gast."
+  },
+  {
+    "_id": "664f85bfe027ead1c1e4f989",
+    "uid": "ab1926e0-eb06-4b9d-890f-100699c6d65a",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1869-08-17T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein reicher Großhändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Ernst, sein Kind",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac60",
+        "additional": "geb. Röckel",
+        "firstName": "Louisabeth",
+        "lastName": "Mathes",
+        "role": "Pauline, sein Kind",
+        "fullName": "Louisabeth Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-08-17.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-08-17_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6650ca294e11902147d2253b",
+    "uid": "23a050fe-01ab-4559-be89-f244af1c01f8",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1870-06-04T10:55:00.000Z",
+    "season": "1869/1870",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein reicher Großhändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aefb",
+        "additional": "",
+        "firstName": "Jocza",
+        "lastName": "Savits",
+        "role": "Ernst, sein Kind",
+        "fullName": "Jocza Savits"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac60",
+        "additional": "geb. Röckel",
+        "firstName": "Louisabeth",
+        "lastName": "Mathes",
+        "role": "Pauline, sein Kind",
+        "fullName": "Louisabeth Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1870/1870-06-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6651e33a4e11902147e7ec03",
+    "uid": "3a97f8ba-10e9-435d-8da0-b06431276eda",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1871-02-17T10:55:00.000Z",
+    "season": "1870/1871",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein reicher Großhändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Ernst, sein Kind",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac60",
+        "additional": "geb. Röckel",
+        "firstName": "Louisabeth",
+        "lastName": "Mathes",
+        "role": "Pauline, sein Kind",
+        "fullName": "Louisabeth Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad31",
+        "additional": "1840-1903",
+        "firstName": "Marie",
+        "lastName": "Norneck (Nornek)",
+        "role": "Louise, Haushälterin",
+        "fullName": "Marie Norneck (Nornek)"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1871/1871-02-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655cb5a4e119021473802f3",
+    "uid": "a03232a4-545a-4eea-9ab5-b05d972a46bc",
+    "productionId": "2e2331aa-a5a6-4e00-9d9f-47ac07964d6f",
+    "title": "Der Vetter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1875-08-19T10:55:00.000Z",
+    "season": "1874/1875",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Gärtner, ein reicher Großhändler",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Ernst, sein Kind",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Pauline, sein Kind",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Wilhelm, sein Kind",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae68",
+        "additional": "1826-1881",
+        "firstName": "Theodor",
+        "lastName": "Reusche",
+        "role": "Siegel, Gärtners Vetter",
+        "fullName": "Theodor Reusche"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Buchheim, ein junger Kaufmann",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024b045",
+        "additional": "",
+        "firstName": "Hedwig",
+        "lastName": "Stein",
+        "role": "Louise, Haushälterin",
+        "fullName": "Hedwig Stein"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1875/1875-08-19.jpeg"
+    ],
+    "comment": ""
+  }
+]

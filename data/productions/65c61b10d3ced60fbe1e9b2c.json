@@ -1,0 +1,827 @@
+[
+  {
+    "_id": "65c61b10d3ced60fbe1e9b2c",
+    "uid": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1906-02-18T12:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0413.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-02-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66756460cd334071f7c0c546",
+    "uid": "3c87c064-23ce-4e2d-8d71-6ec420b3a9da",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-02-19T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-02-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66757c92cd334071f7c303b2",
+    "uid": "430ce0e3-89fd-4ef8-8345-f5c4c44c939d",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-02-21T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-02-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66757ca8cd334071f7c305ef",
+    "uid": "874e3fa3-4ec9-46e2-8be3-975f259b9415",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-02-24T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-02-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66757dd2cd334071f7c320db",
+    "uid": "1763b8be-c53d-444a-b483-dc65047b1a04",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-03-02T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-03-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66757e7ccd334071f7c33032",
+    "uid": "c6c934ac-69bd-4113-8478-47546a1e1ed6",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-03-08T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-03-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66757f4fcd334071f7c34433",
+    "uid": "5fb2ea80-25af-474a-b16d-993376f244c3",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-03-15T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-03-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66756a21cd334071f7c14a05",
+    "uid": "56fc15ba-0434-49c6-9168-d6f520a9a7a7",
+    "productionId": "17c1c723-5df1-4d3e-9464-5c124071445d",
+    "title": "Die Schuldigen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-04-18T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Prof. Georg Langendorf",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Angela, seine zweite Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herbert, sein Sohn aus erster Ehe",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Guido V. Hochwalden, Leutnant",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Hugo Weber",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Paula, seine Tochter",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Martin, bei Professor Langendorf",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Emma, bei Professor Langendorf",
+        "fullName": "Auguste Wittels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5a0",
+        "additional": "",
+        "firstName": "Friedrich Gustav",
+        "lastName": "Triesch",
+        "fullName": "Friedrich Gustav Triesch"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-04-18.jpg"
+    ],
+    "comment": ""
+  }
+]

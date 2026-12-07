@@ -1,0 +1,81 @@
+[
+  {
+    "_id": "65c61b67d3ced60fbe1fd5ac",
+    "uid": "f2f26c8a-6248-4842-b8d9-1bfb3135e3a6",
+    "productionId": "f2f26c8a-6248-4842-b8d9-1bfb3135e3a6",
+    "title": "Meister Pathelin",
+    "subtitle": "",
+    "location": "Schönbrunner Schlosstheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "4",
+    "date": "1920-10-03T12:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Pathelin",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Guillemette",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joceaume",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Aignelet",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Richter",
+        "fullName": "Karl Zeska"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0468.jpg"
+    ],
+    "comment": "Nach dem Altfranzösischen."
+  }
+]

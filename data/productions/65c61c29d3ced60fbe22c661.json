@@ -1,0 +1,446 @@
+[
+  {
+    "_id": "65c61c29d3ced60fbe22c661",
+    "uid": "d5b4a947-5e5b-4b5c-ae1f-c1a23200e949",
+    "productionId": "d5b4a947-5e5b-4b5c-ae1f-c1a23200e949",
+    "title": "Das Spiel von den vier Rittern und der Jungfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1936-06-26T12:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Konrad von Maissau",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Bruder Hermann",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Bruder Berthold",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Bruder Ludger",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Maria",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Die Jungfrau",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Grelle Stimme",
+        "fullName": "Helmuth Krauss"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "65b66ede4cfe3785584c7631",
+        "firstName": "Hans",
+        "lastName": "Nüchtern",
+        "additional": "",
+        "fullName": "Hans Nüchtern"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0580.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a3ae726af2b0e29fa1ebc5",
+    "uid": "abf31d92-007a-498f-8a93-1d7c88ebf894",
+    "productionId": "d5b4a947-5e5b-4b5c-ae1f-c1a23200e949",
+    "title": "Das Spiel von den vier Rittern und der Jungfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-27T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Konrad von Maissau",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Bruder Hermann",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Bruder Berthold",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Bruder Ludger",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Maria",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Die Jungfrau",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Grelle Stimme",
+        "fullName": "Helmuth Krauss"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "65b66ede4cfe3785584c7631",
+        "firstName": "Hans",
+        "lastName": "Nüchtern",
+        "additional": "",
+        "fullName": "Hans Nüchtern"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a38e3f6af2b0e29f9f4d0a",
+    "uid": "38690efc-e2fb-4de5-b0f4-c2080ee67972",
+    "productionId": "d5b4a947-5e5b-4b5c-ae1f-c1a23200e949",
+    "title": "Das Spiel von den vier Rittern und der Jungfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-29T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Konrad von Maissau",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Bruder Hermann",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Bruder Berthold",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Bruder Ludger",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Maria",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Die Jungfrau",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Grelle Stimme",
+        "fullName": "Helmuth Krauss"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "65b66ede4cfe3785584c7631",
+        "firstName": "Hans",
+        "lastName": "Nüchtern",
+        "additional": "",
+        "fullName": "Hans Nüchtern"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-29.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a392df6af2b0e29f9fb69b",
+    "uid": "b3e2586f-72ff-4512-ae7d-c99e250472b7",
+    "productionId": "d5b4a947-5e5b-4b5c-ae1f-c1a23200e949",
+    "title": "Das Spiel von den vier Rittern und der Jungfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-09-14T11:00:00.000Z",
+    "season": "1936/1937",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Konrad von Maissau",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Bruder Hermann",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Bruder Berthold",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Bruder Ludger",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Maria",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Die Jungfrau",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Grelle Stimme",
+        "fullName": "Helmuth Krauss"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "65b66ede4cfe3785584c7631",
+        "firstName": "Hans",
+        "lastName": "Nüchtern",
+        "additional": "",
+        "fullName": "Hans Nüchtern"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-09-14.jpg"
+    ],
+    "comment": ""
+  }
+]

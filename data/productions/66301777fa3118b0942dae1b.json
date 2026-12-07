@@ -1,0 +1,3111 @@
+[
+  {
+    "_id": "65c6190bd3ced60fbe16f2e1",
+    "uid": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "33",
+    "date": "1820-11-06T12:00:00.000Z",
+    "season": "1820/1821",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aacf",
+        "additional": "1762-1824",
+        "firstName": "Philipp Friedrich",
+        "lastName": "Klingmann",
+        "role": "Rector",
+        "fullName": "Philipp Friedrich Klingmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0138.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1820/1820-11-06.jpeg"
+    ],
+    "comment": "nach Goethes \"Epos\""
+  },
+  {
+    "_id": "66069372f6f73fca43298ef9",
+    "uid": "75ad8b65-4400-4cf2-b8b6-6b5067e54ba4",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1820-11-07T10:55:00.000Z",
+    "season": "1820/1821",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aacf",
+        "additional": "1762-1824",
+        "firstName": "Philipp Friedrich",
+        "lastName": "Klingmann",
+        "role": "Rector",
+        "fullName": "Philipp Friedrich Klingmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1820/1820-11-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66069399f6f73fca4329d509",
+    "uid": "abf5675b-1938-490f-81e0-3b35f4f48539",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1820-11-09T10:55:00.000Z",
+    "season": "1820/1821",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aacf",
+        "additional": "1762-1824",
+        "firstName": "Philipp Friedrich",
+        "lastName": "Klingmann",
+        "role": "Rector",
+        "fullName": "Philipp Friedrich Klingmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1820/1820-11-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66069562f6f73fca432cde3b",
+    "uid": "da5d3cb9-334a-4f71-97c9-7ab4a0cc2f69",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1820-11-13T10:55:00.000Z",
+    "season": "1820/1821",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aacf",
+        "additional": "1762-1824",
+        "firstName": "Philipp Friedrich",
+        "lastName": "Klingmann",
+        "role": "Rector",
+        "fullName": "Philipp Friedrich Klingmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1820/1820-11-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "660696d3f6f73fca432f8d48",
+    "uid": "3298b915-2ee3-4f43-b64b-b5a98876d2ce",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1820-11-21T10:55:00.000Z",
+    "season": "1820/1821",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aacf",
+        "additional": "1762-1824",
+        "firstName": "Philipp Friedrich",
+        "lastName": "Klingmann",
+        "role": "Rector",
+        "fullName": "Philipp Friedrich Klingmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1820/1820-11-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66069c28f6f73fca433978ae",
+    "uid": "110a9e07-8037-4485-a864-9ea07440f514",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1820-12-05T10:55:00.000Z",
+    "season": "1820/1821",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aacf",
+        "additional": "1762-1824",
+        "firstName": "Philipp Friedrich",
+        "lastName": "Klingmann",
+        "role": "Rector",
+        "fullName": "Philipp Friedrich Klingmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1820/1820-12-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6606b25af6f73fca43684f5b",
+    "uid": "1208de2b-684b-4ffd-a70f-2f4016f56199",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1821-05-25T10:55:00.000Z",
+    "season": "1820/1821",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aacf",
+        "additional": "1762-1824",
+        "firstName": "Philipp Friedrich",
+        "lastName": "Klingmann",
+        "role": "Rector",
+        "fullName": "Philipp Friedrich Klingmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1821/1821-05-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6606fa909290b854cd62d621",
+    "uid": "9e3b61be-f369-440c-b0ad-682a82a1497e",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1822-11-03T10:55:00.000Z",
+    "season": "1822/1823",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b49",
+        "additional": "1786-1827",
+        "firstName": "Carl",
+        "lastName": "Rüger",
+        "role": "Rector",
+        "fullName": "Carl Rüger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1822/1822-11-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6606fec39290b854cd6a33ff",
+    "uid": "72e78ecb-5724-47bd-86c6-33a95c3753bb",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1822-12-09T10:55:00.000Z",
+    "season": "1822/1823",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b49",
+        "additional": "1786-1827",
+        "firstName": "Carl",
+        "lastName": "Rüger",
+        "role": "Rector",
+        "fullName": "Carl Rüger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1822/1822-12-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66082def9290b854cd440681",
+    "uid": "eb635fb7-ee49-4b48-bd1e-1e41c5aa4bc8",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1824-05-18T10:55:00.000Z",
+    "season": "1823/1824",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b21",
+        "additional": "",
+        "firstName": "Karoline",
+        "lastName": "Lindner",
+        "role": "Dorothea",
+        "fullName": "Karoline Lindner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b49",
+        "additional": "1786-1827",
+        "firstName": "Carl",
+        "lastName": "Rüger",
+        "role": "Rector",
+        "fullName": "Carl Rüger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae19",
+        "additional": "1773-1843",
+        "firstName": "Johann Anton Friedrich",
+        "lastName": "Reil",
+        "role": "Richter",
+        "fullName": "Johann Anton Friedrich Reil"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1824/1824-05-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "660832b39290b854cd4af0db",
+    "uid": "b9822e68-2787-4233-b55a-e2830f9e74af",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1824-06-14T10:55:00.000Z",
+    "season": "1823/1824",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b21",
+        "additional": "",
+        "firstName": "Karoline",
+        "lastName": "Lindner",
+        "role": "Dorothea",
+        "fullName": "Karoline Lindner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b49",
+        "additional": "1786-1827",
+        "firstName": "Carl",
+        "lastName": "Rüger",
+        "role": "Rector",
+        "fullName": "Carl Rüger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1824/1824-06-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66093b709290b854cdc67a00",
+    "uid": "d2b7ffa8-a1b4-455a-bdf7-fbabb53a0326",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1825-06-13T10:55:00.000Z",
+    "season": "1824/1825",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa4",
+        "additional": "1789-1862",
+        "firstName": "Georg Johann",
+        "lastName": "Kettel",
+        "role": "Hermann",
+        "fullName": "Georg Johann Kettel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b194",
+        "additional": "1802-1826",
+        "firstName": "Louise (Aloysia)",
+        "lastName": "Weber",
+        "role": "Dorothea",
+        "fullName": "Louise (Aloysia) Weber"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b49",
+        "additional": "1786-1827",
+        "firstName": "Carl",
+        "lastName": "Rüger",
+        "role": "Rector",
+        "fullName": "Carl Rüger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1825/1825-06-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "660d46d29290b854cd32a931",
+    "uid": "19118ff2-da63-472e-894f-26881aa83ab5",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1828-02-11T10:55:00.000Z",
+    "season": "1827/1828",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adba",
+        "additional": "1802-1877 d.ä",
+        "firstName": "Betty",
+        "lastName": "Pistor",
+        "role": "Dorothea",
+        "fullName": "Betty Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1828/1828-02-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "660d4b9f9290b854cd3c8160",
+    "uid": "ce48c588-d7df-40ce-80ca-34acfdcde568",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hoftheater nächst der Burg",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1828-02-25T10:55:00.000Z",
+    "season": "1827/1828",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adba",
+        "additional": "1802-1877 d.ä",
+        "firstName": "Betty",
+        "lastName": "Pistor",
+        "role": "Dorothea",
+        "fullName": "Betty Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1828/1828-02-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "660d58cf9290b854cd58a991",
+    "uid": "ef512acd-8248-4bc9-b256-c734c49affa1",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1828-04-09T10:55:00.000Z",
+    "season": "1827/1828",
+    "cast": [
+      {
+        "_id": "660d58fe21b0fcd2e6d814bf",
+        "firstName": "Herr",
+        "lastName": "Cornelius",
+        "additional": "vom herzoglichen Hoftheater in Darmstadt",
+        "role": "Feldern",
+        "fullName": "Herr Cornelius"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adba",
+        "additional": "1802-1877 d.ä",
+        "firstName": "Betty",
+        "lastName": "Pistor",
+        "role": "Dorothea",
+        "fullName": "Betty Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1828/1828-04-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "660d8d9e9290b854cdcef638",
+    "uid": "3c654bab-8329-4a28-9e59-2c41094bf3ca",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1828-06-19T10:55:00.000Z",
+    "season": "1827/1828",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aea8",
+        "additional": "",
+        "firstName": "Moriz",
+        "lastName": "Rott",
+        "role": "Feldern",
+        "fullName": "Moriz Rott"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adba",
+        "additional": "1802-1877 d.ä",
+        "firstName": "Betty",
+        "lastName": "Pistor",
+        "role": "Dorothea",
+        "fullName": "Betty Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ace7",
+        "additional": "1778-1856",
+        "firstName": "Joseph",
+        "lastName": "Moreau",
+        "role": "Apotheker",
+        "fullName": "Joseph Moreau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer",
+        "role": "Autor"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1828/1828-06-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "660e7baa9290b854cd7b8fee",
+    "uid": "f0797d67-4f95-42ab-98eb-7695181b4e69",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1828-10-30T10:55:00.000Z",
+    "season": "1828/1829",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aaef",
+        "additional": "1754-1831",
+        "firstName": "Siegfried Gotthelf",
+        "lastName": "Koch",
+        "role": "Feldern",
+        "fullName": "Siegfried Gotthelf Koch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adba",
+        "additional": "1802-1877 d.ä",
+        "firstName": "Betty",
+        "lastName": "Pistor",
+        "role": "Dorothea",
+        "fullName": "Betty Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a70f",
+        "additional": "a. G.",
+        "firstName": "Ludwig",
+        "lastName": "Devrient",
+        "role": "Apotheker",
+        "fullName": "Ludwig Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1828/1828-10-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66127b95f2bc424b428f9152",
+    "uid": "79d4f90f-68fb-4dfb-9029-b9583ea07e25",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1831-05-25T10:55:00.000Z",
+    "season": "1830/1831",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "66082f8721b0fcd2e6aa937e",
+        "firstName": "Mlle.",
+        "lastName": "Lindner",
+        "additional": "Gast vom Nationaltheater in Frankfurt",
+        "role": "Dorothea",
+        "fullName": "Mlle. Lindner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-05-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66180d6cf2bc424b42944c2c",
+    "uid": "da19fda9-4355-4b7c-b1f2-6fb51a055921",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1834-04-08T10:55:00.000Z",
+    "season": "1833/1834",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b227",
+        "additional": "",
+        "firstName": "Amalie",
+        "lastName": "Wolff",
+        "role": "Seine Frau",
+        "fullName": "Amalie Wolff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Dorothea",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rektor",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1834/1834-04-08.jpeg"
+    ],
+    "comment": "nach Göthes Gedicht"
+  },
+  {
+    "_id": "661818f3f2bc424b42a74a4a",
+    "uid": "41e9c601-3c16-4ce1-8782-b8fce96e78bf",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1834-04-23T11:07:00.000Z",
+    "season": "1833/1834",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Der alte Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b227",
+        "additional": "",
+        "firstName": "Amalie",
+        "lastName": "Wolff",
+        "role": "Seine Frau",
+        "fullName": "Amalie Wolff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Dorothea",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rektor",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1834/1834-04-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661bbc4ff2bc424b42866233",
+    "uid": "b0f8f784-97a4-4b79-aef0-2a6b91fa8714",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1835-12-12T10:55:00.000Z",
+    "season": "1835/1836",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Der alte Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b912",
+        "additional": "1772-1847, geb. Grünberg",
+        "firstName": "Johanna Franul",
+        "lastName": "von Weissenthurn",
+        "role": "Seine Frau",
+        "fullName": "Johanna Franul von Weissenthurn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a923",
+        "additional": "als Gast",
+        "firstName": "Charlotte von",
+        "lastName": "Hagn",
+        "role": "Dorothea",
+        "fullName": "Charlotte von Hagn"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rektor",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c8",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Costenoble",
+        "role": "Apotheker",
+        "fullName": "Carl Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024afb3",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Schwarz",
+        "role": "Richter",
+        "fullName": "Karl Schwarz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1835/1835-12-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662811398325f475478e58f3",
+    "uid": "4d1497d1-6d48-4651-8e85-d0114064566a",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1845-05-21T10:55:00.000Z",
+    "season": "1844/1845",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Dorothea",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Apotheker",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1845/1845-05-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662905518325f47547599f3b",
+    "uid": "bcd4d081-0677-4691-9749-4c3f9fba2567",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1846-03-23T10:55:00.000Z",
+    "season": "1845/1846",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Hermann",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Dorothea",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Apotheker",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1846/1846-03-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66307efdfa3118b094356641",
+    "uid": "ecf375bf-294b-4931-9657-6979e6fb999b",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-08-15T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Apotheker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-08-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66301777fa3118b0942dae1b",
+    "uid": "56422361-48ef-407e-a0b9-58b3348c7a64",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-09-09T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Apotheker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-09-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6630ba07fa3118b0943a4376",
+    "uid": "9cefdb0c-4e3e-4a8b-90ea-88ce30fadeee",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-12-16T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Apotheker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-12-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663103b3fa3118b094404d29",
+    "uid": "c4550809-529d-4cd6-af87-8e66f0ae3888",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-03-20T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rektor",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Apotheker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-03-20.jpeg"
+    ],
+    "comment": "nach Göthes Epos"
+  },
+  {
+    "_id": "66352172f0392a8e790ff378",
+    "uid": "2bec3096-8ed2-4291-bb9b-15962c0f0baf",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-11-18T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Apotheker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-11-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a3333f0392a8e7977250b",
+    "uid": "b286bafd-3a33-4c20-b671-078c279a7753",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-06-10T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Apotheker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-06-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663fa7d1e027ead1c19e0d26",
+    "uid": "f7eb258e-25b1-4857-abbd-1157ced94dcd",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-06-17T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abbc",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Lemaistre",
+        "role": "Hermann",
+        "fullName": "Herr Lemaistre"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Apotheker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-06-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66420582e027ead1c1cdddbc",
+    "uid": "27fe5826-e03d-40e7-8dab-f8c67e7660b1",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-09-15T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Feldern",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Hermann",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Dorothea",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Rector",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Apotheker",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-09-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b6399e027ead1c18e14a1",
+    "uid": "138e535b-c068-4a34-97c8-d4a8c1ae99e2",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-06-16T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Feldern",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Seine Frau",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Hermann",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Dorothea",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Rector",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Apotheker",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Richter",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-06-16.jpeg"
+    ],
+    "comment": "\"Feldern\" und \"Schewa\" .. Herr Marr, Oberregisseur des Thalia Theaters in Hamburg, als Gast."
+  },
+  {
+    "_id": "66585c2d4e119021476bf23e",
+    "uid": "7465deee-c0fe-4046-972b-d377ad151dc6",
+    "productionId": "1a3be2e0-265b-455a-97a1-0cffcdf17002",
+    "title": "Hermann und Dorothea",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-06-23T10:55:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Feldern",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b07e",
+        "additional": "1825-1892",
+        "firstName": "Marie",
+        "lastName": "Strassmann (Straßmann, auch Straßmann-Damböck))",
+        "role": "Seine Frau",
+        "fullName": "Marie Strassmann (Straßmann, auch Straßmann-Damböck))"
+      },
+      {
+        "_id": "6504166ba47588ad6024b097",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Stritt",
+        "role": "Hermann",
+        "fullName": "Albert Stritt"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b15",
+        "additional": "1848-1920",
+        "firstName": "Antonie",
+        "lastName": "Janisch",
+        "role": "Dorothea",
+        "fullName": "Antonie Janisch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Rector",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Apotheker",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Richter",
+        "fullName": "Josef Lippert"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aa36",
+        "additional": "",
+        "firstName": "Johann",
+        "lastName": "Janitz",
+        "fullName": "Johann Janitz",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "653e3d15008065850292c403",
+        "firstName": "Dr. Carl (Karl)",
+        "lastName": "Töpfer",
+        "additional": "",
+        "fullName": "Dr. Carl (Karl) Töpfer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-06-23.jpeg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "_id": "65c61bd0d3ced60fbe21659c",
+    "uid": "f0496668-0dbd-485b-8615-88503650d10b",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "11",
+    "date": "1929-12-11T12:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0528.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000263.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000264.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693c8036af2b0e29f5b5339",
+    "uid": "02a61bad-f8f9-40cf-baf9-54f355c945b3",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-12T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000264.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000263.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693c81d6af2b0e29f5b5562",
+    "uid": "ddc1d0fa-b480-4207-bb4a-5299284ae928",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-14T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000265.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693c84e6af2b0e29f5b5a2f",
+    "uid": "83af1ce7-8889-46d5-8df8-5a2fee79d56d",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-15T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000267.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693c9346af2b0e29f5b6d78",
+    "uid": "d067c0e3-1d14-4bba-9141-2abf1dfe8e02",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-18T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000269.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693c94f6af2b0e29f5b7055",
+    "uid": "bcf24152-d922-4c32-bb57-20ca741d66be",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-19T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000270.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693ca4e6af2b0e29f5b8677",
+    "uid": "366d5cf9-01bb-4ada-a017-2c80d7bddf3d",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-21T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000271.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693ca746af2b0e29f5b8a8a",
+    "uid": "ea42d5cc-7cce-47d5-85be-c1f19390b7d4",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-23T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000273.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693cb0b6af2b0e29f5b9bc3",
+    "uid": "0c31e318-3a19-42cb-816d-36251311351e",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-26T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000277.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693cb946af2b0e29f5ba889",
+    "uid": "328a306e-74e3-424e-9c45-8bb50df6cbfb",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-30T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Joachim",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000282.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693cbb86af2b0e29f5bac96",
+    "uid": "6cc9e38b-941b-4210-b534-cce9cc5ed049",
+    "productionId": "f0496668-0dbd-485b-8615-88503650d10b",
+    "title": "Wunschtraum 271",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-31T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "role": "Doktor Müller",
+        "fullName": "Heinz Salfner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a951",
+        "additional": "1929 als Gast",
+        "firstName": "Friedl",
+        "lastName": "Haerlin",
+        "role": "Seine Frau",
+        "fullName": "Friedl Haerlin"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Doktor Lünemann",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Seine Frau",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Joachim",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Hilde",
+        "fullName": "Maria Kramer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024aecf",
+        "additional": "1929 als Gast",
+        "firstName": "Heinz",
+        "lastName": "Salfner",
+        "fullName": "Heinz Salfner",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b908",
+        "additional": "Homunkulus",
+        "firstName": "Robert",
+        "lastName": "Weil",
+        "fullName": "Robert Weil"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000283.jpg"
+    ],
+    "comment": ""
+  }
+]

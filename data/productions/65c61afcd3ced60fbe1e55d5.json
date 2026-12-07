@@ -1,0 +1,679 @@
+[
+  {
+    "_id": "65c61afcd3ced60fbe1e55d5",
+    "uid": "72adc11f-1d43-465e-b14a-803726e098f2",
+    "productionId": "72adc11f-1d43-465e-b14a-803726e098f2",
+    "title": "Amphitryon",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "5",
+    "date": "1903-02-22T12:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Jupiter",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Merkur",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Amphitryon",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Sosias",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Alkmene",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charis",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Photidas",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Argatiphontidas",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Feldherren",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Feldherren",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Oberster",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Mann aus dem Volk",
+        "fullName": "Rudolf Sommer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0402.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-02-22.jpg"
+    ],
+    "comment": "Nach Molière."
+  },
+  {
+    "_id": "6673e15ccd334071f7a0e33a",
+    "uid": "39e10bcd-4459-49bc-afb1-7dc90b4aafb2",
+    "productionId": "72adc11f-1d43-465e-b14a-803726e098f2",
+    "title": "Amphitryon",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-03-26T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Jupiter, in der Gestalt des Amphitryoa",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Merkur, in der Gestalt des Sosias",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Amphitryon, Feldherr der Thebaner",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Sosias, sein Diener",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Alkmene, Gemahlin des Amphitryon",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charis, Gemahlin des Sosias",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Photidas, Feldherr",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Argatiphontidas, Oberster",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Feldherren",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Feldherren",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Oberster",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Mann aus dem Volk",
+        "fullName": "Rudolf Sommer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-03-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6673e422cd334071f7a11ffe",
+    "uid": "4517c9d1-fd8f-4ccd-b406-774ba492d59f",
+    "productionId": "72adc11f-1d43-465e-b14a-803726e098f2",
+    "title": "Amphitryon",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-04-03T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Jupiter, in der Gestalt des Amphitryoa",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Merkur, in der Gestalt des Sosias",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Amphitryon, Feldherr der Thebaner",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Sosias, sein Diener",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Alkmene, Gemahlin des Amphitryon",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charis, Gemahlin des Sosias",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Photidas, Feldherr",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Argatiphontidas, Oberster",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Feldherren",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Feldherren",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Oberster",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Mann aus dem Volk",
+        "fullName": "Rudolf Sommer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-04-03.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-04-03_00000002.jpg"
+    ],
+    "comment": "Wegen Unpässlichkeit des Herrn Kainz statt \"Monna Vanna\""
+  },
+  {
+    "_id": "6673e61bcd334071f7a14b76",
+    "uid": "f9538afd-9e7b-4807-b00a-5a700974dfea",
+    "productionId": "72adc11f-1d43-465e-b14a-803726e098f2",
+    "title": "Amphitryon",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-04-18T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Jupiter, in der Gestalt des Amphitryoa",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Merkur, in der Gestalt des Sosias",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Amphitryon, Feldherr der Thebaner",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Sosias, sein Diener",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Alkmene, Gemahlin des Amphitryon",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charis, Gemahlin des Sosias",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Photidas, Feldherr",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Argatiphontidas, Oberster",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Feldherren",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Feldherren",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Oberster",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Mann aus dem Volk",
+        "fullName": "Rudolf Sommer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-04-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667447fccd334071f7a9f480",
+    "uid": "fa21525c-6e99-47da-a5db-f876504543ee",
+    "productionId": "72adc11f-1d43-465e-b14a-803726e098f2",
+    "title": "Amphitryon",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-10-04T11:00:00.000Z",
+    "season": "1903/1904",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Jupiter, in der Gestalt des Amphitryoa",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Merkur, in der Gestalt des Sosias",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Amphitryon, Feldherr der Thebaner",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Sosias, sein Diener",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Alkmene, Gemahlin des Amphitryon",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charis, Gemahlin des Sosias",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Photidas, Feldherr",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Argatiphontidas, Oberster",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Feldherren",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Feldherren",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Oberster",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Mann aus dem Volk",
+        "fullName": "Rudolf Sommer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-10-04.jpg"
+    ],
+    "comment": ""
+  }
+]

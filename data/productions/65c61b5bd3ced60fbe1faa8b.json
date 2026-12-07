@@ -1,0 +1,511 @@
+[
+  {
+    "_id": "65c61b5bd3ced60fbe1faa8b",
+    "uid": "f513ccc9-eb61-4777-9ea2-2ecc2b3da6c9",
+    "productionId": "f513ccc9-eb61-4777-9ea2-2ecc2b3da6c9",
+    "title": "Die Sorina",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1919-04-25T12:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Barssukoff",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Seine Frau",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Barin",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Theaterdirektor Ardalion",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Olga Sorina, Schauspielerin",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Birnbaum",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Petruschka",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Neschka",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kellner",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Kellner",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "656cbad5008065850234fe05",
+        "firstName": "Karl Alexander",
+        "lastName": "Wilke",
+        "additional": "",
+        "fullName": "Karl Alexander Wilke",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b778",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Kaiser",
+        "fullName": "Georg Kaiser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0460.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-04-25.jpg"
+    ],
+    "comment": "Zwei der Aufführungen im Schloßtheater."
+  },
+  {
+    "_id": "667d5208cd334071f765b7c0",
+    "uid": "73e573a2-9142-42a0-ba3d-662621cacbfa",
+    "productionId": "f513ccc9-eb61-4777-9ea2-2ecc2b3da6c9",
+    "title": "Die Sorina",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-04-27T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Barssukoff",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Seine Frau",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Barin",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Theaterdirektor Ardalion",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Olga Sorina, Schauspielerin",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Birnbaum",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Petruschka",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Neschka",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kellner",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Kellner",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "656cbad5008065850234fe05",
+        "firstName": "Karl Alexander",
+        "lastName": "Wilke",
+        "additional": "",
+        "fullName": "Karl Alexander Wilke",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b778",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Kaiser",
+        "fullName": "Georg Kaiser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-04-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d52c1cd334071f765caa4",
+    "uid": "066b3e62-f4aa-490b-abbf-6ee9441d8450",
+    "productionId": "f513ccc9-eb61-4777-9ea2-2ecc2b3da6c9",
+    "title": "Die Sorina",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-04-30T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Barssukoff",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Seine Frau",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Barin",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Theaterdirektor Ardalion",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Olga Sorina, Schauspielerin",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Birnbaum",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Petruschka",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Neschka",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kellner",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Kellner",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "656cbad5008065850234fe05",
+        "firstName": "Karl Alexander",
+        "lastName": "Wilke",
+        "additional": "",
+        "fullName": "Karl Alexander Wilke",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b778",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Kaiser",
+        "fullName": "Georg Kaiser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-04-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d5503cd334071f766079b",
+    "uid": "d10329d9-940f-4a52-8baa-a7fe4a44cfb2",
+    "productionId": "f513ccc9-eb61-4777-9ea2-2ecc2b3da6c9",
+    "title": "Die Sorina",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-05-06T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Barssukoff",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Seine Frau",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Barin",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Theaterdirektor Ardalion",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Olga Sorina, Schauspielerin",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Birnbaum",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Petruschka",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Neschka",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kellner",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Kellner",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "656cbad5008065850234fe05",
+        "firstName": "Karl Alexander",
+        "lastName": "Wilke",
+        "additional": "",
+        "fullName": "Karl Alexander Wilke",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b778",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Kaiser",
+        "fullName": "Georg Kaiser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-05-06.jpg"
+    ],
+    "comment": ""
+  }
+]

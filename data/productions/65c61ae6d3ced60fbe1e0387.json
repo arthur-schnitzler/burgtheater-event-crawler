@@ -1,0 +1,384 @@
+[
+  {
+    "_id": "65c61ae6d3ced60fbe1e0387",
+    "uid": "40965609-47b8-4f38-b2fc-612c011743fc",
+    "productionId": "40965609-47b8-4f38-b2fc-612c011743fc",
+    "title": "Der Scheidungsschmaus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "4",
+    "date": "1899-02-12T12:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Föhrwald",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Leontine",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Ruppert",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af69",
+        "additional": "1854-1942, Hofschauspieler",
+        "firstName": "Jakob",
+        "lastName": "Schreiner",
+        "role": "Klinge",
+        "fullName": "Jakob Schreiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Banner",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Dolfin",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Till",
+        "fullName": "Josef Moser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b54e",
+        "additional": "",
+        "firstName": "Sigmund",
+        "lastName": "Schlesinger",
+        "fullName": "Sigmund Schlesinger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0390.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-02-12.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-02-12_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667013e8cd334071f7534525",
+    "uid": "c7792371-079f-4aac-a4cf-12442b650c76",
+    "productionId": "40965609-47b8-4f38-b2fc-612c011743fc",
+    "title": "Der Scheidungsschmaus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1899-02-25T11:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Föhrwald",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Leontine",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Ruppert",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af69",
+        "additional": "1854-1942, Hofschauspieler",
+        "firstName": "Jakob",
+        "lastName": "Schreiner",
+        "role": "Klinge",
+        "fullName": "Jakob Schreiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Banner",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Dolfin",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Till",
+        "fullName": "Josef Moser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b54e",
+        "additional": "",
+        "firstName": "Sigmund",
+        "lastName": "Schlesinger",
+        "fullName": "Sigmund Schlesinger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-02-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66701b3bcd334071f753e498",
+    "uid": "976c4fd6-1a0b-4f89-b718-b50ce18dcd33",
+    "productionId": "40965609-47b8-4f38-b2fc-612c011743fc",
+    "title": "Der Scheidungsschmaus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1899-03-10T11:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Föhrwald",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Leontine",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Ruppert",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af69",
+        "additional": "1854-1942, Hofschauspieler",
+        "firstName": "Jakob",
+        "lastName": "Schreiner",
+        "role": "Klinge",
+        "fullName": "Jakob Schreiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Banner",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Dolfin",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Till",
+        "fullName": "Josef Moser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b54e",
+        "additional": "",
+        "firstName": "Sigmund",
+        "lastName": "Schlesinger",
+        "fullName": "Sigmund Schlesinger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-03-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666ff1d7cd334071f7504254",
+    "uid": "d3c072cb-fe4f-4b75-8f1f-f8d763e04529",
+    "productionId": "40965609-47b8-4f38-b2fc-612c011743fc",
+    "title": "Der Scheidungsschmaus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1899-04-28T11:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Föhrwald",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Leontine",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Ruppert",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af69",
+        "additional": "1854-1942, Hofschauspieler",
+        "firstName": "Jakob",
+        "lastName": "Schreiner",
+        "role": "Klinge",
+        "fullName": "Jakob Schreiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Banner",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Dolfin",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Till",
+        "fullName": "Josef Moser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b54e",
+        "additional": "",
+        "firstName": "Sigmund",
+        "lastName": "Schlesinger",
+        "fullName": "Sigmund Schlesinger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-04-28.jpg"
+    ],
+    "comment": ""
+  }
+]

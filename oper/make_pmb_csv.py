@@ -43,7 +43,9 @@ from check_listevent import title_keys
 
 HERE = Path(__file__).parent
 DATA_DIR = HERE / "data"
-OUT_DIR = DATA_DIR / "pmb"
+OUT_DIR = DATA_DIR / "pmb"  # the four import files
+DETAIL_DIR = OUT_DIR / "details"  # matching details and the lists to check by hand
+DOMAIN = "spielplan-oper_1869–1945"
 ROOT = HERE.parent
 TEI = {"t": "http://www.tei-c.org/ns/1.0"}
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
@@ -84,6 +86,7 @@ VENUE_PLACES = {
     "Wiener Neustadt": "587",
     "Wr. Neustadt": "587",
 }
+CREW_ORDER = ["Dirigent", "Regisseur", "Bühnenbildner"]
 EVENT_TYPES = {
     "Operette": "Operettenaufführung",
     "Ballett": "Ballett",
@@ -93,6 +96,13 @@ EVENT_TYPES = {
     "Melodram": "Theateraufführung",
     "sonstige": "Theateraufführung",
 }  # everything else (ernst, komisch, Singspiel): Opernaufführung
+# A world premiere or first performance (in Vienna) replaces name and type of
+# any genre, ballets get their own types; "Erstaufführung im Haus am Ring" is
+# not one.
+PREMIERE_EVENTS = (
+    ("world_premiere", "Uraufführung", "Opernuraufführung", "Balletturaufführung"),
+    ("first_performance", "Premiere", "Opernpremiere", "Ballettpremiere"),
+)
 WORK_KINDS = {
     "ernst": "Oper",
     "komisch": "Oper",
@@ -150,14 +160,7 @@ SETTLED_WORKS = {
 }  # fmt: skip
 # PMB events whose date was corrected after the export of listevent.xml (2026-10-21);
 # can go once listevent.xml is exported again.
-CORRECTED_EVENT_DATES = {
-    "207395": "1877-06-15",
-    "207928": "1885-07-29",
-    "208031": "1886-04-17",
-    "208154": "1887-08-30",
-    "208315": "1889-02-27",
-    "208328": "1889-04-10",
-}
+CORRECTED_EVENT_DATES = {}
 NOT_PERFORMANCES = {
     "Generalprobe", "Probe", "Konzert", "Orchesterkonzert", "Liederkonzert", "Redoute",
     "Maskenball",
@@ -174,9 +177,11 @@ def read_csv(name: str) -> list[dict]:
         return list(csv.DictReader(handle))
 
 
-def write_csv(name: str, rows: list[dict], fieldnames: list[str]) -> None:
-    OUT_DIR.mkdir(exist_ok=True)
-    with (OUT_DIR / name).open("w", encoding="utf-8", newline="") as handle:
+def write_csv(
+    name: str, rows: list[dict], fieldnames: list[str], folder: Path = DETAIL_DIR
+) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    with (folder / name).open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(rows)
@@ -500,11 +505,7 @@ def match_persons(persons, pmb_persons):
 
 def main() -> None:
     works = {w["work_id"]: w for w in read_csv("works.csv")}
-    persons = {
-        p["person_id"]: p
-        for p in read_csv("persons.csv")
-        if p["is_placeholder"] != "True"
-    }
+    persons = {p["person_id"]: p for p in read_csv("persons.csv")}
     performances = read_csv("performances.csv")
     work_persons = read_csv("work_persons.csv")
     performance_persons = read_csv("performance_persons.csv")
@@ -760,6 +761,15 @@ def main() -> None:
             )
             if p[column] == "1"
         ]
+        event_type = EVENT_TYPES.get(work["genre"], "Opernaufführung")
+        name, event_type = next(
+            (
+                (name, ballet if event_type == "Ballett" else opera)
+                for column, name, opera, ballet in PREMIERE_EVENTS
+                if p[column] == "1"
+            ),
+            ("Aufführung", event_type),
+        )
         title = next(
             (
                 t["title_natural_order"]
@@ -773,8 +783,8 @@ def main() -> None:
                 "performance_id": p["performance_id"],
                 "uri": f"{p['work_url']}#{p['performance_id']}",
                 "date": p["date"],
-                "event_name": f"Aufführung von {title}, {day.day}.{day.month}.{day.year}",
-                "event_type": EVENT_TYPES.get(work["genre"], "Opernaufführung"),
+                "event_name": f"{name} von {title}, {day.day}.{day.month}.{day.year}",
+                "event_type": event_type,
                 "premiere": SEP.join(premieres),
                 "work_pmb_id": sure_work.get(p["work_id"], ""),
                 "work_opera_id": "" if p["work_id"] in sure_work else p["work_id"],
@@ -800,6 +810,65 @@ def main() -> None:
     write_csv("events_uri.csv", event_uri, list(event_uri[0]))
     write_csv("events_new.csv", event_new, list(event_new[0]))
     write_csv("event_persons_new.csv", event_persons, list(event_persons[0]))
+
+    # ------------------------------------------------------------ import files
+    add_uris = [
+        {"pmb-nummer": row[key], "uri": row["uri"], "domain": DOMAIN}
+        for rows, key in (
+            (person_rows["uri"], "pmb_person_id"),
+            (work_rows["uri"], "pmb_work_id"),
+            (event_uri, "pmb_event_id"),
+        )
+        for row in rows
+    ]
+    uris = Counter(row["uri"] for row in add_uris)
+    if max(uris.values()) > 1:
+        raise ValueError(f"URI given twice: {[u for u, n in uris.items() if n > 1]}")
+    write_csv("add-uris-to-pmb.csv", add_uris, ["pmb-nummer", "uri", "domain"], OUT_DIR)
+
+    write_csv("new-persons.csv", [
+        {"opera_id": r["opera_person_id"], "uri": r["uri"], "domain": DOMAIN,
+         "surname": r["surname"], "forename": r["forename"], "name_note": r["name_note"],
+         "birth_year": r["birth_year"], "death_year": r["death_year"],
+         "occupations": r["occupations"], "is_workshop": r["is_workshop"], "note": r["note"]}
+        for r in person_rows["new"]
+    ], ["opera_id", "uri", "domain", "surname", "forename", "name_note", "birth_year",
+        "death_year", "occupations", "is_workshop", "note"], OUT_DIR)  # fmt: skip
+
+    write_csv("new-works.csv", [
+        {"opera_id": r["opera_work_id"], "uri": r["uri"], "domain": DOMAIN,
+         "title": r["title"], "title_variants": r["title_variants"],
+         "work_kind": r["work_kind"], "date": r["date"],
+         "premiere_place": r["premiere_place"], "composers": r["composer_ids"],
+         "composer_names": r["composers"], "librettists": r["librettist_ids"],
+         "librettist_names": r["librettists"], "note": r["note"]}
+        for r in work_rows["new"]
+    ], ["opera_id", "uri", "domain", "title", "title_variants", "work_kind", "date",
+        "premiere_place", "composers", "composer_names", "librettists",
+        "librettist_names", "note"], OUT_DIR)  # fmt: skip
+
+    # conductor, director, stage designer in one column, in this order
+    crew = defaultdict(list)
+    for row in sorted(event_persons, key=lambda r: CREW_ORDER.index(r["role"])):
+        ref = (
+            f"pmb:{row['person_pmb_id']}"
+            if row["person_pmb_id"]
+            else f"opera:{row['person_opera_id']}"
+        )
+        if ref not in crew[row["performance_id"]]:
+            crew[row["performance_id"]].append(ref)
+    write_csv("new-events.csv", [
+        {"opera_id": e["performance_id"], "uri": e["uri"], "domain": DOMAIN,
+         "date": e["date"], "event_name": e["event_name"], "event_type": e["event_type"],
+         "work": f"pmb:{e['work_pmb_id']}" if e["work_pmb_id"] else f"opera:{e['work_opera_id']}",
+         "work_title": e["work_title"], "place_pmb_id": e["place_pmb_id"],
+         "place_name": e["place_name"], "org_pmb_id": e["org_pmb_id"],
+         "mitwirkend": SEP.join(crew[e["performance_id"]]),
+         "guest_performance": e["guest_performance"], "comment": e["comment"]}
+        for e in event_new
+    ], ["opera_id", "uri", "domain", "date", "event_name", "event_type", "work",
+        "work_title", "place_pmb_id", "place_name", "org_pmb_id", "mitwirkend",
+        "guest_performance", "comment"], OUT_DIR)  # fmt: skip
 
     unmatched = [
         e

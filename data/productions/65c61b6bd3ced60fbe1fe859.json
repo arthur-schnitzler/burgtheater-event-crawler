@@ -1,0 +1,701 @@
+[
+  {
+    "_id": "65c61b6bd3ced60fbe1fe859",
+    "uid": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1921-02-24T12:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0472.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-02-24.jpg"
+    ],
+    "comment": "Das Bühnenbild wurde hergestellt im Atelier Kautzky, nach Entwürfen von A. Roller."
+  },
+  {
+    "_id": "668073884801253dbd2fbc99",
+    "uid": "472cf7e5-b595-4df9-b890-7e23f1006f0b",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-02-25T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-02-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668073fd4801253dbd2fc5c7",
+    "uid": "0b00351e-6270-40fd-90a7-13070d3d0f48",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-02-27T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-02-27.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-02-27_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6680771c4801253dbd300502",
+    "uid": "7338f938-3f01-4b30-817e-5c2b65d35101",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-03-02T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-03-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668077d14801253dbd3013d7",
+    "uid": "83e911cd-c429-4cf4-9d81-832df3218da8",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-03-04T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-03-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66807c3d4801253dbd307403",
+    "uid": "51165e3c-d918-4aa0-be91-6417aaf42b2b",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-03-18T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-03-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6680e6914801253dbd3889c7",
+    "uid": "c7e3032c-fc74-4ebc-9854-c00801570523",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-03-28T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-03-28.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-03-28_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668190d44801253dbd45b6e7",
+    "uid": "2117b93e-a881-485e-a0c1-edcec6567b78",
+    "productionId": "3e7db32a-517c-47eb-8de3-354fcb4a2183",
+    "title": "Der Tausch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-05-17T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Louis Laine",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thomas Pollock Nageoire",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Lechy Elbernon",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Martha",
+        "fullName": "Else Wohlgemuth"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3e9",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Hegner",
+        "fullName": "Jakob Hegner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656f8b1c00806585023ab73c",
+        "firstName": "",
+        "lastName": "Atelier Kautzky",
+        "additional": "",
+        "fullName": " Atelier Kautzky",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66c",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Claudel",
+        "fullName": "Paul Claudel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-05-17.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,337 @@
+[
+  {
+    "_id": "65c61b59d3ced60fbe1fa220",
+    "uid": "68162f35-beb3-4eaa-80eb-76a10d541cdb",
+    "productionId": "68162f35-beb3-4eaa-80eb-76a10d541cdb",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "5",
+    "date": "1919-01-29T12:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Phädra",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Hippolyt",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Oenone",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Ismene",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Panope",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "fullName": "Max Devrient",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0458.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-01-29.jpg"
+    ],
+    "comment": "Eine der Aufführungen wurde im Schloßtheater gespielt."
+  },
+  {
+    "_id": "667d39a2cd334071f7636305",
+    "uid": "f41b1020-27b0-4cfb-a1af-58b86d28e713",
+    "productionId": "68162f35-beb3-4eaa-80eb-76a10d541cdb",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-02-07T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus, König von Athen",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Phädra, seine Gemahlin",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Hippolyt, Sohn des Theseus und der Antiope, Königin der Amazonen",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen, Erzieher des Hyppolyt",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Oenone, Amme und Vertraute der Phädra",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Ismene, Vertraute der Aricia",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Panope, vom Gefolge der Phädra",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "fullName": "Max Devrient",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-02-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d3a93cd334071f7637a06",
+    "uid": "0e545ce6-cd2a-4817-867e-91c54e2b52be",
+    "productionId": "68162f35-beb3-4eaa-80eb-76a10d541cdb",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-02-12T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus, König von Athen",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Phädra, seine Gemahlin",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Hippolyt, Sohn des Theseus und der Antiope, Königin der Amazonen",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen, Erzieher des Hyppolyt",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Oenone, Amme und Vertraute der Phädra",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Ismene, Vertraute der Aricia",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Panope, vom Gefolge der Phädra",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "fullName": "Max Devrient",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-02-12.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-02-12_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

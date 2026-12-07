@@ -1,0 +1,3521 @@
+[
+  {
+    "_id": "65c61987d3ced60fbe18c5dd",
+    "uid": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "29",
+    "date": "1838-05-30T12:00:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0191.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-05-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fc21df31ebf1707ba580e",
+    "uid": "0d6d5b7e-85a4-4e5e-9311-34b20ae76313",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-05-31T10:55:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-05-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fc2e0f31ebf1707bc0c3d",
+    "uid": "0a4bd4ea-14fb-4ecd-a664-cbce15efc2d0",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-06-04T10:55:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Galanteriehändler",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-06-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fc6f5f31ebf1707c598b9",
+    "uid": "e5e03d85-3272-4570-aeba-ce44e357859d",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-06-12T10:55:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Galanteriehändler",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-06-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fcb02f31ebf1707cfb8ac",
+    "uid": "837e30bc-26d8-49b2-91b4-8a3f1f0b7283",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-06-21T10:55:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-06-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fd7a5f31ebf1707ef15aa",
+    "uid": "961c48e5-c60f-42b4-95dd-a39a879caa4e",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-08-04T10:55:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-08-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fe5b1f31ebf170713c5e1",
+    "uid": "38073702-e7f8-4877-bde5-90d6d4908546",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-09-22T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-09-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661ff023f31ebf170729e843",
+    "uid": "6ccb9155-c74c-4567-8f1b-e80fabaad745",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-10-26T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-10-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661ff4eef31ebf170733b44b",
+    "uid": "78ef01f3-c1f4-4f52-bc71-ef75e4aca17d",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-11-10T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-11-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66200136f31ebf17074d9a8c",
+    "uid": "d01446bf-26de-4f63-9c19-5b1d0b1c673b",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-12-03T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-12-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6620056ef31ebf170756179d",
+    "uid": "5a4d7168-0a4c-4b7b-acb4-fa2e26ada389",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-12-20T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-12-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662028e7f31ebf17079984b3",
+    "uid": "a58adaf0-98d8-4450-8e42-ec22d3bdd011",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-01-16T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-01-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66203bd6f31ebf1707ba7e48",
+    "uid": "82a8307d-31d3-4699-ba1d-45644d58e011",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-02-12T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-02-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66204005f31ebf1707c1b3cc",
+    "uid": "d085c624-fc6f-404e-89c6-dae97d8b8d5a",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-03-11T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-03-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66213700f31ebf1707b9c625",
+    "uid": "d245e597-f40e-4818-ab91-566ae5863ac3",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-08-05T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-08-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66214140f31ebf1707cef30b",
+    "uid": "3e122aa6-fec0-48a9-9eb2-4fce56aa1bfe",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-09-27T10:55:00.000Z",
+    "season": "1839/1840",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-09-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66214bb3f31ebf1707e3acbb",
+    "uid": "a905072a-d0ff-4420-9e0b-9c8e4fdf62b2",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-11-04T11:07:00.000Z",
+    "season": "1839/1840",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-11-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6623db4b8325f47547cab279",
+    "uid": "2eb3f2cb-556b-4031-9cb9-fc144596977e",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1840-12-08T10:55:00.000Z",
+    "season": "1840/1841",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1840/1840-12-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6623e18b8325f47547d5cd4d",
+    "uid": "c34f9a7c-f4cf-4844-864e-b0bca64df58d",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1841-02-23T10:55:00.000Z",
+    "season": "1840/1841",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-02-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6624e1ba8325f475477acf9f",
+    "uid": "85447a3c-ad84-4b15-b393-ca37b670c204",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1841-09-02T10:55:00.000Z",
+    "season": "1841/1842",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-09-02.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-09-02_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662432d58325f4754762ec4a",
+    "uid": "9fd8cd08-e95b-42dd-a54c-54419565e15e",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1841-09-04T10:55:00.000Z",
+    "season": "1841/1842",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-09-04.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-09-04_00000002.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-09-04_00000003.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66252a348325f47547f468b3",
+    "uid": "4b981774-bba1-4539-9ad4-03229f8a571a",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1842-02-11T10:55:00.000Z",
+    "season": "1841/1842",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1842/1842-02-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66238bf18325f4754730d111",
+    "uid": "aac93aac-5cbe-4da0-8f4a-f5d8a2493abf",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1842-04-20T10:55:00.000Z",
+    "season": "1841/1842",
+    "cast": [
+      {
+        "_id": "6526ae0415a41d34a76dfeb3",
+        "firstName": "Juliane",
+        "lastName": "Löwe",
+        "additional": "1786-1852",
+        "role": "Lady Wilton",
+        "fullName": "Juliane Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1842/1842-04-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66262a458325f47547af10df",
+    "uid": "5acc69ad-5847-452d-9d17-22705f3c27f0",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1843-02-23T10:55:00.000Z",
+    "season": "1842/1843",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Galanteriehändler",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1843/1843-02-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6626d9498325f475470e6c8d",
+    "uid": "92f60a2e-38d4-44b0-b156-4c8dc4cd7328",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1844-08-10T10:55:00.000Z",
+    "season": "1843/1844",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-08-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66276af68325f4754737e236",
+    "uid": "294fcdc8-975a-4747-86dd-fe9ff119962e",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1844-09-27T10:55:00.000Z",
+    "season": "1844/1845",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-09-27.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-09-27_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6627e8e28325f47547434666",
+    "uid": "9f579bc8-bc19-420b-bd80-4cd3f5217a86",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1844-12-10T10:55:00.000Z",
+    "season": "1844/1845",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-12-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6628bbb58325f47547c92f99",
+    "uid": "c4a332b4-7e53-4487-bec0-dfb562e9ac69",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Schönbrunner Schlosstheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1845-10-23T11:07:00.000Z",
+    "season": "1845/1846",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Galanteriehändler",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "John",
+        "fullName": "Fanny Matras"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1845/1845-10-23.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1845/1845-10-23_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a97e88325f475477277a6",
+    "uid": "cd72dbba-75d2-437b-8d9d-ecd0b6d72014",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-06-14T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Ferdinand Helm",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "John",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-06-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662f586a8325f475473205bd",
+    "uid": "27be4feb-153f-412a-a0a7-87961055215d",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-10-19T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ferdinand Helm",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "John",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-10-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662fb582fa3118b09425ceeb",
+    "uid": "7b669ecc-8d0c-4848-8e2d-bfb10f5b2d56",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-12-02T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ferdinand Helm",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeac",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Rudloff",
+        "role": "John",
+        "fullName": "Auguste Rudloff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Bedienter",
+        "fullName": "Julius Hennig"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-12-02.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-12-02_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66314549ebcc6a947c875eda",
+    "uid": "05cdfc96-0f34-4d6e-8bf8-29ae91b8a743",
+    "productionId": "3b98be85-41e7-4d73-be13-4a30b71ce056",
+    "title": "Der Student und die Dame",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1851-08-26T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Lady Wilton",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Ferdinand Helm",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Robert Walter",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Grattner",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Clementine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Galanteriehändler",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "John",
+        "fullName": "Hermine Eidlitz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b7f6",
+        "additional": "Pseud. f. Josephe Anne Honoré Duveyrier",
+        "firstName": "",
+        "lastName": "Melesville",
+        "fullName": " Melesville"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1851/1851-08-26.jpeg"
+    ],
+    "comment": ""
+  }
+]

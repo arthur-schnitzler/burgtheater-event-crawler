@@ -1,0 +1,663 @@
+[
+  {
+    "_id": "65c61a65d3ced60fbe1c3681",
+    "uid": "90ebb2d4-3cef-455d-84d0-7327c9199a0f",
+    "productionId": "90ebb2d4-3cef-455d-84d0-7327c9199a0f",
+    "title": "Die Realisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1874-01-10T12:00:00.000Z",
+    "season": "1873/1874",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Franz Werwein",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Robert, sein Sohn",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Julie, seine Tochter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Roderich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Emanuell Knorr",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charlotte",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Friederike",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edmund Wastel",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Löwenberg",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5cc",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Wichert",
+        "fullName": "Ernst Wichert"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0310.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1874/1874-01-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665435a74e11902147166631",
+    "uid": "d22e39cd-59a7-4993-a206-fdfd20665212",
+    "productionId": "90ebb2d4-3cef-455d-84d0-7327c9199a0f",
+    "title": "Die Realisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1874-01-11T10:55:00.000Z",
+    "season": "1873/1874",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Franz Werwein",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Robert, sein Sohn",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Julie, seine Tochter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Roderich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Emanuell Knorr",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charlotte",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Friederike",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edmund Wastel",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Löwenberg",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5cc",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Wichert",
+        "fullName": "Ernst Wichert"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1874/1874-01-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665437ef4e1190214716989a",
+    "uid": "ba345ab3-7863-4908-897c-4eff80ac36b6",
+    "productionId": "90ebb2d4-3cef-455d-84d0-7327c9199a0f",
+    "title": "Die Realisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1874-01-14T10:55:00.000Z",
+    "season": "1873/1874",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Franz Werwein",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Robert, sein Sohn",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Julie, seine Tochter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Roderich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Emanuell Knorr",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charlotte",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Friederike",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edmund Wastel",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Löwenberg",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5cc",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Wichert",
+        "fullName": "Ernst Wichert"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1874/1874-01-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665438f84e1190214716b119",
+    "uid": "bfd37855-c3ea-469b-8c88-2d234cedb54b",
+    "productionId": "90ebb2d4-3cef-455d-84d0-7327c9199a0f",
+    "title": "Die Realisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1874-01-17T10:55:00.000Z",
+    "season": "1873/1874",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Franz Werwein",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Robert, sein Sohn",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Julie, seine Tochter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Roderich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Emanuell Knorr",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charlotte",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Friederike",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edmund Wastel",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Löwenberg",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5cc",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Wichert",
+        "fullName": "Ernst Wichert"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1874/1874-01-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665439724e1190214716bc8e",
+    "uid": "db171f04-d9a6-4f04-9c65-0ab5d8b6c0da",
+    "productionId": "90ebb2d4-3cef-455d-84d0-7327c9199a0f",
+    "title": "Die Realisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1874-01-20T10:55:00.000Z",
+    "season": "1873/1874",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Franz Werwein",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Robert, sein Sohn",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Julie, seine Tochter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Roderich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Emanuell Knorr",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charlotte",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Friederike",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edmund Wastel",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Löwenberg",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5cc",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Wichert",
+        "fullName": "Ernst Wichert"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1874/1874-01-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66543a9a4e1190214716d761",
+    "uid": "2c6abd54-5acb-4a48-abb6-830aa0e97d34",
+    "productionId": "90ebb2d4-3cef-455d-84d0-7327c9199a0f",
+    "title": "Die Realisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1874-01-23T10:55:00.000Z",
+    "season": "1873/1874",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Franz Werwein",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Robert, sein Sohn",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Julie, seine Tochter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Roderich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Emanuell Knorr",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Charlotte",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Friederike",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edmund Wastel",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Löwenberg",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5cc",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Wichert",
+        "fullName": "Ernst Wichert"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1874/1874-01-23.jpeg"
+    ],
+    "comment": ""
+  }
+]

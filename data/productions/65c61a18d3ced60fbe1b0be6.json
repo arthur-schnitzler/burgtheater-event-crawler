@@ -1,0 +1,773 @@
+[
+  {
+    "_id": "65c61a18d3ced60fbe1b0be6",
+    "uid": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "productionId": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "title": "Der verstorbene Lionel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "7",
+    "date": "1859-10-03T12:00:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Notar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Montgiron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lionel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Robertin",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Alice",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Baronin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Edgar",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2ea",
+        "additional": "Pseud. Paoli, Betty",
+        "firstName": "Elisabeth",
+        "lastName": "Branitz",
+        "fullName": "Elisabeth Branitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b837",
+        "additional": "",
+        "firstName": "Charles",
+        "lastName": "Potron",
+        "fullName": "Charles Potron"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0270.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-10-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6661b17b4e1190214728c196",
+    "uid": "aab04ee1-12d1-48bc-9d4d-5d7f6932b813",
+    "productionId": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "title": "Der verstorbene Lionel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-10-04T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Notar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Montgiron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lionel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Robertin",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Alice",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Baronin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Edgar",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2ea",
+        "additional": "Pseud. Paoli, Betty",
+        "firstName": "Elisabeth",
+        "lastName": "Branitz",
+        "fullName": "Elisabeth Branitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b837",
+        "additional": "",
+        "firstName": "Charles",
+        "lastName": "Potron",
+        "fullName": "Charles Potron"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-10-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66461dd4e027ead1c1210375",
+    "uid": "eff63cea-0b79-40d9-9ef8-f29bf12d66b8",
+    "productionId": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "title": "Der verstorbene Lionel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-10-09T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Notar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Montgiron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lionel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Robertin",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Alice",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Baronin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Edgar",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2ea",
+        "additional": "Pseud. Paoli, Betty",
+        "firstName": "Elisabeth",
+        "lastName": "Branitz",
+        "fullName": "Elisabeth Branitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b837",
+        "additional": "",
+        "firstName": "Charles",
+        "lastName": "Potron",
+        "fullName": "Charles Potron"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-10-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66460bc7e027ead1c11f6058",
+    "uid": "8fac7ae1-ccfa-46bf-8680-f5e4caececf7",
+    "productionId": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "title": "Der verstorbene Lionel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-10-14T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Notar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Montgiron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lionel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Robertin",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Alice",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Baronin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Edgar",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2ea",
+        "additional": "Pseud. Paoli, Betty",
+        "firstName": "Elisabeth",
+        "lastName": "Branitz",
+        "fullName": "Elisabeth Branitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b837",
+        "additional": "",
+        "firstName": "Charles",
+        "lastName": "Potron",
+        "fullName": "Charles Potron"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-10-14.jpeg"
+    ],
+    "comment": "Ort der Handlung: Erster Akt, Landhaus bei Rouen; zweiter Akt, in Rouen; dritter Akt, Schloss Gondreville."
+  },
+  {
+    "_id": "6646126ee027ead1c11ff350",
+    "uid": "aafd1e37-dbae-4d88-aab3-7bc825317aed",
+    "productionId": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "title": "Der verstorbene Lionel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-10-21T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Notar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Montgiron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lionel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Robertin",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Alice",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Baronin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Edgar",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2ea",
+        "additional": "Pseud. Paoli, Betty",
+        "firstName": "Elisabeth",
+        "lastName": "Branitz",
+        "fullName": "Elisabeth Branitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b837",
+        "additional": "",
+        "firstName": "Charles",
+        "lastName": "Potron",
+        "fullName": "Charles Potron"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-10-21.jpeg"
+    ],
+    "comment": "Ort der Handlung: Erster Akt, Landhaus bei Rouen; zweiter Akt, in Rouen; dritter Akt, Schloss Gondreville."
+  },
+  {
+    "_id": "66461489e027ead1c1202bae",
+    "uid": "886cb128-3ce7-4413-a43d-05ad3bd95940",
+    "productionId": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "title": "Der verstorbene Lionel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-10-26T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Notar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Montgiron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lionel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Robertin",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Alice",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Baronin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Edgar",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2ea",
+        "additional": "Pseud. Paoli, Betty",
+        "firstName": "Elisabeth",
+        "lastName": "Branitz",
+        "fullName": "Elisabeth Branitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b837",
+        "additional": "",
+        "firstName": "Charles",
+        "lastName": "Potron",
+        "fullName": "Charles Potron"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-10-26.jpeg"
+    ],
+    "comment": "Ort der Handlung: Erster Akt, Landhaus bei Rouen; zweiter Akt, in Rouen; dritter Akt, Schloss Gondreville."
+  },
+  {
+    "_id": "664cef8ce027ead1c1ae5b0a",
+    "uid": "11c8d550-679b-4d80-afde-476196dd24c4",
+    "productionId": "946a1092-ef83-4f6b-8268-8880229de6d5",
+    "title": "Der verstorbene Lionel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-12-06T10:55:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Notar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Montgiron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lionel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Robertin",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Alice",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Baronin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Edgar",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c6",
+        "additional": "",
+        "firstName": "Alois",
+        "lastName": "Berger",
+        "role": "Diener",
+        "fullName": "Alois Berger"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2ea",
+        "additional": "Pseud. Paoli, Betty",
+        "firstName": "Elisabeth",
+        "lastName": "Branitz",
+        "fullName": "Elisabeth Branitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b837",
+        "additional": "",
+        "firstName": "Charles",
+        "lastName": "Potron",
+        "fullName": "Charles Potron"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-12-06.jpeg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,2954 @@
+[
+  {
+    "_id": "65c61c12d3ced60fbe226de6",
+    "uid": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "13",
+    "date": "1935-04-17T12:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Diener",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Bettler Siecherl",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Milchweib",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Die Freude",
+        "fullName": "Philipp Zeska"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0571.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-04-17.jpg"
+    ],
+    "comment": "5 Akte (9 Szenen);\n\"mitwirkend Burgtheater-Orchester und die Wiener Sängerknaben\""
+  },
+  {
+    "_id": "66a10bb06af2b0e29f6c09cc",
+    "uid": "53ac7d13-2fff-4858-bbb8-80c3d3acec7d",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-04-18T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Diener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Diener",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Bettler Siecherl",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Milchweib",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Die Freude",
+        "fullName": "Philipp Zeska"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-04-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a10f3c6af2b0e29f6c626d",
+    "uid": "3da1d1d1-e061-464a-8e58-53556d18f224",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-04-21T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Gerichtsdiener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-04-21.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-04-21_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a10c456af2b0e29f6c18db",
+    "uid": "2b2d5a4f-6d82-48e1-96b1-3a0bd1168790",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-04-25T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Diener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-04-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a10cf36af2b0e29f6c2968",
+    "uid": "fd7be2a8-af4d-42ff-abc1-4cbe557dc057",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-04-27T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Diener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-04-27.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-04-27_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a10f3c6af2b0e29f6c6251",
+    "uid": "a28d3209-e478-4b07-8afd-907f26824716",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-05-03T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Diener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-05-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a111226af2b0e29f6c91bf",
+    "uid": "393c7c31-98ef-465a-a784-0f51670f3e0b",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-05-07T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Diener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-05-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a1121e6af2b0e29f6ca9f2",
+    "uid": "aaa6200c-7a9d-47f1-8d83-d3043c02960d",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-05-09T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Treville",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Diener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-05-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a115646af2b0e29f6cf22c",
+    "uid": "00e11847-ecbc-4182-b046-9605199698ec",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-05-19T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Diener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-05-19.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-05-19_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a1355d6af2b0e29f6f9341",
+    "uid": "2d3685af-a874-435b-8f65-79b212489a25",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-05-21T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener der Gesandtschaft",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener auf Mártonvásár",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Gerichtsdiener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      },
+      {
+        "_id": "66a135a283f66cc3699d0edf",
+        "firstName": "",
+        "lastName": "Burgtheater-Orchester",
+        "additional": "",
+        "fullName": " Burgtheater-Orchester",
+        "role": "Mitwirkende"
+      },
+      {
+        "_id": "65983a4f51cd38b410370408",
+        "firstName": "",
+        "lastName": "Wiener Sängerknaben",
+        "additional": "",
+        "fullName": " Wiener Sängerknaben",
+        "role": "Mitwirkende"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-05-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a139996af2b0e29f6fec9a",
+    "uid": "496cd879-298f-42fd-a2bf-6b9b553240d4",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-06-07T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener der Gesandtschaft",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener auf Mártonvásár",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Tschunkl",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Gerichtsdiener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      },
+      {
+        "_id": "66a135a283f66cc3699d0edf",
+        "firstName": "",
+        "lastName": "Burgtheater-Orchester",
+        "additional": "",
+        "fullName": " Burgtheater-Orchester",
+        "role": "Mitwirkende"
+      },
+      {
+        "_id": "65983a4f51cd38b410370408",
+        "firstName": "",
+        "lastName": "Wiener Sängerknaben",
+        "additional": "",
+        "fullName": " Wiener Sängerknaben",
+        "role": "Mitwirkende"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-06-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a13a1e6af2b0e29f6ff7e2",
+    "uid": "c0bd395b-85a4-4876-b1cf-f2c67c87ebf2",
+    "productionId": "37ff8d8a-e6fc-4046-8cfb-2bccf52e0bc9",
+    "title": "Beethoven",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-06-14T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Beethoven",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Gräfin Guicciardi",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Gräfin Therese Brunswick",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95d",
+        "additional": "",
+        "firstName": "Anny",
+        "lastName": "Hartmann",
+        "role": "Gräfin Josephine Brunswick",
+        "fullName": "Anny Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Fürst Lichnowsky",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Graf Guicciardi",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Graf Deym",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Graf Gallenberg",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gräfin Battianyi",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "General Bernadotte",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Kreutzer",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Treville",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Französischer Kurier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Diener der Gesandtschaft",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Beethoven-Neffe Karl",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Johanna Beethoven",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Wenzel Herzog",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Heiduck",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Diener auf Mártonvásár",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Tschunkl",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bolliberger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Gerichtsdiener",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Bonaparte",
+        "fullName": "Eduard Volters"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostümbildner"
+      },
+      {
+        "_id": "66a135a283f66cc3699d0edf",
+        "firstName": "",
+        "lastName": "Burgtheater-Orchester",
+        "additional": "",
+        "fullName": " Burgtheater-Orchester",
+        "role": "Mitwirkende"
+      },
+      {
+        "_id": "65983a4f51cd38b410370408",
+        "firstName": "",
+        "lastName": "Wiener Sängerknaben",
+        "additional": "",
+        "fullName": " Wiener Sängerknaben",
+        "role": "Mitwirkende"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b81f",
+        "additional": "",
+        "firstName": "Hermann Heinz",
+        "lastName": "Ortner",
+        "fullName": "Hermann Heinz Ortner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-06-14.jpg"
+    ],
+    "comment": "9 Szenen"
+  }
+]

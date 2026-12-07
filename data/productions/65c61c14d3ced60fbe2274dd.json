@@ -1,0 +1,788 @@
+[
+  {
+    "_id": "65c61c14d3ced60fbe2274dd",
+    "uid": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "productionId": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "title": "Tageszeiten der Liebe",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "7",
+    "date": "1935-03-16T12:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Anna",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Mario",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vater",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Mutter",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Kleine Schwester",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Paolino",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Dienstmädchen",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "657b970f51cd38b410dfd7f6",
+        "firstName": "Harry",
+        "lastName": "Kahn",
+        "additional": "",
+        "fullName": "Harry Kahn",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "fullName": "Ulrich Bettac",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4dd",
+        "additional": "",
+        "firstName": "Dario",
+        "lastName": "Niccodemi",
+        "fullName": "Dario Niccodemi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0571.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000076.jpg"
+    ],
+    "comment": "Harfensolo: Louise Zeidler-Dreyer"
+  },
+  {
+    "_id": "66a00c096af2b0e29f5747bb",
+    "uid": "a90d525e-793e-47dc-a8b8-f4b68245a7a3",
+    "productionId": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "title": "Tageszeiten der Liebe",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-03-20T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Anna",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Mario",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Der Vater",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Die Mutter",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Die kleine Schwester",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Paolino",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Dienstmädchen",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "657b970f51cd38b410dfd7f6",
+        "firstName": "Harry",
+        "lastName": "Kahn",
+        "additional": "",
+        "fullName": "Harry Kahn",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4dd",
+        "additional": "",
+        "firstName": "Dario",
+        "lastName": "Niccodemi",
+        "fullName": "Dario Niccodemi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000081.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a010866af2b0e29f57a7f4",
+    "uid": "1d6f5ccd-54bf-4ab4-8e65-b24c4404638e",
+    "productionId": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "title": "Tageszeiten der Liebe",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-03-21T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Anna",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Mario",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Der Vater",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Die Mutter",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Die kleine Schwester",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Paolino",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Dienstmädchen",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "657b970f51cd38b410dfd7f6",
+        "firstName": "Harry",
+        "lastName": "Kahn",
+        "additional": "",
+        "fullName": "Harry Kahn",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4dd",
+        "additional": "",
+        "firstName": "Dario",
+        "lastName": "Niccodemi",
+        "fullName": "Dario Niccodemi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000082.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a010ae6af2b0e29f57ab43",
+    "uid": "c3fcc100-43fe-4ad6-a96d-4973c80ad3a8",
+    "productionId": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "title": "Tageszeiten der Liebe",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-03-24T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Anna",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Mario",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vater",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Mutter",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Kleine Schwester",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Paolino",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Dienstmädchen",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "657b970f51cd38b410dfd7f6",
+        "firstName": "Harry",
+        "lastName": "Kahn",
+        "additional": "",
+        "fullName": "Harry Kahn",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "fullName": "Ulrich Bettac",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024b25f",
+        "additional": "",
+        "firstName": "Louise",
+        "lastName": "Zeidler-Dreyer",
+        "fullName": "Louise Zeidler-Dreyer",
+        "role": "Harfensolo"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4dd",
+        "additional": "",
+        "firstName": "Dario",
+        "lastName": "Niccodemi",
+        "fullName": "Dario Niccodemi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000085.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a010e86af2b0e29f57b039",
+    "uid": "0e1469d0-e55d-4a59-8508-08158ab371bd",
+    "productionId": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "title": "Tageszeiten der Liebe",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-03-27T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Anna",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Mario",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Der Vater",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Die Mutter",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Die kleine Schwester",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Paolino",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Dienstmädchen",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "657b970f51cd38b410dfd7f6",
+        "firstName": "Harry",
+        "lastName": "Kahn",
+        "additional": "",
+        "fullName": "Harry Kahn",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4dd",
+        "additional": "",
+        "firstName": "Dario",
+        "lastName": "Niccodemi",
+        "fullName": "Dario Niccodemi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000087.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a0112b6af2b0e29f57b661",
+    "uid": "60933f1a-08ed-47bd-9716-71ee969b1b16",
+    "productionId": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "title": "Tageszeiten der Liebe",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-03-28T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Anna",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Mario",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Der Vater",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Die Mutter",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Die kleine Schwester",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Paolino",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Dienstmädchen",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "657b970f51cd38b410dfd7f6",
+        "firstName": "Harry",
+        "lastName": "Kahn",
+        "additional": "",
+        "fullName": "Harry Kahn",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4dd",
+        "additional": "",
+        "firstName": "Dario",
+        "lastName": "Niccodemi",
+        "fullName": "Dario Niccodemi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000088.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a014b46af2b0e29f580135",
+    "uid": "28863005-6722-4b25-8a4b-8fbefe234dcd",
+    "productionId": "ec11943a-2f8c-425b-a2d6-ddf3d7e6d771",
+    "title": "Tageszeiten der Liebe",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-04-05T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Anna",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Mario",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Der Vater",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Die Mutter",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Die kleine Schwester",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Paolino",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Dienstmädchen",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "657b970f51cd38b410dfd7f6",
+        "firstName": "Harry",
+        "lastName": "Kahn",
+        "additional": "",
+        "fullName": "Harry Kahn",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4dd",
+        "additional": "",
+        "firstName": "Dario",
+        "lastName": "Niccodemi",
+        "fullName": "Dario Niccodemi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000096.jpg"
+    ],
+    "comment": ""
+  }
+]

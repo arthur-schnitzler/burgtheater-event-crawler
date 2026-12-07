@@ -1,0 +1,6422 @@
+[
+  {
+    "_id": "65c61b44d3ced60fbe1f5545",
+    "uid": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "13",
+    "date": "1914-12-10T12:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Cherusker",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0444.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c5e86cd334071f751f308",
+    "uid": "6ea2ae4b-62a9-4d9b-b83b-36e76c6c2c8b",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-12-12T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Thusnelda",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Cherusker",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c5f4ccd334071f7520284",
+    "uid": "82e2962d-5f84-447b-8a0b-5793f9edd4ea",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-12-13T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Cherusker",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c6041cd334071f75216aa",
+    "uid": "b1ba322f-bf7f-45ca-9dc0-c7b29da75f32",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-12-19T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Thusnelda",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cherusker",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cherusker",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c61e5cd334071f752385c",
+    "uid": "c7c1803e-39f1-4e74-8192-6a11c52a6bdb",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-12-25T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Cherusker",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c64a2cd334071f752709f",
+    "uid": "667e9edb-8740-4ef2-9533-26adba2c6dea",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-01-02T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cherusker",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-01-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667db3dccd334071f76e5549",
+    "uid": "e8a94c30-cf0d-454b-9f38-a7e676262ba3",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-01-07T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cherusker",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-01-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c8147cd334071f754a94c",
+    "uid": "979b1ddf-10b5-4ea4-bb86-9bc7f749ab37",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-01-24T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hermann, Fürst der Cherusker",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Thusnelda, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold, sein Knabe",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart, sein Knabe",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard, sein Rat",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert, ein anderer cheruskischer Anführer",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud, Frau der Thusnelda",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha, Frau der Thusnelda",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod, Fürst der Sueven, Verbündeter des Hermann",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin, sein Rat",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar, ein suevischer Hauptmann",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf, Fürst der Ratten",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar, Fürst der Sicambrier",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert, Fürst der Marsen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar, Fürst der Brukterer",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust, Fürst der Cimbern",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar, Fürst der Nervier",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan, Fürst der Ubier",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Quintilius Varus, römischer Feldherr",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius, Legat von Rom",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Scäpio, sein Geheimschreiber",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius, römischer Anführer",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus, römischer Anführer",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold, ein Waffenschmied",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich, ein Zwingerwärter",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Eine Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Cherusker",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Ein Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Ein suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Eine Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Ein römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-01-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667cff19cd334071f75e3475",
+    "uid": "03290caa-c1a7-4b3c-988d-bcd5eec70cf9",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-02-25T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hermann, Fürst der Cherusker",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda, seine Gemahlin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold, sein Knabe",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart, sein Knabe",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard, sein Rat",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert, ein anderer cheruskischer Anführer",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud, Frau der Thusnelda",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha, Frau der Thusnelda",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod, Fürst der Sueven, Verbündeter des Hermann",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin, sein Rat",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar, ein suevischer Hauptmann",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf, Fürst der Ratten",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar, Fürst der Sicambrier",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert, Fürst der Marsen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar, Fürst der Brukterer",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust, Fürst der Cimbern",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar, Fürst der Nervier",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan, Fürst der Ubier",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Quintilius Varus, römischer Feldherr",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius, Legat von Rom",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Scäpio, sein Geheimschreiber",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius, römischer Anführer",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus, römischer Anführer",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold, ein Waffenschmied",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich, ein Zwingerwärter",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Eine Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cherusker",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Ein Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Ein suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Eine Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Ein römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-02-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d169ccd334071f760314d",
+    "uid": "b927bed2-8be1-48b4-a659-fa9929a89b19",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-03-25T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hermann, Fürst der Cherusker",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Thusnelda, seine Gemahlin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold, sein Knabe",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6567c2060080658502141abe",
+        "firstName": "Stephanie",
+        "lastName": "Liebal (Libal)",
+        "additional": "",
+        "role": "Adelhart, sein Knabe",
+        "fullName": "Stephanie Liebal (Libal)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard, sein Rat",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Winfried",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert, ein anderer cheruskischer Anführer",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud, Frau der Thusnelda",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha, Frau der Thusnelda",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod, Fürst der Sueven, Verbündeter des Hermann",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin, sein Rat",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar, ein suevischer Hauptmann",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf, Fürst der Ratten",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar, Fürst der Sicambrier",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert, Fürst der Marsen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar, Fürst der Brukterer",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust, Fürst der Cimbern",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar, Fürst der Nervier",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan, Fürst der Ubier",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Quintilius Varus, römischer Feldherr",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius, Legat von Rom",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Scäpio, sein Geheimschreiber",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius, römischer Anführer",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus, römischer Anführer",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold, ein Waffenschmied",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich, ein Zwingerwärter",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Eine Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cherusker",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Ein Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Ein suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Eine Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Cheruskische Männer",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeff",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Schebek",
+        "role": "Cheruskische Boten",
+        "fullName": "Ferdinand Schebek"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Ein römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Römische Boten",
+        "fullName": "Josef Mark"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-03-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d1a21cd334071f7608017",
+    "uid": "fed3d342-50f4-432f-8ff4-350b49a720da",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-05-08T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Hermann, Fürst der Cherusker",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda, seine Gemahlin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold, sein Knabe",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab19",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Kraft",
+        "role": "Adelhart, sein Knabe",
+        "fullName": "Marie Kraft"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard, sein Rat",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Winfried",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert, ein anderer cheruskischer Anführer",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud, Frau der Thusnelda",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha, Frau der Thusnelda",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod, Fürst der Sueven, Verbündeter des Hermann",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin, sein Rat",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar, ein suevischer Hauptmann",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf, Fürst der Ratten",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar, Fürst der Sicambrier",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert, Fürst der Marsen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar, Fürst der Brukterer",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust, Fürst der Cimbern",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar, Fürst der Nervier",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan, Fürst der Ubier",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Quintilius Varus, römischer Feldherr",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius, Legat von Rom",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Scäpio, sein Geheimschreiber",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius, römischer Anführer",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus, römischer Anführer",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold, ein Waffenschmied",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich, ein Zwingerwärter",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Eine Alraune",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cherusker",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Cherusker",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab06",
+        "additional": "1900-1922",
+        "firstName": "Franz",
+        "lastName": "Kordan",
+        "role": "Ein Herold",
+        "fullName": "Franz Kordan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Ein suevischer Hauptmann",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Eine Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adca",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Pick",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Pick"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Männer",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9bf",
+        "additional": "1907-1936",
+        "firstName": "Ludwig",
+        "lastName": "Hetsey",
+        "role": "Vettern Teutholds",
+        "fullName": "Ludwig Hetsey"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Cheruskische Boten",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Römische Feldherren",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Ein römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Römische Boten",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-05-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d4959cd334071f764d959",
+    "uid": "9b07d101-b0da-4aea-a079-fc0e0b4660f9",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-01-18T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Thusnelda",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab29",
+        "additional": "1912-1920, Kinderrollen",
+        "firstName": "Wilhelmine",
+        "lastName": "Krall",
+        "role": "Adelhart",
+        "fullName": "Wilhelmine Krall"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ff",
+        "additional": "",
+        "firstName": "Gustav Adolf",
+        "lastName": "Winterstein",
+        "role": "Winfried",
+        "fullName": "Gustav Adolf Winterstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Quintilius Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Scäpio",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Alraune",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Cherusker",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Cherusker",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "656c28ec0080658502310d06",
+        "firstName": "Franz",
+        "lastName": "Füssel",
+        "additional": "",
+        "role": "Herold",
+        "fullName": "Franz Füssel"
+      },
+      {
+        "_id": "6504166ba47588ad6024af1d",
+        "additional": "1911-1933",
+        "firstName": "Franz",
+        "lastName": "Schlesinger",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Franz Schlesinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b256",
+        "additional": "auch Ella",
+        "firstName": "Eleonora",
+        "lastName": "Zartl",
+        "role": "Junge Mädchen",
+        "fullName": "Eleonora Zartl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Männer",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8f0",
+        "additional": "",
+        "firstName": "Egon",
+        "lastName": "Grosskopf",
+        "role": "Vettern Teutholds",
+        "fullName": "Egon Grosskopf"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba8",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Leicht",
+        "role": "Cheruskische Boten",
+        "fullName": "Wilhelm Leicht"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Römische Boten",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-01-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667bb49acd334071f742d9c7",
+    "uid": "5bf5c779-a2e4-4201-9fdd-2cd6b199325d",
+    "productionId": "667bd964-b7e4-4528-818d-83e9a6362199",
+    "title": "Die Hermannsschlacht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-04-01T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Fürst Hermann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Thusnelda, seine Gemahlin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Rinold",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab29",
+        "additional": "1912-1920, Kinderrollen",
+        "firstName": "Wilhelmine",
+        "lastName": "Krall",
+        "role": "Adelhart",
+        "fullName": "Wilhelmine Krall"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Eginhard, sein Rat",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Luitgar",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Astolf",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ff",
+        "additional": "",
+        "firstName": "Gustav Adolf",
+        "lastName": "Winterstein",
+        "role": "Winfried",
+        "fullName": "Gustav Adolf Winterstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Egbert",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Gertrud",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Bertha",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Marbod",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Attarin, sein Rat",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Komar",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Wolf",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thuiskomar",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Dagobert",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Selgar",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Fust",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gueltar",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Aristan",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Varus",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Ventidius",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Scäpio",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Septimius",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76a",
+        "additional": "1905-1940",
+        "firstName": "Ernst",
+        "lastName": "Eckbauer",
+        "role": "Crassus",
+        "fullName": "Ernst Eckbauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Teuthold",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Hally",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Childerich, ein Zwingerwärter",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Alraune",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Cherusker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Cherusker",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Cherusker",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Älteste von Teutoburg",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Cheruskische Hauptleute",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "656c28ec0080658502310d06",
+        "firstName": "Franz",
+        "lastName": "Füssel",
+        "additional": "",
+        "role": "Herold",
+        "fullName": "Franz Füssel"
+      },
+      {
+        "_id": "6504166ba47588ad6024af1d",
+        "additional": "1911-1933",
+        "firstName": "Franz",
+        "lastName": "Schlesinger",
+        "role": "Suevischer Hauptmann",
+        "fullName": "Franz Schlesinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Greis",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe5",
+        "additional": "",
+        "firstName": "Henriette",
+        "lastName": "Liesenberg",
+        "role": "Mutter",
+        "fullName": "Henriette Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b256",
+        "additional": "auch Ella",
+        "firstName": "Eleonora",
+        "lastName": "Zartl",
+        "role": "Junge Mädchen",
+        "fullName": "Eleonora Zartl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a783",
+        "additional": "",
+        "firstName": "Fräulein",
+        "lastName": "Ehre",
+        "role": "Junge Mädchen",
+        "fullName": "Fräulein Ehre"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Männer",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Männer",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a588",
+        "additional": "1905-1921",
+        "firstName": "Karl",
+        "lastName": "Baum",
+        "role": "Vettern Teutholds",
+        "fullName": "Karl Baum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8f0",
+        "additional": "",
+        "firstName": "Egon",
+        "lastName": "Grosskopf",
+        "role": "Vettern Teutholds",
+        "fullName": "Egon Grosskopf"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Cheruskische Boten",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba8",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Leicht",
+        "role": "Cheruskische Boten",
+        "fullName": "Wilhelm Leicht"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Cheruskische Boten",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Römische Feldherren",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Römische Feldherren",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Römischer Hauptmann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Römische Boten",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Römische Boten",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9af4",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Holz",
+        "fullName": "Arthur Holz",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b43f",
+        "additional": "",
+        "firstName": "Heinrich von",
+        "lastName": "Kleist",
+        "fullName": "Heinrich von Kleist"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-04-01.jpg"
+    ],
+    "comment": ""
+  }
+]

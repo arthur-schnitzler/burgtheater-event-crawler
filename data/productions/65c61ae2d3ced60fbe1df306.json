@@ -1,0 +1,617 @@
+[
+  {
+    "_id": "65c61ae2d3ced60fbe1df306",
+    "uid": "36b8635f-2a62-4312-bf82-d3eec8a56aba",
+    "productionId": "36b8635f-2a62-4312-bf82-d3eec8a56aba",
+    "title": "Neigung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1898-03-24T12:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Köstler",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Anna, Seine Frau",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Deren Kinder",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Deren Kinder",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a524",
+        "additional": "1881-1945",
+        "firstName": "Helene",
+        "lastName": "Ansion",
+        "role": "Deren Kinder",
+        "fullName": "Helene Ansion"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Dr. Weissl",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Hans",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5fd",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Blaha",
+        "role": "Marie",
+        "fullName": "Anna Blaha"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Lisl",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b684",
+        "additional": "",
+        "firstName": "Jakob Julius",
+        "lastName": "David",
+        "fullName": "Jakob Julius David"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0387.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666f3caecd334071f7421ba0",
+    "uid": "74ffa1b8-660c-4f77-a867-63a1f826001c",
+    "productionId": "36b8635f-2a62-4312-bf82-d3eec8a56aba",
+    "title": "Neigung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-03-25T11:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Köstler",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Anna, Seine Frau",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Deren Kinder",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Deren Kinder",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a524",
+        "additional": "1881-1945",
+        "firstName": "Helene",
+        "lastName": "Ansion",
+        "role": "Deren Kinder",
+        "fullName": "Helene Ansion"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Dr. Weissl",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Hans",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5fd",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Blaha",
+        "role": "Marie",
+        "fullName": "Anna Blaha"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Lisl",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b684",
+        "additional": "",
+        "firstName": "Jakob Julius",
+        "lastName": "David",
+        "fullName": "Jakob Julius David"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-25.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-25_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666f3c33cd334071f7420f04",
+    "uid": "6427ad93-b2ca-49bd-89ae-118a4078c1e8",
+    "productionId": "36b8635f-2a62-4312-bf82-d3eec8a56aba",
+    "title": "Neigung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-03-30T11:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Köstler",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Anna, Seine Frau",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Deren Kinder",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Deren Kinder",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a524",
+        "additional": "1881-1945",
+        "firstName": "Helene",
+        "lastName": "Ansion",
+        "role": "Deren Kinder",
+        "fullName": "Helene Ansion"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Dr. Weissl",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Hans",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5fd",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Blaha",
+        "role": "Marie",
+        "fullName": "Anna Blaha"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Lisl",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b684",
+        "additional": "",
+        "firstName": "Jakob Julius",
+        "lastName": "David",
+        "fullName": "Jakob Julius David"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666f3d01cd334071f74223bc",
+    "uid": "6eb5a21e-da4a-450f-b6f8-80403e78e811",
+    "productionId": "36b8635f-2a62-4312-bf82-d3eec8a56aba",
+    "title": "Neigung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-03-31T11:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Köstler",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Anna, Seine Frau",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Deren Kinder",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Deren Kinder",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a524",
+        "additional": "1881-1945",
+        "firstName": "Helene",
+        "lastName": "Ansion",
+        "role": "Deren Kinder",
+        "fullName": "Helene Ansion"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Dr. Weissl",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Hans",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5fd",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Blaha",
+        "role": "Marie",
+        "fullName": "Anna Blaha"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Lisl",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b684",
+        "additional": "",
+        "firstName": "Jakob Julius",
+        "lastName": "David",
+        "fullName": "Jakob Julius David"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-31.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-31_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c0f8ecd334071f70277ae",
+    "uid": "b6e125bf-8d19-451c-b233-31371e3577f9",
+    "productionId": "36b8635f-2a62-4312-bf82-d3eec8a56aba",
+    "title": "Neigung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-04-24T11:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Köstler",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Anna, Seine Frau",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Deren Kinder",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Deren Kinder",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a524",
+        "additional": "1881-1945",
+        "firstName": "Helene",
+        "lastName": "Ansion",
+        "role": "Deren Kinder",
+        "fullName": "Helene Ansion"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Dr. Weissl",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Hans",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5fd",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Blaha",
+        "role": "Marie",
+        "fullName": "Anna Blaha"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Lisl",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b684",
+        "additional": "",
+        "firstName": "Jakob Julius",
+        "lastName": "David",
+        "fullName": "Jakob Julius David"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-04-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666fe94dcd334071f74f7d1a",
+    "uid": "391f6b28-80c6-4d84-bd66-57f9964642a9",
+    "productionId": "36b8635f-2a62-4312-bf82-d3eec8a56aba",
+    "title": "Neigung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-10-04T11:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Köstler",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Anna, Seine Frau",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Deren Kinder",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Deren Kinder",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a524",
+        "additional": "1881-1945",
+        "firstName": "Helene",
+        "lastName": "Ansion",
+        "role": "Deren Kinder",
+        "fullName": "Helene Ansion"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Dr. Weissl",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Hans",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5fd",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Blaha",
+        "role": "Marie",
+        "fullName": "Anna Blaha"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Lisl",
+        "fullName": "Anna Kallina"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b684",
+        "additional": "",
+        "firstName": "Jakob Julius",
+        "lastName": "David",
+        "fullName": "Jakob Julius David"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-10-04.jpg"
+    ],
+    "comment": ""
+  }
+]

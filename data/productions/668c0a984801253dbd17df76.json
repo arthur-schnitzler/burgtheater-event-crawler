@@ -1,0 +1,2863 @@
+[
+  {
+    "_id": "66ab72336af2b0e29f410ca7",
+    "uid": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "",
+    "date": "1923-12-06T12:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "651691d696c724dc0090cedb",
+        "firstName": "Felix",
+        "lastName": "Müller",
+        "additional": "",
+        "role": "Gäste der Konditorei",
+        "fullName": "Felix Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0488.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1923/00000264.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c0a984801253dbd17df76",
+    "uid": "d573d7d2-4107-466b-89e7-3380dddc86fd",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-01-01T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c13eb4801253dbd18a722",
+    "uid": "b15c30d9-a9cc-4c34-a4a3-c5ca1a8383d2",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-01-03T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000004.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c149b4801253dbd18b730",
+    "uid": "89bd7c76-0598-4e59-bf89-62dea6c0870c",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-01-07T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000009.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c15434801253dbd18c682",
+    "uid": "ea58a83d-1f60-4855-9e4d-411e6437996f",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-01-11T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Manci",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Pista",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000013.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c17274801253dbd18eed7",
+    "uid": "be5f5e5e-14d7-4e89-97bf-96d815a9e541",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-01-23T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Viola",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Konyai",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Pista",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Ein Herr",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000024.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c19404801253dbd19211c",
+    "uid": "12159702-07a1-4a47-bb0d-5e52819002e0",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-02-17T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f8",
+        "additional": "1924-1925",
+        "firstName": "Lotte",
+        "lastName": "Holbrandt",
+        "role": "Julis",
+        "fullName": "Lotte Holbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Altes Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Gäste der Konditorei",
+        "fullName": "Gisela Wilke"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000049.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c21804801253dbd19cba3",
+    "uid": "69f5ace2-4d9e-4353-bb53-a657bae04b49",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-03-15T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f8",
+        "additional": "1924-1925",
+        "firstName": "Lotte",
+        "lastName": "Holbrandt",
+        "role": "Irma",
+        "fullName": "Lotte Holbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Herr",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gäste der Konditorei",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000073.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c25874801253dbd1a21a7",
+    "uid": "e49ba12e-be2e-4b89-bb66-5b9cde962acf",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-04-01T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Gabi",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f8",
+        "additional": "1924-1925",
+        "firstName": "Lotte",
+        "lastName": "Holbrandt",
+        "role": "Irma",
+        "fullName": "Lotte Holbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Julis",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a716",
+        "additional": "1923",
+        "firstName": "Anjo",
+        "lastName": "Dick",
+        "role": "Ali",
+        "fullName": "Anjo Dick"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000091.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c43bd4801253dbd1c7015",
+    "uid": "08e6117d-b126-4bfc-9fa0-f6dc622a54cc",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-04-21T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Gabi",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f8",
+        "additional": "1924-1925",
+        "firstName": "Lotte",
+        "lastName": "Holbrandt",
+        "role": "Julis",
+        "fullName": "Lotte Holbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Pista",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b20",
+        "additional": "",
+        "firstName": "Edmund",
+        "lastName": "Lindner",
+        "role": "Ali",
+        "fullName": "Edmund Lindner"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000111.jpg"
+    ],
+    "comment": "Nachmittags 3 Uhr"
+  },
+  {
+    "_id": "668d0a234801253dbd2bc398",
+    "uid": "a46f36bf-603f-4eaa-a549-31d1fcd5f77c",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-04-29T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Gabi",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Viola",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Manci",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Julis",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Pista",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Altes Fräulein",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Ein Herr",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b20",
+        "additional": "",
+        "firstName": "Edmund",
+        "lastName": "Lindner",
+        "role": "Ali",
+        "fullName": "Edmund Lindner"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000121.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668d79d56af2b0e29fdafedc",
+    "uid": "997c589d-74d4-4c36-bbe1-e2032de06027",
+    "productionId": "5ef26a83-78ae-4312-8995-0f0956c7db33",
+    "title": "Die kleine Konditorei",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1924-06-12T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Mascha",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024adb0",
+        "additional": "1923-1925",
+        "firstName": "Emmy",
+        "lastName": "Percy",
+        "role": "Gabi",
+        "fullName": "Emmy Percy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Tommy",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Braemer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Jancsi",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Irma",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Viola",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82b",
+        "additional": "1923-1924",
+        "firstName": "Hilde",
+        "lastName": "Franker",
+        "role": "Manci",
+        "fullName": "Hilde Franker"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f8",
+        "additional": "1924-1925",
+        "firstName": "Lotte",
+        "lastName": "Holbrandt",
+        "role": "Julis",
+        "fullName": "Lotte Holbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Konyai",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a773",
+        "additional": "1922-1926",
+        "firstName": "Willy",
+        "lastName": "Eichberger (Simon)",
+        "role": "Pista",
+        "fullName": "Willy Eichberger (Simon)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Dienstmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Altes Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Das Fräulein",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Lehrling",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Ein Herr",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b20",
+        "additional": "",
+        "firstName": "Edmund",
+        "lastName": "Lindner",
+        "role": "Ali",
+        "fullName": "Edmund Lindner"
+      },
+      {
+        "_id": "6578a9d9008065850244627d",
+        "firstName": "Magdalene",
+        "lastName": "Gröbner",
+        "additional": "1923-1927",
+        "role": "Kleines Mädchen",
+        "fullName": "Magdalene Gröbner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gäste der Konditorei",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Gäste der Konditorei",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Gäste der Konditorei",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Gäste der Konditorei",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "657cdf0051cd38b410e092ef",
+        "firstName": "Alexandrine",
+        "lastName": "Rasim",
+        "additional": "1923-1926",
+        "role": "Gäste der Konditorei",
+        "fullName": "Alexandrine Rasim"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75f",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Horvat",
+        "fullName": "Heinrich Horvat",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "fullName": "Karl Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b734",
+        "additional": "",
+        "firstName": "Eugen",
+        "lastName": "Heltai",
+        "fullName": "Eugen Heltai"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1924/00000160.jpg"
+    ],
+    "comment": ""
+  }
+]

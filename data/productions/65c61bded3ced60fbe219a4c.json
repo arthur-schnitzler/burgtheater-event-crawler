@@ -1,0 +1,65 @@
+[
+  {
+    "_id": "65c61bded3ced60fbe219a4c",
+    "uid": "6c49113f-5c1b-4005-a525-7abc529a6d7c",
+    "productionId": "6c49113f-5c1b-4005-a525-7abc529a6d7c",
+    "title": "Kain",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "1",
+    "date": "1931-04-17T12:00:00.000Z",
+    "season": "1930/1931",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Adam",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Eva ",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Kain",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Abel",
+        "fullName": "Paul Hartmann"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5da",
+        "additional": "Autor",
+        "firstName": "Anton",
+        "lastName": "Wildgans",
+        "fullName": "Anton Wildgans"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0536.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1931/1931-04-17.jpg"
+    ],
+    "comment": "Festvorstellung zum 50. Geburtstag von Anton Wildgans"
+  }
+]

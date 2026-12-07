@@ -1,0 +1,473 @@
+[
+  {
+    "_id": "65c61a42d3ced60fbe1babe2",
+    "uid": "6c32fb18-1836-4484-8679-de0c82f3f392",
+    "productionId": "6c32fb18-1836-4484-8679-de0c82f3f392",
+    "title": "Revanche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "5",
+    "date": "1866-09-21T12:00:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Königin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Provence",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Gaston",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Marquise",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leontine",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lilli",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Maria",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Kammerdiener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0291.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-09-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cc6e1e027ead1c1ab0666",
+    "uid": "9cafe8e5-e894-4db7-acfb-19932f112419",
+    "productionId": "6c32fb18-1836-4484-8679-de0c82f3f392",
+    "title": "Revanche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-09-22T11:07:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Königin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Provence",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Gaston",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Marquise",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leontine",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lilli",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Maria",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Kammerdiener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-09-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cc76ae027ead1c1ab120a",
+    "uid": "77a09efa-7316-4373-9ed5-416f843de79b",
+    "productionId": "6c32fb18-1836-4484-8679-de0c82f3f392",
+    "title": "Revanche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-09-25T11:07:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Königin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Provence",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Gaston",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Marquise",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leontine",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lilli",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Maria",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Kammerdiener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-09-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cc797e027ead1c1ab168f",
+    "uid": "08619af4-092e-40f7-b245-b064a6c3dfd1",
+    "productionId": "6c32fb18-1836-4484-8679-de0c82f3f392",
+    "title": "Revanche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-09-28T11:07:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Königin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Provence",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Gaston",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Marquise",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leontine",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lilli",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Maria",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Kammerdiener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-09-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cc80de027ead1c1ab21d5",
+    "uid": "1536c773-ce5b-46cc-b6dd-d9d0fc941d01",
+    "productionId": "6c32fb18-1836-4484-8679-de0c82f3f392",
+    "title": "Revanche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-10-02T11:07:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Königin",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Provence",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Gaston",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Marquise",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leontine",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lilli",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Maria",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Kammerdiener",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-10-02.jpeg"
+    ],
+    "comment": ""
+  }
+]

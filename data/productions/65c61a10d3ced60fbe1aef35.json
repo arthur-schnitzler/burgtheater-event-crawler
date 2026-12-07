@@ -1,0 +1,995 @@
+[
+  {
+    "_id": "65c61a10d3ced60fbe1aef35",
+    "uid": "7295bfc1-905d-43d0-ac47-b08dc588ff70",
+    "productionId": "7295bfc1-905d-43d0-ac47-b08dc588ff70",
+    "title": "Pierres de Straß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "5",
+    "date": "1858-03-20T12:00:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Josef Strasser",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Frau Strasser",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Marie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Franzl",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Terloni",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albus",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Dollond",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Von Sternfels",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Professor Gerneck",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Obrist-Wachtmeister",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Roter Domino",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Gelber Domino",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Grüner Domino",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Schwarzer Domino",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Wachtmeister",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Gäste",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Gäste",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Gäste",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Lakaien",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Lakaien",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hausknecht",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b541",
+        "additional": "Pseud. f. Adolf Schmiedl",
+        "firstName": "Karl Eduard",
+        "lastName": "Salmoser",
+        "fullName": "Karl Eduard Salmoser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0267.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-03-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6643323ee027ead1c1e5af6a",
+    "uid": "f8522c81-9570-4950-81e7-44d00888b5d5",
+    "productionId": "7295bfc1-905d-43d0-ac47-b08dc588ff70",
+    "title": "Pierres de Straß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-03-21T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Josef Strasser",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Frau Strasser",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Marie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Franzl",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Terloni",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albus",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Dollond",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Von Sternfels",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Professor Gerneck",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Obrist-Wachtmeister",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Roter Domino",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Gelber Domino",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Grüner Domino",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Schwarzer Domino",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Wachtmeister",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Gäste",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Gäste",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Gäste",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Lakaien",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Lakaien",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hausknecht",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b541",
+        "additional": "Pseud. f. Adolf Schmiedl",
+        "firstName": "Karl Eduard",
+        "lastName": "Salmoser",
+        "fullName": "Karl Eduard Salmoser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-03-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6643330fe027ead1c1e5c162",
+    "uid": "7b01d266-6ba9-47ea-a884-652d8e401177",
+    "productionId": "7295bfc1-905d-43d0-ac47-b08dc588ff70",
+    "title": "Pierres de Straß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-03-26T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Josef Strasser",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Frau Strasser",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Marie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Franzl",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Terloni",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albus",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Dollond",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Von Sternfels",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Professor Gerneck",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Obrist-Wachtmeister",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Roter Domino",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Gelber Domino",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Grüner Domino",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Schwarzer Domino",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Wachtmeister",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Gäste",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Gäste",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Gäste",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Lakaien",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Lakaien",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hausknecht",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b541",
+        "additional": "Pseud. f. Adolf Schmiedl",
+        "firstName": "Karl Eduard",
+        "lastName": "Salmoser",
+        "fullName": "Karl Eduard Salmoser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-03-26.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-03-26_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66433415e027ead1c1e5d7a8",
+    "uid": "e4d63e8f-589d-4f51-a7e6-4cf86a89af45",
+    "productionId": "7295bfc1-905d-43d0-ac47-b08dc588ff70",
+    "title": "Pierres de Straß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-04-05T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Josef Strasser",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Frau Strasser",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Marie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Franzl",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Terloni",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albus",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Dollond",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Von Sternfels",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Professor Gerneck",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Obrist-Wachtmeister",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Roter Domino",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Gelber Domino",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Grüner Domino",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Schwarzer Domino",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Wachtmeister",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Gäste",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Gäste",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Gäste",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Lakaien",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Lakaien",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hausknecht",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b541",
+        "additional": "Pseud. f. Adolf Schmiedl",
+        "firstName": "Karl Eduard",
+        "lastName": "Salmoser",
+        "fullName": "Karl Eduard Salmoser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-04-05.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-04-05_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66433b25e027ead1c1e668eb",
+    "uid": "f4f4f518-fb90-4f79-91a9-5308cb6f0ada",
+    "productionId": "7295bfc1-905d-43d0-ac47-b08dc588ff70",
+    "title": "Pierres de Straß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-04-21T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Josef Strasser",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Frau Strasser",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Marie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Franzl",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Terloni",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albus",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Dollond",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Von Sternfels",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Professor Gerneck",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Obrist-Wachtmeister",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Roter Domino",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Gelber Domino",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Grüner Domino",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Schwarzer Domino",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Wachtmeister",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Gäste",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Gäste",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Gäste",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Lakaien",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Lakaien",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hausknecht",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b541",
+        "additional": "Pseud. f. Adolf Schmiedl",
+        "firstName": "Karl Eduard",
+        "lastName": "Salmoser",
+        "fullName": "Karl Eduard Salmoser"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-04-21.jpeg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,893 @@
+[
+  {
+    "_id": "65c61bacd3ced60fbe20e087",
+    "uid": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "7",
+    "date": "1926-12-22T12:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0511.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1926/1926-12-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668c0bf84801253dbd17fe13",
+    "uid": "d2cd15fb-1531-42c3-b2f5-aba873903958",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1926-12-30T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1926/1926-12-30.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1926/1926-12-30_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668d12714801253dbd2c8596",
+    "uid": "f20f31a5-7e50-421e-a3e5-3da9549d1e65",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-01-02T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-01-02.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-01-02_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668d16ac4801253dbd2ceb22",
+    "uid": "70884e35-e1ec-4da0-9e9c-cba70aac29b8",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-01-07T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-01-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668d182b4801253dbd2d0ef6",
+    "uid": "05d270d1-66ba-459a-b8be-fc0745d7cf39",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-01-10T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-01-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668d18da4801253dbd2d1cce",
+    "uid": "167b6445-6948-4030-a486-5ab07479f53f",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-01-11T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-01-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668d1ba04801253dbd2d5a5f",
+    "uid": "4ee4c704-1607-4b75-9f78-7f10d2a222a3",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-01-14T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-01-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668d1e644801253dbd2d9767",
+    "uid": "db06d3b4-3800-41cc-8e4b-5ca4c002e05a",
+    "productionId": "e1fc70f8-2a8c-43a6-a26a-5b9a8155a66d",
+    "title": "Phädra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-01-17T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Theseus",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae80",
+        "additional": "1886-1951",
+        "firstName": "Ida",
+        "lastName": "Roland",
+        "role": "Phädra",
+        "fullName": "Ida Roland"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Hippolyt",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Aricia",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Theramen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Oenone",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Ismene",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Panope",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b84a",
+        "additional": "",
+        "firstName": "Jean",
+        "lastName": "Racine",
+        "fullName": "Jean Racine"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-01-17.jpg"
+    ],
+    "comment": ""
+  }
+]

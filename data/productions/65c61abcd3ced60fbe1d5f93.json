@@ -1,0 +1,111 @@
+[
+  {
+    "_id": "65c61abcd3ced60fbe1d5f93",
+    "uid": "3a77f261-985c-4918-bbf3-ab90bd0cc3b5",
+    "productionId": "3a77f261-985c-4918-bbf3-ab90bd0cc3b5",
+    "title": "Ein Traumbild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "2",
+    "date": "1891-02-14T12:00:00.000Z",
+    "season": "1890/1891",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Dichter",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Tragische Muse",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Genius",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2bb",
+        "additional": "",
+        "firstName": "Alfred von",
+        "lastName": "Berger",
+        "fullName": "Alfred von Berger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0365.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1891/1891-02-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66674f0bcd334071f7a2723a",
+    "uid": "cf38e87c-65ae-4013-a4f2-a1243580d784",
+    "productionId": "3a77f261-985c-4918-bbf3-ab90bd0cc3b5",
+    "title": "Ein Traumbild",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1891-02-19T10:55:00.000Z",
+    "season": "1890/1891",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Dichter",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Tragische Muse",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Genius",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2bb",
+        "additional": "",
+        "firstName": "Alfred von",
+        "lastName": "Berger",
+        "fullName": "Alfred von Berger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1891/1891-02-19.jpg"
+    ],
+    "comment": ""
+  }
+]

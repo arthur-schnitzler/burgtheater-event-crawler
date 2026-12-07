@@ -1,0 +1,675 @@
+[
+  {
+    "_id": "65c61b57d3ced60fbe1f9a2d",
+    "uid": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "productionId": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "title": "Hedda Gabler",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "7",
+    "date": "1918-04-03T12:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Jörgen Tesmann",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Hedda",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Juliane Tesmann",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4eb",
+        "additional": "1914-1926",
+        "firstName": "Vilma",
+        "lastName": "Aknay",
+        "role": "Frau Elvsted",
+        "fullName": "Vilma Aknay"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Gerichtsrat Brack",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Eilert Lövborg",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab26",
+        "additional": "1880-1926",
+        "firstName": "Emma",
+        "lastName": "Kosch",
+        "role": "Berte",
+        "fullName": "Emma Kosch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "fullName": "Hans Marr",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0455.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-03.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-03_00000002.jpg"
+    ],
+    "comment": "Deutsche Fassung nach der großen Gesamtausgabe"
+  },
+  {
+    "_id": "667c09f8cd334071f74a9dcd",
+    "uid": "8e18cc7c-343a-4d88-9069-204c3dffa5a5",
+    "productionId": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "title": "Hedda Gabler",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-04-08T11:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Jörgen Tesmann, Staatsstipendiat der Kulturgeschichte",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Hedda, seine Frau",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Fräulein Juliane Tesmann, seine Tante",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4eb",
+        "additional": "1914-1926",
+        "firstName": "Vilma",
+        "lastName": "Aknay",
+        "role": "Frau Elvsted",
+        "fullName": "Vilma Aknay"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Gerichtsrat Brack",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Eilert Lövborg",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab26",
+        "additional": "1880-1926",
+        "firstName": "Emma",
+        "lastName": "Kosch",
+        "role": "Berte, Dienstmädchen bei Tesmanns",
+        "fullName": "Emma Kosch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "fullName": "Hans Marr",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-08.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-08_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c0e57cd334071f74b0e2d",
+    "uid": "463772f0-62c2-4cc2-b92d-4437f39d7ab9",
+    "productionId": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "title": "Hedda Gabler",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-04-17T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Jörgen Tesmann, Staatsstipendiat der Kulturgeschichte",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Hedda, seine Frau",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Fräulein Juliane Tesmann, seine Tante",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4eb",
+        "additional": "1914-1926",
+        "firstName": "Vilma",
+        "lastName": "Aknay",
+        "role": "Frau Elvsted",
+        "fullName": "Vilma Aknay"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Gerichtsrat Brack",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Eilert Lövborg",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab26",
+        "additional": "1880-1926",
+        "firstName": "Emma",
+        "lastName": "Kosch",
+        "role": "Berte, Dienstmädchen bei Tesmanns",
+        "fullName": "Emma Kosch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "fullName": "Hans Marr",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-17.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-17_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c1130cd334071f74b58e6",
+    "uid": "f17e4860-aff9-40e3-ac76-064c0d910f43",
+    "productionId": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "title": "Hedda Gabler",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-04-26T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Jörgen Tesmann, Staatsstipendiat der Kulturgeschichte",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Hedda, seine Frau",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Fräulein Juliane Tesmann, seine Tante",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4eb",
+        "additional": "1914-1926",
+        "firstName": "Vilma",
+        "lastName": "Aknay",
+        "role": "Frau Elvsted",
+        "fullName": "Vilma Aknay"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Gerichtsrat Brack",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Eilert Lövborg",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab26",
+        "additional": "1880-1926",
+        "firstName": "Emma",
+        "lastName": "Kosch",
+        "role": "Berte, Dienstmädchen bei Tesmanns",
+        "fullName": "Emma Kosch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "fullName": "Hans Marr",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-26.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-26_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c1d6ecd334071f74c845c",
+    "uid": "b9a988ab-1cf1-4484-8f96-415645ebe667",
+    "productionId": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "title": "Hedda Gabler",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-05-13T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Jörgen Tesmann, Staatsstipendiat der Kulturgeschichte",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Hedda, seine Frau",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Fräulein Juliane Tesmann, seine Tante",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4eb",
+        "additional": "1914-1926",
+        "firstName": "Vilma",
+        "lastName": "Aknay",
+        "role": "Frau Elvsted",
+        "fullName": "Vilma Aknay"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Gerichtsrat Brack",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Eilert Lövborg",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab26",
+        "additional": "1880-1926",
+        "firstName": "Emma",
+        "lastName": "Kosch",
+        "role": "Berte, Dienstmädchen bei Tesmanns",
+        "fullName": "Emma Kosch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "fullName": "Hans Marr",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-05-13.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-05-13_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c29becd334071f74da95f",
+    "uid": "c16ad2ab-61e1-4aa4-b0c7-118a66923976",
+    "productionId": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "title": "Hedda Gabler",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-06-15T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Jörgen Tesmann, Staatsstipendiat der Kulturgeschichte",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Hedda, seine Frau",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Fräulein Juliane Tesmann, seine Tante",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4eb",
+        "additional": "1914-1926",
+        "firstName": "Vilma",
+        "lastName": "Aknay",
+        "role": "Frau Elvsted",
+        "fullName": "Vilma Aknay"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Gerichtsrat Brack",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Eilert Lövborg",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab26",
+        "additional": "1880-1926",
+        "firstName": "Emma",
+        "lastName": "Kosch",
+        "role": "Berte, Dienstmädchen bei Tesmanns",
+        "fullName": "Emma Kosch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "fullName": "Hans Marr",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-15.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-15_00000002.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-15_00000003.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c31f1cd334071f74e60c1",
+    "uid": "21c52155-73d4-4fdf-88d7-c4c3207d3756",
+    "productionId": "d66ed899-67c2-4d6f-9390-b0013f13320f",
+    "title": "Hedda Gabler",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-09-13T10:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Jörgen Tesmann, Staatsstipendiat der Kulturgeschichte",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac3c",
+        "additional": "1876-1962",
+        "firstName": "Lili",
+        "lastName": "Marberg",
+        "role": "Hedda, seine Frau",
+        "fullName": "Lili Marberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Fräulein Juliane Tesmann, seine Tante",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4eb",
+        "additional": "1914-1926",
+        "firstName": "Vilma",
+        "lastName": "Aknay",
+        "role": "Frau Elvsted",
+        "fullName": "Vilma Aknay"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Gerichtsrat Brack",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Eilert Lövborg",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab26",
+        "additional": "1880-1926",
+        "firstName": "Emma",
+        "lastName": "Kosch",
+        "role": "Berte, Dienstmädchen bei Tesmanns",
+        "fullName": "Emma Kosch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "fullName": "Hans Marr",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-09-13.jpg"
+    ],
+    "comment": ""
+  }
+]

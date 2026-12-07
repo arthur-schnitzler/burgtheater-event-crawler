@@ -1,0 +1,681 @@
+[
+  {
+    "_id": "6694fddc6af2b0e29f73cc4e",
+    "uid": "f00b2cd9-34e9-4f70-9f58-d9a17d8cd824",
+    "productionId": "b97f4e24-f51a-4d79-9675-4278470e6cdd",
+    "title": "Wiegenlied",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Spiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-12-31T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Professor Doktor Ferdinand Wieser",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Stefan Szerday von Szerda, Husarenoberst in Pension",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Doktor Fritz Mohr",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Schwester Elisabeth",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jessy",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Franz Buchinger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Jakob Braunberger",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Doktor",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Jakob",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3ab",
+        "additional": "",
+        "firstName": "Siegfried",
+        "lastName": "Geyer",
+        "fullName": "Siegfried Geyer",
+        "role": "Deutsche Bühnenbearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b385",
+        "additional": "",
+        "firstName": "Ladislaus",
+        "lastName": "Fodor",
+        "fullName": "Ladislaus Fodor"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1929/1929-12-31.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1929/1929-12-31_00000002.jpg"
+    ],
+    "comment": "Abendvorstellung um 10:30 Uhr."
+  },
+  {
+    "_id": "65c61bd0d3ced60fbe2163ec",
+    "uid": "b97f4e24-f51a-4d79-9675-4278470e6cdd",
+    "productionId": "b97f4e24-f51a-4d79-9675-4278470e6cdd",
+    "title": "Wiegenlied",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Erstaufführung",
+    "count": "6",
+    "date": "1929-12-31T12:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Professor Doktor Ferdinand Wieser",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Stefan Szerday von Szerda, Husarenoberst in Pension",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Doktor Fritz Mohr",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Schwester Elisabeth",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jessy",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Franz Buchinger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Jakob Braunberger",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Doktor",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Jakob",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3ab",
+        "additional": "",
+        "firstName": "Siegfried",
+        "lastName": "Geyer",
+        "fullName": "Siegfried Geyer",
+        "role": "Deutsche Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b385",
+        "additional": "",
+        "firstName": "Ladislaus",
+        "lastName": "Fodor",
+        "fullName": "Ladislaus Fodor"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0528.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1929/1929-12-31.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1929/1929-12-31_00000002.jpg"
+    ],
+    "comment": "Von den 6 Aufführungen fand eine im Akademietheater statt."
+  },
+  {
+    "_id": "6694fe196af2b0e29f73d176",
+    "uid": "9262fa5f-962c-4e3b-865e-2edae3d7f6c0",
+    "productionId": "b97f4e24-f51a-4d79-9675-4278470e6cdd",
+    "title": "Wiegenlied",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-01-01T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Professor Doktor Ferdinand Wieser",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Stefan Szerday von Szerda, Husarenoberst in Pension",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Doktor Fritz Mohr",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Schwester Elisabeth",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jessy",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Franz Buchinger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Jakob Braunberger",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Doktor",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Jakob",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3ab",
+        "additional": "",
+        "firstName": "Siegfried",
+        "lastName": "Geyer",
+        "fullName": "Siegfried Geyer",
+        "role": "Deutsche Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b385",
+        "additional": "",
+        "firstName": "Ladislaus",
+        "lastName": "Fodor",
+        "fullName": "Ladislaus Fodor"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-01-01.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-01-01_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6694fda16af2b0e29f73c756",
+    "uid": "2641f996-2b9b-410a-a97f-0fe47304ed0c",
+    "productionId": "b97f4e24-f51a-4d79-9675-4278470e6cdd",
+    "title": "Wiegenlied",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-01-03T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Professor Doktor Ferdinand Wieser",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Stefan Szerday von Szerda, Husarenoberst in Pension",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Doktor Fritz Mohr",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Schwester Elisabeth",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jessy",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Franz Buchinger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Jakob Braunberger",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Doktor",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Jakob",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3ab",
+        "additional": "",
+        "firstName": "Siegfried",
+        "lastName": "Geyer",
+        "fullName": "Siegfried Geyer",
+        "role": "Deutsche Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b385",
+        "additional": "",
+        "firstName": "Ladislaus",
+        "lastName": "Fodor",
+        "fullName": "Ladislaus Fodor"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-01-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693f9cc6af2b0e29f5fa72e",
+    "uid": "2006ba32-2c81-4d07-ac4c-77939a022bf0",
+    "productionId": "b97f4e24-f51a-4d79-9675-4278470e6cdd",
+    "title": "Wiegenlied",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-01-06T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Doktor Wieser",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cc",
+        "additional": "1854-1951",
+        "firstName": "Willy",
+        "lastName": "Thaller",
+        "role": "Von Szerda",
+        "fullName": "Willy Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Doktor Mohr",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Schwester Elisabeth",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jessy",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Franz Buchinger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Jakob Braunberger",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Doktor",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Jakob",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3ab",
+        "additional": "",
+        "firstName": "Siegfried",
+        "lastName": "Geyer",
+        "fullName": "Siegfried Geyer",
+        "role": "Deutsche Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b385",
+        "additional": "",
+        "firstName": "Ladislaus",
+        "lastName": "Fodor",
+        "fullName": "Ladislaus Fodor"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1930/00000009.jpg"
+    ],
+    "comment": ""
+  }
+]

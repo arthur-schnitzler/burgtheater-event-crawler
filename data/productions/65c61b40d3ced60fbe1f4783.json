@@ -1,0 +1,858 @@
+[
+  {
+    "_id": "65c61b40d3ced60fbe1f4783",
+    "uid": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1914-03-14T12:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Schenk",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0442.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c1306cd334071f74b87de",
+    "uid": "461966ad-f563-49bc-b44d-46bb370e7865",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-03-15T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Schenk",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c13c1cd334071f74b9c25",
+    "uid": "305fdeae-ed9e-46dd-8b79-e3f377f37d44",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-03-20T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Schenk",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c13ebcd334071f74ba06b",
+    "uid": "4c36eeee-a082-43e1-93be-c8da19c34dc2",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-03-21T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Schenk",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c1479cd334071f74baf21",
+    "uid": "4c93aae9-1a31-476a-a46f-1e554ded0d4c",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-03-26T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Schenk",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667ae49bcd334071f73281aa",
+    "uid": "c27b189f-be24-43a5-a6d8-954cb9457531",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-04-16T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Konstantin Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Eduard Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Leopold Schenk, Klavierlehrer",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc, Schauspielerin",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-04-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c1b60cd334071f74c5423",
+    "uid": "bec55b58-a572-48fc-8a40-a9ba13adbfb6",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-05-07T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Konstantin Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Eduard Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Leopold Schenk, Klavierlehrer",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc, Schauspielerin",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-05-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c3d36cd334071f74f4f9c",
+    "uid": "506c706e-ff53-444a-a67f-33db4ec857d2",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-06-27T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Schenk",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Diener",
+        "fullName": "Alfred Oscar Liebsch"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-06-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c5b5bcd334071f751b23f",
+    "uid": "13ab7a46-73b6-483c-8dbe-7d8f6ac419de",
+    "productionId": "68e7b74a-e92b-4555-b4e1-7a0994cd6863",
+    "title": "Auferstehung",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-12-03T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b16e",
+        "additional": "1875-1921",
+        "firstName": "Harry",
+        "lastName": "Walden",
+        "role": "Trübner",
+        "fullName": "Harry Walden"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie, Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Lotti, Seine Tochter",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Koberlein",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Schenk",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6568fc7d008065850221e69b",
+        "firstName": "Hansi",
+        "lastName": "Schopf",
+        "additional": "1881-1918",
+        "role": "Daisy Leblanc",
+        "fullName": "Hansi Schopf"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Diener",
+        "fullName": "Hermann Moncza"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b542",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Salten",
+        "fullName": "Felix Salten"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-12-03.jpg"
+    ],
+    "comment": ""
+  }
+]

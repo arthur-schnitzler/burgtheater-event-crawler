@@ -1,0 +1,59 @@
+name: ANNO Theaterzettel-Konkordanz
+
+# Fragt die ÖNB-IIIF-Schnittstelle Tag für Tag ab (siehe anno_theaterzettel.py).
+# Ein Job darf max. 6 h laufen: das Skript stoppt nach MAX_MINUTES, der
+# Zwischenstand (data/anno_cache.json) wird committet und der Workflow startet
+# sich selbst neu, bis alle Tage abgefragt sind.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write   # Cache + CSV committen
+  actions: write    # Workflow erneut anstoßen
+
+concurrency:
+  group: anno-theaterzettel
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Theaterzettel abfragen
+        id: crawl
+        timeout-minutes: 320
+        env:
+          MAX_MINUTES: "300"
+          ANNO_WORKERS: "4"
+          PYTHONUNBUFFERED: "1"
+        run: uv run --no-project --python 3.13 --with requests --with tqdm python anno_theaterzettel.py
+
+      - name: Zwischenstand committen
+        id: commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/anno_cache.json data/anno_theaterzettel.csv
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "data: ANNO-Theaterzettel-Konkordanz aktualisiert"
+            git pull --rebase
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # nur weitermachen, wenn es Fortschritt gab (verhindert Endlosschleife,
+      # falls der ÖNB-Server ausfällt)
+      - name: Nächsten Lauf anstoßen
+        if: always() && steps.crawl.outputs.complete != 'true' && steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run anno-theaterzettel.yml --ref "${{ github.ref_name }}"

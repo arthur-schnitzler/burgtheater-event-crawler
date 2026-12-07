@@ -1,0 +1,4312 @@
+[
+  {
+    "_id": "65c61b41d3ced60fbe1f4a76",
+    "uid": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "23",
+    "date": "1914-03-28T12:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Doge",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Roderigo",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Zweiter Edelmann",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Dritter Edelmann",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Offizier",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aec0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rupprecht",
+        "role": "Herold",
+        "fullName": "Hans Rupprecht"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0442.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-28.jpg"
+    ],
+    "comment": "Revidiert von Conrad."
+  },
+  {
+    "_id": "667c1774cd334071f74bf653",
+    "uid": "6288a7db-ba65-4844-af0c-e9dd5cfe42be",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-03-31T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Doge",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Zweiter Edelmann",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Dritter Edelmann",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Offizier",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aec0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rupprecht",
+        "role": "Herold",
+        "fullName": "Hans Rupprecht"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667ae064cd334071f7322799",
+    "uid": "df37adfb-e7ce-473f-88ac-14ca52d48b65",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-04-12T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Zweiter Edelmann",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Dritter Edelmann",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Offizier",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aec0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rupprecht",
+        "role": "Herold",
+        "fullName": "Hans Rupprecht"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-04-12.jpg"
+    ],
+    "comment": "Für den Pensionsverein dieses Hoftheaters"
+  },
+  {
+    "_id": "667aea4fcd334071f732fd7d",
+    "uid": "7855c3d1-cd12-4e09-9868-779c8864ee1b",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-04-23T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Zweiter Edelmann",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Dritter Edelmann",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Offizier",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aec0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rupprecht",
+        "role": "Herold",
+        "fullName": "Hans Rupprecht"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-04-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c1a6ccd334071f74c3b2f",
+    "uid": "eebde449-21f2-4f6f-9d31-b083d8be5d1f",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-05-02T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Zweiter Edelmann",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Dritter Edelmann",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Offizier",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aec0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rupprecht",
+        "role": "Herold",
+        "fullName": "Hans Rupprecht"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-05-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c2dbacd334071f74e0250",
+    "uid": "20a5502a-4436-4d37-83cc-bf8847ba50f8",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-06-14T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Zweiter Edelmann",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Dritter Edelmann",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Offizier",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aec0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rupprecht",
+        "role": "Herold",
+        "fullName": "Hans Rupprecht"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-06-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c430fcd334071f74fc71e",
+    "uid": "7422bd7c-0aaa-4abf-97b9-ba0cb2147f6b",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-10-31T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Doge",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Roderigo",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac50",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Mark",
+        "role": "Erster Edelmann",
+        "fullName": "Josef Mark"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Zweiter Edelmann",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b040",
+        "additional": "1882-1917",
+        "firstName": "Paul",
+        "lastName": "Stätter",
+        "role": "Dritter Edelmann",
+        "fullName": "Paul Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Offizier",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-10-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667bab9ecd334071f7420f7c",
+    "uid": "18de8816-f056-41a1-994b-28c0f16bd6de",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-04-11T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91b",
+        "additional": "",
+        "firstName": "Walter",
+        "lastName": "Gynt",
+        "role": "Zweiter Edelmann",
+        "fullName": "Walter Gynt"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Dritter Edelmann",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Offizier",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-04-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d262acd334071f7619ad0",
+    "uid": "917e3704-73be-4e71-b44b-987948cef23b",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-09-19T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Offizier",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-09-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d3f5bcd334071f763e915",
+    "uid": "b826ef93-7501-4a88-8997-fcffc300ec75",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-12-14T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Doge",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Roderigo",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac1f",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Lukitsch",
+        "role": "Offizier",
+        "fullName": "Ferdinand Lukitsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-12-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d50b3cd334071f765945a",
+    "uid": "3a1a4c7e-0885-4aa2-9fff-2e25be74ffd3",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-02-24T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Doge",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Roderigo",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-02-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667bc15fcd334071f743f06d",
+    "uid": "cff5574d-734d-4b77-aa2f-ef3139c8f95f",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-04-27T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-04-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d637fcd334071f7677e96",
+    "uid": "7b7d36b6-b340-4900-a655-2a7ee1517e9d",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-10-03T11:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-10-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d69d6cd334071f768124d",
+    "uid": "762f163f-494a-452d-a941-7de74ca91cd4",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-10-28T11:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-10-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d6a60cd334071f7681f1d",
+    "uid": "9189f577-3d56-4cad-94b9-c956b92d9ede",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-10-31T11:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-10-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667daf33cd334071f76df056",
+    "uid": "9399426a-a693-4869-b852-aa2f09c42e15",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1917-05-17T10:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Doge",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Lodovico",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "656c2b5c00806585023147fc",
+        "firstName": "Ludwig",
+        "lastName": "Wüllner",
+        "additional": "1858-1938",
+        "role": "Othello",
+        "fullName": "Ludwig Wüllner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Roderigo",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "656c2b5c00806585023147fc",
+        "firstName": "Ludwig",
+        "lastName": "Wüllner",
+        "additional": "1858-1938",
+        "role": "Zweiter Edelmann",
+        "fullName": "Ludwig Wüllner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Zweiter Senator",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1917/1917-05-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667dc8d2cd334071f7700a64",
+    "uid": "b2815d81-b0e0-4a66-8896-8a4ec0ce726c",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1917-06-20T10:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Doge",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Lodovico",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "656c2b5c00806585023147fc",
+        "firstName": "Ludwig",
+        "lastName": "Wüllner",
+        "additional": "1858-1938",
+        "role": "Othello",
+        "fullName": "Ludwig Wüllner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Roderigo",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b67e",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Conrad",
+        "fullName": "Hermann Conrad",
+        "role": "Revision"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1917/1917-06-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c0f02cd334071f74b21a5",
+    "uid": "b6bcf060-5a15-4d3e-b9a2-9d862a584191",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-04-20T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Dritter Edelmann",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Zweiter Senator",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-20.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-04-20_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d5a36cd334071f76694b4",
+    "uid": "de626c81-cc1c-41cd-8eb7-6c028e575155",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-05-24T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Dritter Edelmann",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Zweiter Senator",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Tilly Kutschera"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-05-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667e9131cd334071f7805cbb",
+    "uid": "ba313181-2222-425a-b8f6-afe9a1917ab6",
+    "productionId": "b16fc901-b51e-4ea1-9c8d-83d0754ecb1a",
+    "title": "Othello, der Mohr von Venedig",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-09-13T11:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Der Doge von Venedig",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Brabantio, ein Senator",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Gratiano, Verwandter des Brabantio",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Lodovico, Verwandter des Brabantio",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Othello, Feldherr im Dienste der Republik",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Cassio, sein Leutnant",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Jago, sein Fähnrich",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Rodrigo, ein junger Venetianer",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Montano, Stadthalter von Cypern",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Erster Edelmann",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Zweiter Edelmann",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Dritter Edelmann",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Erster Senator",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Zweiter Senator",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Offizier",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Herold",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Matrose",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Gerichtsdiener",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Desdemona, Brabantios Tochter",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Emilia, Jagos Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Bianca, Cassios Geliebte",
+        "fullName": "Gisela Wilke"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b2b3",
+        "additional": "",
+        "firstName": "Wolf Graf von",
+        "lastName": "Baudissin",
+        "fullName": "Wolf Graf von Baudissin",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-09-13.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,6007 @@
+[
+  {
+    "_id": "65c61afbd3ced60fbe1e5051",
+    "uid": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "29",
+    "date": "1902-11-16T12:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Doktor Servan",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a69b",
+        "additional": "1861-1918",
+        "firstName": "Hans",
+        "lastName": "Claar",
+        "role": "Präfekt",
+        "fullName": "Hans Claar"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0401.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0402.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1902/1902-11-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6673414ccd334071f79484b3",
+    "uid": "feda88f6-3888-4868-8163-eace7e4f9332",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1902-11-25T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Doktor Servan",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a69b",
+        "additional": "1861-1918",
+        "firstName": "Hans",
+        "lastName": "Claar",
+        "role": "Präfekt",
+        "fullName": "Hans Claar"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1902/1902-11-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66734d66cd334071f7958786",
+    "uid": "ef030c15-d17d-4db6-915d-21e3b3581b26",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-01-02T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Athenais",
+        "fullName": "Auguste Wittels"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Doktor Servan",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a69b",
+        "additional": "1861-1918",
+        "firstName": "Hans",
+        "lastName": "Claar",
+        "role": "Präfekt",
+        "fullName": "Hans Claar"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-01-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667402c4cd334071f7a3cab3",
+    "uid": "03715cf3-3f94-482f-bd8d-e7f14fb2cb16",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-02-03T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Doktor Servan",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a69b",
+        "additional": "1861-1918",
+        "firstName": "Hans",
+        "lastName": "Claar",
+        "role": "Präfekt",
+        "fullName": "Hans Claar"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-02-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6673d391cd334071f79fc233",
+    "uid": "15c46f86-cc2a-4320-b066-79c13377505d",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-03-09T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Philippe Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Der Baron von Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Doktor Servan",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a69b",
+        "additional": "1861-1918",
+        "firstName": "Hans",
+        "lastName": "Claar",
+        "role": "Der Präfekt",
+        "fullName": "Hans Claar"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Ein General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-03-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66741715cd334071f7a5a2c4",
+    "uid": "745fac81-8cea-4946-b72f-9706f450b9a8",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-06-02T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Philippe Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Der Baron von Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Doktor Servan",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a69b",
+        "additional": "1861-1918",
+        "firstName": "Hans",
+        "lastName": "Claar",
+        "role": "Der Präfekt",
+        "fullName": "Hans Claar"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Ein General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-06-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66744bc6cd334071f7aa50c3",
+    "uid": "46e0da10-d92b-47ad-bb8f-36dc74df22e3",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-11-02T11:00:00.000Z",
+    "season": "1903/1904",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Philippe Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Der Baron von Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Der Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Ein General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-11-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6673f250cd334071f7a25035",
+    "uid": "bd10daff-5186-49dd-a1b0-3a178f9e2060",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1904-01-09T11:00:00.000Z",
+    "season": "1903/1904",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Philippe Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Der Baron von Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Der Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Ein General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1904/1904-01-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66740d8ccd334071f7a4c935",
+    "uid": "7ebbb627-0f90-49ee-9326-849b5d943ded",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1904-04-06T11:00:00.000Z",
+    "season": "1903/1904",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Philippe Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Der Baron von Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Der Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Ein General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1904/1904-04-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6674416dcd334071f7a95775",
+    "uid": "01a38f09-d3c0-4912-bd8e-cbd6c317a35d",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1904-09-07T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Philippe Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Der Baron von Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Der Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Ein General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1904/1904-09-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667471a6cd334071f7ad7a7d",
+    "uid": "54fb6b97-1e94-4fe9-9790-f136b827b1c5",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-01-06T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Moulinet",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a69b",
+        "additional": "1861-1918",
+        "firstName": "Hans",
+        "lastName": "Claar",
+        "role": "Präfekt",
+        "fullName": "Hans Claar"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-01-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667492c5cd334071f7b0271c",
+    "uid": "285701e3-8480-4c24-9251-a2e88fb2e216",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-03-13T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Moulinet",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-03-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66749fc2cd334071f7b137cb",
+    "uid": "64ed7ee6-9912-4aa5-a04a-3d5633e569af",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-05-10T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-05-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667547a9cd334071f7be4498",
+    "uid": "356f2566-55a7-4702-a3f3-8063edffaece",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-10-23T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-10-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675897acd334071f7c426f1",
+    "uid": "81161bb4-e846-4dcb-96c5-3d03ff5d43e7",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-06-13T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-06-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675a04ecd334071f7c603db",
+    "uid": "e804f74f-4ac9-487c-8483-9acd494283c8",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-09-06T11:00:00.000Z",
+    "season": "1906/1907",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a581",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Basch",
+        "role": "Octave",
+        "fullName": "Felix Basch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Prefont",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Präfekt",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-09-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6676baeacd334071f7dba8aa",
+    "uid": "34ac36dd-1cba-483b-a3e1-e2b03acc7224",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-12-10T11:00:00.000Z",
+    "season": "1906/1907",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Derblay",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Moulinet",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Gobert",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-12-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66772871cd334071f7e4f55f",
+    "uid": "e07e0dff-f94e-4e78-9e07-afd9b7ec44f9",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1907-06-25T11:00:00.000Z",
+    "season": "1906/1907",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024afed",
+        "additional": "",
+        "firstName": "Julie",
+        "lastName": "Serda",
+        "role": "Claire",
+        "fullName": "Julie Serda"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1907/1907-06-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66773f33cd334071f7e6eac0",
+    "uid": "7c7eb7ca-8af2-4693-9550-93622d86e9c6",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1907-10-10T11:00:00.000Z",
+    "season": "1907/1908",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1907/1907-10-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6677342ecd334071f7e5f4bd",
+    "uid": "9f73a7aa-b39a-4081-a4d1-0f68933e74cf",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1908-02-11T11:00:00.000Z",
+    "season": "1907/1908",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Octave",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1908/1908-02-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66781fb2cd334071f7f83e5c",
+    "uid": "d9a3ae32-118a-465f-8acf-bc337baad89a",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1908-06-22T11:00:00.000Z",
+    "season": "1907/1908",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a581",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Basch",
+        "role": "Octave",
+        "fullName": "Felix Basch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Sophie",
+        "fullName": "Claire Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1908/1908-06-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667823e2cd334071f7f89a21",
+    "uid": "d5db2fd9-7c34-4671-92e6-90eb4f07956d",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1908-09-14T11:00:00.000Z",
+    "season": "1908/1909",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a581",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Basch",
+        "role": "Octave",
+        "fullName": "Felix Basch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Sophie",
+        "fullName": "Claire Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1908/1908-09-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66783fa9cd334071f7fadf48",
+    "uid": "c4ebdf4b-db5b-4544-9c78-e72b8e2d53e6",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1908-12-10T11:00:00.000Z",
+    "season": "1908/1909",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Marquise",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a581",
+        "additional": "",
+        "firstName": "Felix",
+        "lastName": "Basch",
+        "role": "Octave",
+        "fullName": "Felix Basch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Sophie",
+        "fullName": "Claire Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1908/1908-12-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66794184cd334071f70f0b49",
+    "uid": "cdb1283f-131f-40d2-b394-6d698b638834",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-05-24T11:00:00.000Z",
+    "season": "1908/1909",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "role": "Herzog von Bligny",
+        "fullName": "Theodor Brandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Philippe Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Baron von Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Claire Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-05-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66795c4dcd334071f7114fe2",
+    "uid": "46cb8e9b-30cc-46ef-949b-9db568704267",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-09-17T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Philippe Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Moulinet",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Baron von Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Claire Liesenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-09-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667ad912cd334071f7318544",
+    "uid": "471b2395-2e2c-4e4c-86be-42ec2b5d6489",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1912-10-14T11:00:00.000Z",
+    "season": "1912/1913",
+    "cast": [
+      {
+        "_id": "665473852ab4d9095ff6fffb",
+        "firstName": "Frau",
+        "lastName": "Wildbrandt",
+        "additional": "",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Frau Wildbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Philippe Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Moulinet",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Baron von Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1912/1912-10-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667b0aeacd334071f735905c",
+    "uid": "b0ebfb38-9cd7-489b-b8fb-e657b97569f3",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1912-12-28T11:00:00.000Z",
+    "season": "1912/1913",
+    "cast": [
+      {
+        "_id": "665473852ab4d9095ff6fffb",
+        "firstName": "Frau",
+        "lastName": "Wildbrandt",
+        "additional": "",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Frau Wildbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Herzog von Bligny",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Philippe Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Moulinet",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Baron von Prefont",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1912/1912-12-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667acdbdcd334071f7308554",
+    "uid": "544c7fcf-b3c4-4d29-9b9f-32dd37a9794e",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1913-04-01T11:00:00.000Z",
+    "season": "1912/1913",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Herzog von Bligny",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Philippe Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Moulinet",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Baron von Prefont",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Herr von Pontac",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Bachelin, Notar",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-04-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667aed23cd334071f73339be",
+    "uid": "b797073f-d805-4322-a80d-7170eda38649",
+    "productionId": "a030ee40-de9e-4570-a65f-a63920e09267",
+    "title": "Der Hüttenbesitzer",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-04-30T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Marquise von Beaulieu",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Claire, ihre Tochter",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Octave, ihr Sohn",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Herzog von Bligny",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Philippe Derblay",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Suzanne, dessen Schwester",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Moulinet",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Athenais, dessen Tochter",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Baron von Prefont",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Sophie, dessen Frau",
+        "fullName": "Claire Liesenberg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Herr von Pontac",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bachelin, Notar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Doktor Servan",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Präfekt",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "General",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b219",
+        "additional": "1871-1918",
+        "firstName": "Auguste",
+        "lastName": "Wittels",
+        "role": "Brigitte, Haushälterin bei Derblay",
+        "fullName": "Auguste Wittels"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Gobert, Werkführer bei Derblay",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Jean, Kammerdiener der Marquise",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Diener Derblay's",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Arbeiter",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b7e8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Mautner",
+        "fullName": "Eduard Mautner",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b817",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Ohnet",
+        "fullName": "Georges Ohnet"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-04-30.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,2475 @@
+[
+  {
+    "_id": "65c61affd3ced60fbe1e6186",
+    "uid": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "24",
+    "date": "1903-04-24T12:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Doktor Wangel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0403.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-04-24.jpg"
+    ],
+    "comment": "Deutsch nach der großen Gesamtausgabe."
+  },
+  {
+    "_id": "6673e8f3cd334071f7a18936",
+    "uid": "50a5f9bc-2712-4523-b3e4-dcb280337eb4",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-04-25T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Doktor Wangel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-04-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6673ec74cd334071f7a1d0ca",
+    "uid": "a117fb36-0057-4baa-aaef-a684befda034",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-04-27T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Doktor Wangel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-04-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6673ed10cd334071f7a1de59",
+    "uid": "82ca341a-f74b-41ec-af9c-a73174801dd7",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-04-30T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-04-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66740777cd334071f7a440d4",
+    "uid": "76232749-d5fd-435a-ac20-ad7201a5dd7e",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-05-05T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Doktor Wangel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Hilde",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-05-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667413c6cd334071f7a5531d",
+    "uid": "73a23866-2033-4417-b1b6-c1953a7ea7bf",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-05-20T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Doktor Wangel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Hilde",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-05-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66741921cd334071f7a5d6b8",
+    "uid": "cbc2cb17-440a-4919-b669-cb50c7f6b58b",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-06-16T11:00:00.000Z",
+    "season": "1902/1903",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Doktor Wangel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-06-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667432bacd334071f7a80f95",
+    "uid": "b12bc7d4-fa78-4002-af6b-b18b0a85c14f",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1903-09-01T11:00:00.000Z",
+    "season": "1903/1904",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Doktor Wangel",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1903/1903-09-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667407a6cd334071f7a44618",
+    "uid": "af2be641-8134-4101-b8f3-f33a7ef48f75",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1904-03-18T11:00:00.000Z",
+    "season": "1903/1904",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1904/1904-03-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66741cf0cd334071f7a62f54",
+    "uid": "6b6a82df-9d4a-4326-a757-608bb0517e3c",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1904-05-24T11:00:00.000Z",
+    "season": "1903/1904",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1904/1904-05-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66747a29cd334071f7ae2e1d",
+    "uid": "cab682e8-941b-470e-b692-bebeb3701658",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-02-03T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fremder Mann",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-02-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667588fccd334071f7c41b7a",
+    "uid": "dca66bd4-206d-4bae-94cb-429dd75b3dc3",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-06-07T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Hilde",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-06-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6676b646cd334071f7db3283",
+    "uid": "bf50d330-5808-46af-9436-07b89f2974b0",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1906-10-16T11:00:00.000Z",
+    "season": "1906/1907",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656790f800806585020e1589",
+        "firstName": "Cornelia",
+        "lastName": "Kögl",
+        "additional": "",
+        "role": "Hilde",
+        "fullName": "Cornelia Kögl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ballested",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1906/1906-10-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6676e986cd334071f7df9594",
+    "uid": "5176650c-ff39-40fb-b17c-e223c20bf392",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1907-02-25T11:00:00.000Z",
+    "season": "1906/1907",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Arnholm",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Fremder Mann",
+        "fullName": "Max Paulsen"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1907/1907-02-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6677f9d2cd334071f7f5385a",
+    "uid": "d288f7cc-c94a-4410-8a7f-0174af10269f",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1908-03-20T11:00:00.000Z",
+    "season": "1907/1908",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1908/1908-03-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66782179cd334071f7f8658e",
+    "uid": "ffe87ea0-728a-4ae4-8d86-0d182f6c310d",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1908-09-02T11:00:00.000Z",
+    "season": "1908/1909",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1908/1908-09-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6679663dcd334071f71236d7",
+    "uid": "e843edbd-f873-4939-8d0d-e00d7ba40a34",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-03-19T11:00:00.000Z",
+    "season": "1908/1909",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-03-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667957bacd334071f710ecb0",
+    "uid": "4d3a4eb1-3fb2-4d83-ba24-2ca14e9c3694",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-09-06T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel, Bezirksrat",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida, seine zweite Frau",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette, Tochter aus erster Ehe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde, Tochter aus erster Ehe",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm, Oberlehrer",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-09-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667987b3cd334071f7152b71",
+    "uid": "05e97ceb-0afe-42c5-aabe-91244122c7df",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-01-17T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel, Bezirksrat",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida, seine zweite Frau",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette, Tochter aus erster Ehe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde, Tochter aus erster Ehe",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm, Oberlehrer",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Fremder Mann",
+        "fullName": "Max Paulsen"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-01-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66797a7ecd334071f71406a5",
+    "uid": "d6e8ba21-aa73-496f-9fa3-c62916cda4db",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-22T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Doktor Wangel, Bezirksrat",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida, seine zweite Frau",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette, Tochter aus erster Ehe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde, Tochter aus erster Ehe",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm, Oberlehrer",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667ac7fdcd334071f73004ff",
+    "uid": "839a0162-8bd4-4d8c-9d29-f0a714319431",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1912-06-07T11:00:00.000Z",
+    "season": "1911/1912",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Doktor Wangel, Bezirksrat",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida, seine zweite Frau",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette, Tochter aus erster Ehe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde, Tochter aus erster Ehe",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm, Oberlehrer",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1912/1912-06-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667ab8f8cd334071f72e95d2",
+    "uid": "553a9bef-0044-499d-bdf3-94b2d489a5bf",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1912-09-16T11:00:00.000Z",
+    "season": "1912/1913",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Doktor Wangel, Bezirksrat",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida, seine zweite Frau",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette, Tochter aus erster Ehe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde, Tochter aus erster Ehe",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm, Oberlehrer",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1912/1912-09-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667baf7ccd334071f7426217",
+    "uid": "e15962fb-656a-490c-b18f-8eac1fc083c7",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1913-05-23T11:00:00.000Z",
+    "season": "1912/1913",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Doktor Wangel, Bezirksrat",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida, seine zweite Frau",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette, Tochter aus erster Ehe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Hilde, Tochter aus erster Ehe",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm, Oberlehrer",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-05-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667bdd1dcd334071f7467c0e",
+    "uid": "350de6cc-3767-423a-8f1e-4a55e599b37b",
+    "productionId": "f25f539a-2806-4ef2-8d3e-882e51a476fe",
+    "title": "Die Frau vom Meere",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1913-11-04T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Doktor Wangel, Bezirksrat",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Ellida, seine zweite Frau",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bolette, Tochter aus erster Ehe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Hilde, Tochter aus erster Ehe",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Arnholm, Oberlehrer",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Lyngstrand",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ballested",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Fremder Mann",
+        "fullName": "Max Devrient"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-11-04.jpg"
+    ],
+    "comment": ""
+  }
+]

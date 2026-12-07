@@ -1,0 +1,223 @@
+[
+  {
+    "_id": "65c61a49d3ced60fbe1bc76b",
+    "uid": "46025a50-7e82-4359-84e4-2ff807e518c1",
+    "productionId": "46025a50-7e82-4359-84e4-2ff807e518c1",
+    "title": "Die Bastille",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "2",
+    "date": "1868-04-22T12:00:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XIV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Eleonore",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Graf von Beaufort",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Herr von Rochour",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Constant",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af56",
+        "additional": "1843-1898",
+        "firstName": "Helene",
+        "lastName": "Schneeberger",
+        "role": "Annette",
+        "fullName": "Helene Schneeberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Baptiste",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Hauptmann",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Lieutenant",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sergeant",
+        "fullName": "Josef Altmann"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2bc",
+        "additional": "",
+        "firstName": "Carl Philipp",
+        "lastName": "Berger",
+        "fullName": "Carl Philipp Berger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0295.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-04-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664db2f7e027ead1c1be1263",
+    "uid": "1b35e139-e2a6-4425-8baa-27f07c7c0b27",
+    "productionId": "46025a50-7e82-4359-84e4-2ff807e518c1",
+    "title": "Die Bastille",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-04-23T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XIV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Eleonore",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Graf von Beaufort",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Herr von Rochour",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Constant",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Annette",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Baptiste",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Hauptmann",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Lieutenant",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sergeant",
+        "fullName": "Josef Altmann"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2bc",
+        "additional": "",
+        "firstName": "Carl Philipp",
+        "lastName": "Berger",
+        "fullName": "Carl Philipp Berger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-04-23.jpeg"
+    ],
+    "comment": ""
+  }
+]

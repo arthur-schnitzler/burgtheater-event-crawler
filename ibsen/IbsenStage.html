@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<link rel="shortcut icon" href="/img/favicon.ico">
+
+	<!-- Stylesheets -->
+	<link href="/uio/css/uio-app-top-bottom.css" type="text/css" rel="stylesheet" />
+	<link href="/uio/css/ibsstage-uio.css?v=1793281796" type="text/css" rel="stylesheet" />
+	<link href="/fontawesome-free-5.13.0-web/css/all.css" type="text/css" rel="stylesheet" />
+	<link href="/uio/css/print.css" rel="stylesheet" type="text/css" media="print" />
+	<link href="&#x2F;css&#x2F;ionrangeslider&#x2F;ion.rangeSlider.css" media="screen" rel="stylesheet" type="text&#x2F;css">
+<link href="&#x2F;tablesorter-master&#x2F;dist&#x2F;css&#x2F;theme.bootstrap_4.min.css" media="screen" rel="stylesheet" type="text&#x2F;css">	<link href="/css/uio-custom-bootstrap.css?v=1760444918" type="text/css" rel="stylesheet" />
+
+	<!-- Scripts -->
+	<script type='text/javascript' src="/js/jquery/jquery.min.js"></script>
+			<script src="https://api.hf.uio.no/dam/getfile/15160/"></script>
+		<script src="/analytics.js"></script>
+	
+	<script>
+		var baseurl = "";
+	</script>
+	<script  src="&#x2F;js&#x2F;custom&#x2F;mapping.js"></script>
+<script  src="&#x2F;uio&#x2F;js&#x2F;ibsstage-common.js"></script>
+<script  src="&#x2F;js&#x2F;jquery&#x2F;jquery-3.5.1.min.js"></script>
+<script  src="&#x2F;js&#x2F;ionrangeslider&#x2F;ion.rangeSlider.min.js"></script>
+<script  src="&#x2F;tablesorter-master&#x2F;dist&#x2F;js&#x2F;jquery.tablesorter.js"></script>
+<script  src="&#x2F;tablesorter-master&#x2F;dist&#x2F;js&#x2F;jquery.tablesorter.widgets.min.js"></script>	<title>IbsenStage</title></head>
+
+
+<body>
+
+	<!-- Static navbar -->
+	<nav class="navbar fixed-top navbar-expand-lg navbar-dark">
+		<div class="container">
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<a class="navbar-brand" href="/">
+				IbsenStage
+			</a>
+
+			<div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+				<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							Browse
+						</a>
+						<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+							<a class="dropdown-item" href="/pages/browse/events">Events</a>
+							<a class="dropdown-item" href="/pages/browse/contributors">Contributors</a>
+							<a class="dropdown-item" href="/pages/browse/venues">Venues</a>
+							<a class="dropdown-item" href="/pages/browse/organisations">Organisations</a>
+							<a class="dropdown-item" href="/pages/browse/genres">Genres</a>
+							<a class="dropdown-item" href="/pages/browse/functions">Functions</a>
+							<a class="dropdown-item" href="/pages/browse/map">Map</a>
+							<a class="dropdown-item" href="/pages/browse/projects">Projects</a>
+							<a class="dropdown-item" href="/pages/browse/works">Works</a>
+							<a class="dropdown-item" href="/pages/browse/resources">Resources</a>
+						</div>
+					</li>
+
+					<li class="nav-item">
+						<a class="nav-link" href="/pages/search">Search</a>
+					</li>
+
+					<li class="nav-item">
+						<a class="nav-link" href="/pages/learn/About/About">About</a>
+					</li>
+				</ul>
+
+				<ul class="nav navbar-nav navbar-right">
+					<li class="active">
+						<a href="https://ibsenstage-admin.hf.uio.no/">Admin</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<!-- Main Content -->
+	<div class="mt-4 container-fluid">
+		<div class="container" style="margin-bottom:1em; margin-top:1em;">
+	<div id="loader-wrapper" style="display: none;">
+		<div id="loader"></div>
+	</div>
+	<h3>Search</h3>
+	<div class="row" style="margin-bottom:1em; margin-top:1em;">
+		<div class="col-12">
+			<form method="post" name="Search&#x20;Form" id="searchform">			<div class="form-group row mb-2">
+				<label for="workid" class="col-sm-2 col-form-label">Work Title: </label>
+				<div class="col-sm-10">
+					<select name="workid" id="workid" class="form-control&#x20;form-control-sm"><option value="">---- Choose a work to limit search ----</option>
+<option value="8536">Brand / Brand</option>
+<option value="8529">The Burial Mound / Kjæmpehøien</option>
+<option value="8541">Catiline / Catilina</option>
+<option value="8528">A Doll&#039;s House / Et dukkehjem</option>
+<option value="8550">Emperor and Galilean / Kejser og Galilæer, Keiser og Galileer</option>
+<option value="8543">An Enemy Of The People / En Folkefiende</option>
+<option value="8532">The Feast at Solhaug / Gildet paa Solhoug</option>
+<option value="8542">Ghosts / Gengangere, Gjengangere</option>
+<option value="8547">Hedda Gabler / Hedda Gabler</option>
+<option value="8551">John Gabriel Borkman / John Gabriel Borkman</option>
+<option value="8546">The Lady From The Sea / Fruen fra havet</option>
+<option value="8531">Lady Inger / Fru Inger til Østeraad</option>
+<option value="8537">The League Of Youth / De unges Forbund</option>
+<option value="8549">Little Eyolf / Lille Eyolf</option>
+<option value="8538">Love&#039;s Comedy / Kjærlighedens Komedie, Kjærlighetens Komedie</option>
+<option value="8548">The Master Builder / Bygmester Solness, Byggmester Solness</option>
+<option value="8557">Mountain Bird / Fjeldfuglen, Fjellfuglen</option>
+<option value="8553">Norma / Norma</option>
+<option value="8533">Olaf Liljekrans / Olaf Liljekrans</option>
+<option value="8539">Peer Gynt / Peer Gynt</option>
+<option value="8540">Pillars Of Society / Samfundets støtter, Samfunnets støtter</option>
+<option value="9042">Poetry / Ibsen&#039;s poems</option>
+<option value="8535">The Pretenders / Kongs-Emnerne, Kongsemnene</option>
+<option value="8545">Rosmersholm / Rosmersholm</option>
+<option value="8795">St. John&#039;s Night / Sancthansnatten, Sankthansnatten</option>
+<option value="8836">Svanhild / Svanhild</option>
+<option value="8554">Terje Vigen / Terje Vigen</option>
+<option value="8534">The Vikings at Helgeland / Hærmændene paa Helgeland, Hærmennene på Helgeland</option>
+<option value="8552">When We Dead Awaken / Når vi døde vågner</option>
+<option value="8544">The Wild Duck / Vildanden, Villanden</option></select>				</div>
+			</div>
+
+			<div class="form-group row mb-2">
+				<label for="eventname" class="col-sm-2 col-form-label">Event Name:</label>
+				<div class="col-sm-10">
+					<input type="text" class="form-control form-control-sm" id="eventname" name="event" value="" placeholder="Search in Event Name">
+				</div>
+			</div>
+
+			<!--  Timeline -->
+			<div class="form-group row mb-2">
+				<label for="eventtime" class="col-sm-2">Year(s) of Events</label>
+				<div class="col-sm-10">
+					<input type="text" name="eventtime" class="js-range-slider" data-type="double" data-grid="true" id="eventtime" data-min="1850" data-max="2027" data-from="" data-to="">
+				</div>
+			</div>
+
+
+
+			<div class="form-group row mb-2">
+				<label for="languageid" class="col-sm-2">Performance Language:</label>
+				<div class="col-sm-10">
+					<select name="languageid" id="languageid" class="form-control&#x20;form-control-sm"><option value="">---- Choose a Performance Language to limit search ----</option>
+<option value="afr">Afrikaans</option>
+<option value="alb">Albanian</option>
+<option value="ara">Arabic</option>
+<option value="arm">Armenian</option>
+<option value="ast">Asturian</option>
+<option value="aze">Azerbaijani</option>
+<option value="baq">Basque</option>
+<option value="bel">Belarusian</option>
+<option value="ben">Bengali</option>
+<option value="bos">Bosnian</option>
+<option value="bul">Bulgarian</option>
+<option value="cat">Catalan</option>
+<option value="chi">Chinese</option>
+<option value="hrv">Croatian</option>
+<option value="cze">Czech</option>
+<option value="dan">Danish</option>
+<option value="dut">Dutch</option>
+<option value="eng">English</option>
+<option value="est">Estonian</option>
+<option value="fil">Filipino</option>
+<option value="fin">Finnish</option>
+<option value="fre">French</option>
+<option value="glg">Galician</option>
+<option value="geo">Georgian</option>
+<option value="ger">German</option>
+<option value="guj">Gujarati</option>
+<option value="heb">Hebrew</option>
+<option value="hin">Hindi</option>
+<option value="hun">Hungarian</option>
+<option value="ice">Icelandic</option>
+<option value="inc">Indic languages</option>
+<option value="ind">Indonesian</option>
+<option value="gle">Irish</option>
+<option value="ita">Italian</option>
+<option value="jpn">Japanese</option>
+<option value="kal">Kalaallisut</option>
+<option value="kan">Kannada</option>
+<option value="kaz">Kazakh</option>
+<option value="kor">Korean</option>
+<option value="kur">Kurdish</option>
+<option value="lav">Latvian</option>
+<option value="lit">Lithuanian</option>
+<option value="nds">Low German</option>
+<option value="mac">Macedonian</option>
+<option value="mal">Malayalam</option>
+<option value="mlt">Maltese</option>
+<option value="mni">Manipuri</option>
+<option value="mar">Marathi</option>
+<option value="mwr">Marwari</option>
+<option value="gre">Modern Greek</option>
+<option value="nep">Nepali</option>
+<option value="nor">Norwegian</option>
+<option value="nob">Norwegian Bokmål</option>
+<option value="nno">Norwegian Nynorsk</option>
+<option value="pan">Panjabi</option>
+<option value="per">Persian</option>
+<option value="phi">Philippine languages</option>
+<option value="pol">Polish</option>
+<option value="por">Portuguese</option>
+<option value="raj">Rajasthani</option>
+<option value="rum">Romanian</option>
+<option value="roh">Romansh</option>
+<option value="rus">Russian</option>
+<option value="srp">Serbian</option>
+<option value="sgn">Sign languages</option>
+<option value="sin">Sinhala</option>
+<option value="slo">Slovak</option>
+<option value="slv">Slovenian</option>
+<option value="spa">Spanish</option>
+<option value="swe">Swedish</option>
+<option value="gsw">Swiss German</option>
+<option value="tam">Tamil</option>
+<option value="tel">Telugu</option>
+<option value="tha">Thai</option>
+<option value="tib">Tibetan</option>
+<option value="tir">Tigrinya</option>
+<option value="tur">Turkish</option>
+<option value="tuk">Turkmen</option>
+<option value="ukr">Ukrainian</option>
+<option value="urd">Urdu</option>
+<option value="vie">Vietnamese</option>
+<option value="wel">Welsh</option>
+<option value="fry">Western Frisian</option>
+<option value="yid">Yiddish</option>
+<option value="zul">Zulu</option></select>				</div>
+			</div>
+
+			<div class="form-group row mb-2">
+				<label for="primarygenreid" class="col-sm-2">Production type:</label>
+				<div class="col-sm-10">
+					<select name="primarygenreid" id="primarygenreid" class="form-control&#x20;form-control-sm"><option value="">---- Choose Production type to limit search ----</option>
+<option value="19">Derivative Work</option>
+<option value="5">Other</option>
+<option value="6">Screen production: Feature Film</option>
+<option value="17">Screen Production: Live Television</option>
+<option value="14">Screen production: Social Media</option>
+<option value="20">Screen Production: Streaming</option>
+<option value="7">Screen production: Television Play</option>
+<option value="10">Screen production: TV Film</option>
+<option value="11">Screen production: TV series</option>
+<option value="12">Screen production: Video Game</option>
+<option value="13">Screen production: Virtual Reality</option>
+<option value="18">Sound Production: Live Radio</option>
+<option value="16">Sound production: Musical release</option>
+<option value="15">Sound production: Podcast</option>
+<option value="8">Sound production: Radio Drama</option>
+<option value="3">Stage production: Choreographic Work</option>
+<option value="2">Stage production: Musical Drama</option>
+<option value="4">Stage production: Performed Music</option>
+<option value="1">Stage production: Theatre (spoken word)</option></select>				</div>
+			</div>
+
+
+			<div class="form-group row mb-2">
+				<label for="secondarygenreid" class="col-sm-2">Labels:</label>
+				<div class="col-sm-10">
+					<select name="secondarygenreid" id="secondarygenreid" class="form-control&#x20;form-control-sm"><option value="">---- Choose Label to limit search ----</option>
+<option value="4">Ballet</option>
+<option value="86">Biographical</option>
+<option value="434">Black &amp; White Movie</option>
+<option value="48">Children&#039;s Theatre</option>
+<option value="73">Compilation</option>
+<option value="121">Dance Theatre</option>
+<option value="15">Drama</option>
+<option value="20">Festival</option>
+<option value="24">Improvised</option>
+<option value="102">Interactive</option>
+<option value="30">Live Music</option>
+<option value="50">Monodrama</option>
+<option value="49">Multimedia</option>
+<option value="107">Music Theatre</option>
+<option value="57">Musical</option>
+<option value="31">Opera</option>
+<option value="33">Outdoor Theatre</option>
+<option value="439">Prequel</option>
+<option value="37">Puppetry</option>
+<option value="74">Reading</option>
+<option value="41">Rock</option>
+<option value="438">Sequel</option>
+<option value="443">Silent Film</option>
+<option value="446">Sound Film</option>
+<option value="63">Workshop</option></select>				</div>
+			</div>
+
+
+			<div class="form-group row mb-2">
+				<label for="venuetitle" class="col-sm-2">Venue Name: </label>
+				<div class="col-sm-10">
+					<input type="text" class="form-control form-control-sm" id="venuetitle" name="venue" value="" placeholder="Search in Venue Name">
+				</div>
+			</div>
+
+			<div class="form-group row mb-2">
+				<label for="venuecountryid" class="col-sm-2">Venue Country: </label>
+				<div class="col-sm-10">
+					<select name="countryid" id="venuecountryid" class="form-control&#x20;form-control-sm"><option value="">---- Choose a Venue Country to limit search ----</option>
+<option value="1">Afghanistan</option>
+<option value="2">Albania</option>
+<option value="3">Algeria</option>
+<option value="6">Angola</option>
+<option value="9">Argentina</option>
+<option value="10">Armenia</option>
+<option value="12">Australia</option>
+<option value="13">Austria</option>
+<option value="14">Azerbaijan</option>
+<option value="17">Bangladesh</option>
+<option value="19">Belarus</option>
+<option value="20">Belgium</option>
+<option value="23">Bermuda</option>
+<option value="25">Bolivia</option>
+<option value="26">Bosnia and Herzegovina</option>
+<option value="29">Brazil</option>
+<option value="31">Bulgaria</option>
+<option value="32">Burkina Faso</option>
+<option value="36">Canada</option>
+<option value="41">Chile</option>
+<option value="42">China</option>
+<option value="45">Colombia</option>
+<option value="49">Costa Rica</option>
+<option value="243">Croatia</option>
+<option value="233">Cuba</option>
+<option value="52">Cyprus</option>
+<option value="53">Czech Republic</option>
+<option value="54">Denmark</option>
+<option value="57">Dominican Republic</option>
+<option value="59">Ecuador</option>
+<option value="60">Egypt</option>
+<option value="62">England</option>
+<option value="64">Eritrea</option>
+<option value="65">Estonia</option>
+<option value="68">Faroe Islands</option>
+<option value="70">Finland</option>
+<option value="71">France</option>
+<option value="76">Georgia</option>
+<option value="77">Germany</option>
+<option value="78">Ghana</option>
+<option value="81">Greece</option>
+<option value="82">Greenland</option>
+<option value="93">Hong Kong</option>
+<option value="94">Hungary</option>
+<option value="95">Iceland</option>
+<option value="96">India</option>
+<option value="97">Indonesia</option>
+<option value="236">Iran</option>
+<option value="237">Iraq</option>
+<option value="98">Ireland</option>
+<option value="99">Israel</option>
+<option value="100">Italy</option>
+<option value="102">Japan</option>
+<option value="104">Kazakhstan</option>
+<option value="105">Kenya</option>
+<option value="247">Kosovo</option>
+<option value="111">Latvia</option>
+<option value="112">Lebanon</option>
+<option value="246">Libya</option>
+<option value="115">Liechtenstein</option>
+<option value="116">Lithuania</option>
+<option value="117">Luxembourg</option>
+<option value="119">Macedonia</option>
+<option value="121">Malawi</option>
+<option value="122">Malaysia</option>
+<option value="125">Malta</option>
+<option value="131">Mexico</option>
+<option value="133">Moldova</option>
+<option value="252">Montenegro</option>
+<option value="138">Mozambique</option>
+<option value="139">Myanmar</option>
+<option value="142">Nepal</option>
+<option value="143">Netherlands</option>
+<option value="145">New Caledonia</option>
+<option value="146">New Zealand</option>
+<option value="149">Nigeria</option>
+<option value="248">Northern Ireland</option>
+<option value="153">Norway</option>
+<option value="155">Pakistan</option>
+<option value="245">Palestinian Territories</option>
+<option value="159">Paraguay</option>
+<option value="160">Peru</option>
+<option value="161">Philippines</option>
+<option value="163">Poland</option>
+<option value="164">Portugal</option>
+<option value="165">Puerto Rico</option>
+<option value="166">Qatar</option>
+<option value="167">Reunion</option>
+<option value="168">Romania</option>
+<option value="169">Russia</option>
+<option value="176">San Marino</option>
+<option value="179">Scotland</option>
+<option value="180">Senegal</option>
+<option value="238">Serbia</option>
+<option value="183">Singapore</option>
+<option value="184">Slovak Republic</option>
+<option value="185">Slovenia</option>
+<option value="188">South Africa</option>
+<option value="241">South Korea</option>
+<option value="189">Spain</option>
+<option value="190">Sri Lanka</option>
+<option value="197">Sweden</option>
+<option value="198">Switzerland</option>
+<option value="244">Syria</option>
+<option value="199">Taiwan</option>
+<option value="201">Tanzania</option>
+<option value="202">Thailand</option>
+<option value="203">Togo</option>
+<option value="208">Turkey</option>
+<option value="209">Turkmenistan</option>
+<option value="213">Ukraine</option>
+<option value="214">United Arab Emirates</option>
+<option value="215">United States of America</option>
+<option value="216">Uruguay</option>
+<option value="220">Venezuela</option>
+<option value="221">Vietnam</option>
+<option value="231">Wales</option>
+<option value="227">Zambia</option>
+<option value="228">Zimbabwe</option></select>				</div>
+			</div>
+
+			<div class="form-group row mb-2">
+				<label for="countributorid" class="col-sm-2">Contributor Name:</label>
+				<div class="col-sm-10">
+					<input type="text" class="form-control form-control-sm" id="countributorid" name="contributor" value="" placeholder="Search in Contributor Name">
+				</div>
+			</div>
+
+			<div class="form-group row mb-2">
+				<label for="functionid" class="col-sm-2">Contributor Function:</label>
+				<div class="col-sm-10">
+					<select name="functionid" id="functionid" class="form-control&#x20;form-control-sm"><option value="">---- Choose a Function to limit search ----</option>
+<option value="379">Actor</option>
+<option value="389">Adapter</option>
+<option value="397">Assistant Director</option>
+<option value="390">Author</option>
+<option value="385">Choreographer</option>
+<option value="410">Cinematographer</option>
+<option value="388">Composer</option>
+<option value="395">Conductor</option>
+<option value="387">Costume Designer</option>
+<option value="393">Dancer</option>
+<option value="376">Designer</option>
+<option value="375">Director</option>
+<option value="383">Dramaturg</option>
+<option value="403">Intimacy Coordinator</option>
+<option value="380">Lighting Designer</option>
+<option value="377">Mask Maker</option>
+<option value="391">Musical Director</option>
+<option value="392">Musician</option>
+<option value="411">Other</option>
+<option value="401">Photographer</option>
+<option value="386">Playwright</option>
+<option value="384">Producer</option>
+<option value="394">Puppet Designer</option>
+<option value="409">Scriptwriter</option>
+<option value="402">Set Designer</option>
+<option value="381">Sound Designer</option>
+<option value="404">Special Effects</option>
+<option value="405">Stage Manager</option>
+<option value="407">Technician</option>
+<option value="378">Translator</option>
+<option value="398">Video Designer</option></select>				</div>
+			</div>
+
+			<div class="form-group row mb-2">
+				<label for="roleid" class="col-sm-2">Role/Character Name: </label>
+				<div class="col-sm-10">
+					<select name="roleid" id="roleid" class="form-control&#x20;form-control-sm"><option value="0">---- Choose a Work Title to limit list ----</option>
+<option value="8701">A balding gentleman</option>
+<option value="8700">A fat gentleman</option>
+<option value="8775">A maidservant at the Chamberlain&#039;s household</option>
+<option value="8702">A short-sighted gentleman</option>
+<option value="8860">Agathon</option>
+<option value="8890">Agathon&#039;s younger brother</option>
+<option value="8715">Agnes</option>
+<option value="8962">Alf</option>
+<option value="8959">Alfhild</option>
+<option value="8920">Gudmund Alfson</option>
+<option value="8811">Alfred Allmers</option>
+<option value="8814">Miss Asta Allmers</option>
+<option value="8812">Mrs. Rita Allmers</option>
+<option value="8584">Mrs. Helene Alving</option>
+<option value="8585">Osvald Alving</option>
+<option value="8791">Ambiorix</option>
+<option value="8901">Ammian</option>
+<option value="8898">Anatolus</option>
+<option value="8625">Anitra</option>
+<option value="8905">Anna</option>
+<option value="8799">Anne</option>
+<option value="8892">Apollinaris</option>
+<option value="8739">Nikolas Arnesson</option>
+<option value="8593">Arnholm</option>
+<option value="8987">Asgaut</option>
+<option value="8606">Aslak</option>
+<option value="8774">Aslaksen</option>
+<option value="8686">Aslaksen</option>
+<option value="8578">Aune</option>
+<option value="9023">Aunts</option>
+<option value="8782">Aurelia</option>
+<option value="8637">A Bailiff</option>
+<option value="8595">Ballested</option>
+<option value="8622">Monsieur Ballon</option>
+<option value="8884">Barbara</option>
+<option value="8863">Basil of Caesarea</option>
+<option value="8627">Begriffenfeldt</option>
+<option value="8800">Berg</option>
+<option value="8796">Mrs. Berg</option>
+<option value="8989">Bernhard</option>
+<option value="8565">Consul Karsten Bernick</option>
+<option value="8568">Miss Martha Bernick</option>
+<option value="8566">Mrs. Betty Bernick</option>
+<option value="8564">Berte</option>
+<option value="8684">Billing</option>
+<option value="8835">Birds&#039; Cries</option>
+<option value="8801">Johannes Birk</option>
+<option value="9002">A Birkebeiner</option>
+<option value="8826">Bjørn</option>
+<option value="8975">Blanka</option>
+<option value="8859">A blind beggar</option>
+<option value="8978">The boatswain</option>
+<option value="9012">Bob</option>
+<option value="8741">Ivar Bodde</option>
+<option value="8815">Borghejm</option>
+<option value="8977">Erhart Borkman</option>
+<option value="8654">John Gabriel Borkman</option>
+<option value="8655">Mrs. Gunhild Borkman</option>
+<option value="8999">A boy</option>
+<option value="9016">a boy</option>
+<option value="8949">A boy</option>
+<option value="8748">Master Sigard of Brabant</option>
+<option value="8562">Judge Brack</option>
+<option value="8712">Brand</option>
+<option value="8713">Brand&#039;s mother</option>
+<option value="8750">Baard Bratte</option>
+<option value="8760">Chamberlain Brattsberg</option>
+<option value="8761">Erik Brattsberg</option>
+<option value="8665">Ulrik Brendel</option>
+<option value="8600">Knut Brovik</option>
+<option value="8601">Ragnar Brovik</option>
+<option value="8636">A Buttonmoulder</option>
+<option value="8880">Caesarius of Nazianzus</option>
+<option value="8752">Canons, priests, monks and nuns</option>
+<option value="8855">A captain of the guard</option>
+<option value="8944">Catiline</option>
+<option value="8790">Cethegus</option>
+<option value="8940">Chamberlain Balle</option>
+<option value="8939">Chamberlain Flor</option>
+<option value="8941">Chamberlain Kaspersen</option>
+<option value="8779">The Chamberlain&#039;s guests</option>
+<option value="8831">Chief Eunuch</option>
+<option value="8652">The Helmers&#039; child</option>
+<option value="8900">Chytron</option>
+<option value="9021">A citizen</option>
+<option value="8938">A citizen</option>
+<option value="8947">a citizen</option>
+<option value="8727">A clerk</option>
+<option value="8787">Coeparius</option>
+<option value="8845">Constantinus</option>
+<option value="8934">The cook</option>
+<option value="8621">Mr Cotton</option>
+<option value="8964">A courtier</option>
+<option value="8937">A courtier</option>
+<option value="8807">a craftsman</option>
+<option value="8784">Curius</option>
+<option value="8893">Cyrillus</option>
+<option value="8740">Dagfinn the Peasant</option>
+<option value="8672">Dagny</option>
+<option value="8718">The dean</option>
+<option value="8870">Decentius</option>
+<option value="8717">The doctor</option>
+<option value="8576">Dina Dorf</option>
+<option value="8764">Dr. Fjeldbo</option>
+<option value="8711">a drunk man</option>
+<option value="8965">Egil</option>
+<option value="8714">Einar</option>
+<option value="8828">Einar</option>
+<option value="8679">Ejlif</option>
+<option value="8692">Gina Ekdal</option>
+<option value="8691">Hjalmar Ekdal</option>
+<option value="8690">Old Ekdal</option>
+<option value="8821">Eline</option>
+<option value="9013">Emmy</option>
+<option value="8587">Jacob Engstrand</option>
+<option value="8588">Regine Engstrand</option>
+<option value="8922">Erik of Hægge</option>
+<option value="8853">Eunapius</option>
+<option value="8846">Eusebia</option>
+<option value="8867">Eutherius</option>
+<option value="8813">Eyolf</option>
+<option value="8805">Fairy</option>
+<option value="8837">Falk</option>
+<option value="8906">Falk</option>
+<option value="9018">A Farmer</option>
+<option value="8629">A Fellah</option>
+<option value="8819">A Fence</option>
+<option value="8809">A Fiddler</option>
+<option value="8827">Finn</option>
+<option value="8841">Fladland</option>
+<option value="8744">Paul Flida</option>
+<option value="8872">Florentius</option>
+<option value="8660">Frida Foldal</option>
+<option value="8659">Vilhelm Foldal</option>
+<option value="8602">Kaja Fosli</option>
+<option value="8894">Fromentinus</option>
+<option value="8854">A fruit-seller</option>
+<option value="8783">Furia</option>
+<option value="8788">Gabinius</option>
+<option value="8848">Gallus</option>
+<option value="8974">Gandalf</option>
+<option value="8917">Bengt Gauteson</option>
+<option value="8778">The general public</option>
+<option value="9025">A gentleman</option>
+<option value="8806">a gentleman</option>
+<option value="8721">Gerd</option>
+<option value="8946">The ghost of Sulla</option>
+<option value="9022">A girl</option>
+<option value="8927">A girl</option>
+<option value="8950">A girl</option>
+<option value="8921">Knut Gjæsling</option>
+<option value="9014">A Gladiator</option>
+<option value="8803">A Goblin</option>
+<option value="8862">Gregory of Nazianzus</option>
+<option value="8698">Graaberg</option>
+<option value="8993">A guest</option>
+<option value="9017">A guest</option>
+<option value="8916">A guest</option>
+<option value="8753">Guests, guards, and ladies</option>
+<option value="8839">Guldstad</option>
+<option value="8908">Guldstad</option>
+<option value="8955">Arne of Guldvik</option>
+<option value="8670">Gunnar</option>
+<option value="9007">Gunnar&#039;s men</option>
+<option value="8840">Mrs. Halm</option>
+<option value="8903">Mrs. Halm</option>
+<option value="8865">Hecebolius</option>
+<option value="8693">Hedvig</option>
+<option value="8611">The farmer at Hegstad</option>
+<option value="8772">Daniel Hejre</option>
+<option value="8847">Helena</option>
+<option value="8651">Helene</option>
+<option value="8608">Helga</option>
+<option value="8769">Helle</option>
+<option value="8645">Torvald Helmer</option>
+<option value="8932">The helmsman</option>
+<option value="8667">Mrs. Helseth</option>
+<option value="8990">Hemming</option>
+<option value="8957">Hemming</option>
+<option value="8891">Heraclius</option>
+<option value="8614">Herd girl</option>
+<option value="8599">Dr. Herdal</option>
+<option value="8570">Miss Lona Hessel</option>
+<option value="8888">Hilarion</option>
+<option value="8704">Hired servant</option>
+<option value="8673">Hjördis</option>
+<option value="8583">Miss Netta Holt</option>
+<option value="8580">Mrs. Holt</option>
+<option value="8897">Hormisdas</option>
+<option value="9003">A horn blower</option>
+<option value="8685">Captain Horster</option>
+<option value="9008">A house servant</option>
+<option value="8995">A Housecarl</option>
+<option value="9028">A housecarl</option>
+<option value="8913">A housekeeper</option>
+<option value="8683">Hovstad</option>
+<option value="8988">Hrollaug</option>
+<option value="8628">Huhu</option>
+<option value="8630">Hussein</option>
+<option value="8731">Haakon Haakonsson</option>
+<option value="8732">Inga of Varteig</option>
+<option value="8745">Ingebjorg</option>
+<option value="8980">Ingeborg</option>
+<option value="8956">Ingeborg</option>
+<option value="8820">Inger Ottisdaughter</option>
+<option value="8737">Guthorm Ingesson</option>
+<option value="8612">Ingrid</option>
+<option value="8943">The invisible choir</option>
+<option value="8979">Ivar</option>
+<option value="9011">Ivar</option>
+<option value="8749">Jatgeir</option>
+<option value="8825">Jens Bjelke</option>
+<option value="8699">Jensen</option>
+<option value="8743">Gregorius Jonsson</option>
+<option value="8991">Jostein</option>
+<option value="8895">Jovian</option>
+<option value="8849">Julian</option>
+<option value="8798">Juliane</option>
+<option value="8619">Kari</option>
+<option value="8682">Morten Kiil</option>
+<option value="8925">The king’s messenger</option>
+<option value="8982">Knut Skytte</option>
+<option value="8577">Krap</option>
+<option value="8649">Nils Krogstad</option>
+<option value="8664">Kroll</option>
+<option value="8797">Jørgen Kvist</option>
+<option value="8674">Kaare the Peasant</option>
+<option value="8875">Laipso</option>
+<option value="8780">Lars</option>
+<option value="8638">A Lean Person</option>
+<option value="8786">Lentulus</option>
+<option value="8868">Leontes</option>
+<option value="8861">Libanius</option>
+<option value="8952">Lady Kirsten Liljekrans</option>
+<option value="8954">Olaf Liljekrans</option>
+<option value="8907">Lind</option>
+<option value="8648">Mrs. Kristine Linde</option>
+<option value="8948">A look-out</option>
+<option value="8781">Lucius Catiline</option>
+<option value="8631">Lunatic</option>
+<option value="8771">Anders Lundestad</option>
+<option value="8581">Mrs. Lynge</option>
+<option value="8594">Lyngstrand</option>
+<option value="8844">Ms. Lærke</option>
+<option value="8563">Ejlert Lövborg</option>
+<option value="8902">Macrina</option>
+<option value="8728">Mads Moen&#039;s father</option>
+<option value="8729">Mads Moen&#039;s mother</option>
+<option value="9009">A maid</option>
+<option value="8914">A maid</option>
+<option value="9030">Maids, Servants etc.</option>
+<option value="8886">Malchus</option>
+<option value="8882">Mamertinus</option>
+<option value="8942">A man</option>
+<option value="8933">A man in mourning</option>
+<option value="8929">A Man in the Street</option>
+<option value="8951">A man</option>
+<option value="9024">Young man</option>
+<option value="8586">Pastor Manders</option>
+<option value="8785">Manlius</option>
+<option value="8918">Margit</option>
+<option value="8736">Margrete</option>
+<option value="8650">Anne Marie</option>
+<option value="8889">Maris</option>
+<option value="8877">Maurus</option>
+<option value="8866">Maximus</option>
+<option value="8716">The mayor</option>
+<option value="8885">Medon</option>
+<option value="8850">Memnon</option>
+<option value="8985">a merchant</option>
+<option value="9000">A messenger</option>
+<option value="8613">Mads Moen</option>
+<option value="8696">Molvik</option>
+<option value="8767">Bastian Monsen</option>
+<option value="8766">Mons Monsen</option>
+<option value="8680">Morten</option>
+<option value="8666">Peter Mortensgaard</option>
+<option value="8661">Mrs. Borkman&#039;s maid</option>
+<option value="8869">Myrrha</option>
+<option value="8879">Nevita</option>
+<option value="8609">The Newcomer</option>
+<option value="8610">The Newcomer’s wife</option>
+<option value="8822">Nils Lykke</option>
+<option value="8824">Nils Stensson</option>
+<option value="8646">Nora</option>
+<option value="8896">Numa</option>
+<option value="8644">A nun</option>
+<option value="8567">Olaf</option>
+<option value="8823">Olaf Skaktavl</option>
+<option value="8994">An old man</option>
+<option value="8758">An old man</option>
+<option value="8794">An old man</option>
+<option value="8926">An old man</option>
+<option value="9004">An old wolfskin</option>
+<option value="9026">An old woman</option>
+<option value="8792">Ollovico</option>
+<option value="8874">Oribases</option>
+<option value="8703">Other gentleman, Haakon Werle&#039;s guest</option>
+<option value="8857">A painted woman</option>
+<option value="8858">A paralytic</option>
+<option value="8687">Participant at public meeting</option>
+<option value="8843">Pasop</option>
+<option value="8634">The Strange Passenger</option>
+<option value="8722">A peasant</option>
+<option value="8723">A peasant&#039;s young son</option>
+<option value="8604">Peer Gynt</option>
+<option value="8746">Peter</option>
+<option value="8678">Petra</option>
+<option value="8697">Pettersen</option>
+<option value="8852">Phocion</option>
+<option value="8759">A photographer</option>
+<option value="8653">A porter</option>
+<option value="8851">Potamon</option>
+<option value="8802">Julian Poulsen</option>
+<option value="8635">A Priest</option>
+<option value="8963">A priest</option>
+<option value="8936">A priest</option>
+<option value="8899">Priscus</option>
+<option value="8887">Publia</option>
+<option value="8768">Ragna</option>
+<option value="8734">The Lady Ragnhild</option>
+<option value="8928">Randine</option>
+<option value="8647">Dr. Rank</option>
+<option value="8816">The Rat Wife</option>
+<option value="8695">Relling</option>
+<option value="8657">Miss Ella Rentheim</option>
+<option value="8830">Retainer</option>
+<option value="8923">First retainer</option>
+<option value="8924">Second retainer</option>
+<option value="8996">Third retainer</option>
+<option value="8738">Sigurd Ribbung</option>
+<option value="8770">Ringdal</option>
+<option value="8992">Roderik</option>
+<option value="8662">Johannes Rosmer</option>
+<option value="8640">Mrs. Maja Rubek</option>
+<option value="8639">Professor Arnold Rubek</option>
+<option value="8756">Professor Arnold Rubek as young</option>
+<option value="8573">Rummel</option>
+<option value="8582">Miss Hilda Rummel</option>
+<option value="8579">Mrs. Rummel</option>
+<option value="8773">Mrs. Rundholmen</option>
+<option value="8572">Rörlund</option>
+<option value="8961">A Sailor</option>
+<option value="9027">a sailor</option>
+<option value="8864">Sallust of Perusia</option>
+<option value="8575">Sandstad</option>
+<option value="8720">The schoolmaster</option>
+<option value="8633">Sea Captain</option>
+<option value="8724">A second peasant</option>
+<option value="8726">A second woman</option>
+<option value="8763">Selma</option>
+<option value="8997">A servant at the Chamberlain&#039;s household</option>
+<option value="8777">A servant girl at Mrs. Rundholmen&#039;s</option>
+<option value="9010">Servant to the Consul</option>
+<option value="9001">A servant</option>
+<option value="8873">Severus</option>
+<option value="8719">The sexton</option>
+<option value="8935">A ship&#039;s cook</option>
+<option value="8919">Signe</option>
+<option value="8735">Sigrid</option>
+<option value="8669">Sigurd the Strong</option>
+<option value="9020">Sigurd&#039;s men</option>
+<option value="8871">Sintula</option>
+<option value="8733">Earl Skule</option>
+<option value="8910">Miss Skære</option>
+<option value="9019">Slaves</option>
+<option value="8842">Sofie</option>
+<option value="8829">Soldier</option>
+<option value="8856">A soldier</option>
+<option value="8754">Soldiers, etc.</option>
+<option value="8597">Halvard Solness</option>
+<option value="8598">Mrs. Aline Solness</option>
+<option value="8607">Solveig</option>
+<option value="8998">Son of Örnulf of the Fjords</option>
+<option value="8789">Statilius</option>
+<option value="8626">Statue of Memnon</option>
+<option value="8765">Stensgaard</option>
+<option value="8832">The steward</option>
+<option value="8676">Dr. Thomas Stockmann</option>
+<option value="8677">Mrs. Katherine Stockmann</option>
+<option value="8681">Peter Stockmann</option>
+<option value="8596">A stranger</option>
+<option value="8911">Straamand</option>
+<option value="8912">Mrs. Straamand</option>
+<option value="8915">A student</option>
+<option value="8909">Styver</option>
+<option value="8641">The superintendent of the spa</option>
+<option value="8838">Svanhild</option>
+<option value="8904">Svanhild</option>
+<option value="8981">Svend</option>
+<option value="8694">Mrs. Sörby</option>
+<option value="9015">Temple server</option>
+<option value="8558">Jörgen Tesman</option>
+<option value="8560">Miss Juliane Tesman</option>
+<option value="8559">Mrs. Hedda Tesman</option>
+<option value="8561">Thea Elvsted</option>
+<option value="8881">Themistius</option>
+<option value="8818">A thief</option>
+<option value="8834">Thin Man</option>
+<option value="8762">Thora</option>
+<option value="8983">Thorgejr</option>
+<option value="8958">Thorgejr</option>
+<option value="8671">Thorolf</option>
+<option value="8751">Townsmen and citizens of Bergen, Oslo, and Nidaros</option>
+<option value="8817">A Troll</option>
+<option value="8617">Troll courtier</option>
+<option value="8616">The Troll King</option>
+<option value="8624">Herr Trumpeterstraale</option>
+<option value="8571">Hilmar Tönnesen</option>
+<option value="8569">Johan Tönnesen</option>
+<option value="8620">An Ugly Child</option>
+<option value="8642">Ulfheim</option>
+<option value="8883">Ursulus</option>
+<option value="8742">Vegard Vaeradal</option>
+<option value="8876">Varro</option>
+<option value="8793">A Vestal</option>
+<option value="8574">Vigeland</option>
+<option value="8747">Sira Viljam</option>
+<option value="8618">A voice in the darkness</option>
+<option value="8623">Herr von Eberkopf</option>
+<option value="8776">A waiter</option>
+<option value="8591">Bolette Wangel</option>
+<option value="8589">Dr. Wangel</option>
+<option value="8592">Hilde Wangel</option>
+<option value="8603">Hilde Wangel</option>
+<option value="8590">Mrs. Ellida Wangel</option>
+<option value="8632">Warder</option>
+<option value="8833">Wedding Guest</option>
+<option value="8689">Gregers Werle</option>
+<option value="8688">Haakon Werle</option>
+<option value="8930">Werle&#039;s guest</option>
+<option value="8663">Rebecca West</option>
+<option value="8658">Mrs. Fanny Wilton</option>
+<option value="8986">A Witch</option>
+<option value="8725">A woman</option>
+<option value="8730">A Woman</option>
+<option value="8705">Woman 1</option>
+<option value="8706">Woman 2</option>
+<option value="8707">Woman 3</option>
+<option value="8708">Woman 4</option>
+<option value="8709">Woman 5</option>
+<option value="8615">Woman in green</option>
+<option value="8643">A woman traveller (Irene)</option>
+<option value="8757">A woman traveller as young</option>
+<option value="9029">Women</option>
+<option value="9032">Women</option>
+<option value="8808">a worker</option>
+<option value="9005">A young wolfskin</option>
+<option value="8668">Örnulf of the Fjords</option>
+<option value="9006">Örnulf&#039;s men</option>
+<option value="8605">Mother Aase</option></select>				</div>
+			</div>
+
+
+			<div class="form-group row mb-2">
+				<label for="organizationname" class="col-sm-2">Organisation Name:</label>
+				<div class="col-sm-10">
+					<input type="text" class="form-control form-control-sm" id="organizationname" name="organization" value="" placeholder="Search in Organisation Name">
+				</div>
+			</div>
+
+			<div class="form-group row mb-2">
+				<label for="other" class="col-sm-2">Description and Further Information:</label>
+				<div class="col-sm-10">
+					<input type="text" class="form-control form-control-sm" id="other" name="other" value="" placeholder="Search in Description and Further Information">
+				</div>
+			</div>
+
+
+			<div class="row mb-2">
+				<div class="offset-2 col mr-auto">
+					<button id="1" class="btn btn-success searchbutton navi">Search</button>
+				</div>
+				<div class="col-auto mr-auto">
+					<a href="/pages/learn/Help/Help">Help on Search</a>
+				</div>
+				<div class="col text-end">
+					<button type="button" class="btn btn-link btn-sm" onclick="resetForm()">Reset Form</button>
+				</div>
+
+			</div>
+
+
+			<input type="submit" hidden name="download" value="downloadme" />
+
+			</form>			
+		</div>
+	</div>	
+</div>
+
+
+<div id="error_msg" class="alert alert-warning col-6 text-center m-auto d-none" role="alert"></div>
+<div hidden class="row m-2 tablecontainer">
+	<div class="d-flex align-items-center flex-column flex-sm-row my-4 justify-content-between">
+		<div class="col">
+			<h3>There are <span class="fs-3" id="hitscount"></span> <button id="downloadhits" class="btn btn-success">Export csv</button></h3>
+		</div><!-- <h3>There were no hits – Try widening your search</h3> -->
+
+		<nav class="col paginationclass" aria-label="Ibsen-search nav">
+			<ul class="pagination">
+				<li class="page-item disabled">
+					<button id="" class="page-link prevbutton navi">
+						<i class="fa fa-angle-left"></i> Previous
+					</button>
+				</li>
+				<li class="page-item disabled"><span class="page-link currentpagenumber bg-secondary text-white"></span></li>
+
+				<li class="page-item disabled">
+					<button id="" class="page-link nextbutton navi">
+						Next <i class="fa fa-angle-right"></i>
+					</button>
+				</li>
+			</ul>
+		</nav>
+
+	</div>
+	<table id="customsort" class="table table-bordered sortable p-2">
+		<thead id="table_hits_head">
+			<tr>
+				<th></th>
+				<th></th>
+				<th></th>
+				<th></th>
+				<th></th>
+				<th></th>
+				<th></th>
+				<th></th>
+			</tr>
+		</thead>
+		<tbody id="table_hits_body"></tbody>
+	</table>
+
+</div>
+
+
+
+
+
+
+<script>
+	let pagenumber = 1;
+	const maxdisplayhits = 1000;
+	const getindex = (key, array) => {
+		if (!(array.hasOwnProperty(key))) return false;
+		else return array[key];
+	}
+
+	/*
+		Making table header
+	*/
+	const maketablehead = (headers) => {
+		const htmlhead = Object.keys(headers).map(function(head) {
+			let aSetup = getindex(head, mappingdata);
+			if (aSetup && aSetup.hasOwnProperty('display')) {
+				sHead = (aSetup ? aSetup['display'] : head);
+				return '<th scope="col">' + sHead + '</th>';
+			}
+		});
+
+		return '<tr>' + htmlhead + '</tr>';
+
+	}
+
+	var updateHits = (elem, hits) => {
+		if (parseInt(pagenumber) > 1) {
+			$(".prevbutton").prop('id', parseInt(pagenumber) - 1);
+			$('.prevbutton').parent().removeClass("disabled")
+		} else {
+			$('.prevbutton').parent().addClass("disabled")
+		}
+		if (hits > (pagenumber * maxdisplayhits)) {
+			$(".nextbutton").prop('id', (parseInt(pagenumber) + 1));
+			$('.nextbutton').parent().removeClass("disabled")
+
+		} else {
+			$('.nextbutton').parent().addClass("disabled")
+		}
+
+		//sjekk. trengs ikke hele tiden
+		$("#hitscount").html(hits + " hits" + (hits > maxdisplayhits ? ' (displaying ' + maxdisplayhits + ')' : '') + ':');
+		if (hits < maxdisplayhits) $(".paginationclass").addClass("d-none");
+		else $(".paginationclass").removeClass("d-none");
+
+
+
+	}
+
+	var calculate_number_of_hits = (nrofhits) => {
+		if (nrofhits < maxdisplayhits) {
+			return ''
+		} else {
+			return " of " + Math.ceil(nrofhits / maxdisplayhits);
+		}
+	}
+
+	$(".navi").click(function(e) {
+		e.preventDefault();
+		var $this = $(this); // button selector using ID
+		let $table_body = '';
+		let $table_head = '';
+		let number_of_hits = 0;
+
+		$.ajax({
+			type: "POST",
+			url: "/pages/search/ajaxsearch",
+			data: $('#searchform').serialize() + "&p=" + $this.attr("id"),
+			beforeSend: function() {
+				console.log("Sending AJAX request...");
+				$(".table").animate({
+					opacity: 0.1
+				}, "fast", function() {
+					$("#loader-wrapper").show();
+				});
+				$("#error_msg").addClass("d-none");
+				$("#customsort").trigger("destroy");
+			},
+			success: function(response) {
+				console.log("Response hit: " + JSON.stringify(response.hits[0]));
+				number_of_hits = response.hitscount;
+				if (response.hits.length > 0) {
+					$table_head = maketablehead(response.hits[0]);
+					$(response.hits).each(function(row) {
+						let responserow = response['hits'][row];
+						$table_body += '<tr role="row">' +
+							'<td><a href="/pages/event/' + responserow.eventid + '">' + responserow.eventname + '</a></td>' +
+							'<td>' + responserow.first_date + '</td>' +
+							(responserow.workid !== undefined ? '<td><a href="/pages/work/' + responserow.workid + '">' + responserow.worktitle + '</a></td>' : '') +
+							'<td><a href="/pages/venue/' + responserow.venueid + '">' + responserow.venuename + '</a></td>' +
+							'<td>' + responserow.venuecountry + '</td>' +
+							(responserow.contributorid !== undefined ? '<td><a href="/pages/contributor/' + responserow.contributorid + '">' + responserow.contributorname + '</a></td>' : '') +
+							(responserow.contribfunctionid !== undefined ? '<td><a href="/pages/function/' + responserow.contribfunctionid + '">' + responserow.contributorfunction + '</a></td>' : '') +
+							(responserow.roletitle !== undefined ? '<td>' + (responserow.roletitle ? responserow.roletitle : '') + '</td>' : null) +
+							(responserow.organisationid !== undefined ? '<td><a href="/pages/organisation/' + responserow.organisationid + '">' + responserow.organisationname + '</a></td>' : '') +
+							(responserow.description !== undefined ? '<td>' + (responserow.description ? responserow.description : '') + '</td>' : '') +
+							(responserow.furtherinfo !== undefined ? '<td>' + (responserow.furtherinfo ? responserow.furtherinfo : '') + '</td>' : '') + 
+							'</tr>';
+					});
+				}
+			},
+			complete: function() {
+				pagenumber = $this.attr("id");
+				$("#table_hits_head").html($table_head);
+				$("#table_hits_body").html($table_body);
+				$("#customsort").tablesorter();
+
+				$(".currentpagenumber").html(pagenumber + calculate_number_of_hits(number_of_hits));
+
+				$(".tablecontainer").removeAttr("hidden");
+				$(".table").animate({
+					opacity: 1
+				}, "fast", function() {
+					$("#loader-wrapper").hide();
+				});
+
+				updateHits($this, number_of_hits);
+			},
+			error: function(XMLHttpRequest, textStatus, errorThrown) {
+				if (XMLHttpRequest.status === 504) {
+					$("#error_msg").removeClass("d-none");
+					$("#error_msg").html("This is taking too long. Please narrow your search criteria :)")
+				} else {
+					$("#error_msg").removeClass("d-none");
+					$("#error_msg").html("Something went wrong. Try refreshing a page")
+				}
+			}
+		});
+	});
+
+
+	$(document).ready(function() {
+
+		//csv
+		$(".tablecontainer h3").on("click", "button", function() {
+			$('input[type="submit"]').trigger('click');
+		});
+
+
+		$('#searchform #clear_input').click(function(event) {
+			$('#searchform #searchwords').val("");
+			return false;
+		});
+
+		$('#searchform #clear_input2').click(function(event) {
+			$('#searchform #restrictyear').val("");
+			return false;
+		});
+
+		$(".js-range-slider").ionRangeSlider({
+			skin: "round",
+			prettify_enabled: false
+		});
+
+		$('#workid').on('change', function(e) {
+			getRoles();
+		});
+
+	});
+
+
+
+	function getRoles() {
+		var selectRole = $('#roleid');
+		selectRole.empty();
+
+		var dropDown = document.getElementById("workid");
+		var workId = dropDown.options[dropDown.selectedIndex].value;
+		$.ajax({
+			type: "POST",
+			url: "/pages/search/ajaxgetroles",
+			data: {
+				'workid': workId
+			},
+			success: function(data) {
+				$.each(data, function(i, d) {
+					selectRole.append('<option value="' + i + '">' + d + '</option>');
+				});
+			}
+		});
+	}
+
+	function resetForm() {
+		// 	document.getElementById('searchform').reset();
+		jQuery("#searchform").find(':input').each(function() {
+			switch (this.type) {
+				case 'password':
+				case 'text':
+				case 'textarea':
+				case 'file':
+				case 'select-one':
+				case 'select-multiple':
+				case 'date':
+				case 'number':
+				case 'tel':
+				case 'email':
+					jQuery(this).val('');
+					break;
+				case 'checkbox':
+				case 'radio':
+					this.checked = false;
+					break;
+			}
+		});
+		// Må spesialbehandle tidsaksen:
+		// $(".js-range-slider").ionRangeSlider
+		var slider = $('#eventtime').data('ionRangeSlider');
+		var max = slider.result.max;
+		var min = slider.result.min;
+		slider.update({
+			from: min,
+			to: max
+		})
+	}
+</script>
+
+<!-- <h2>Query info:</h2> -->
+<!-- <pre> -->
+<!-- 	<h3>Post params:</h3> -->
+<!-- 	<h3>SQL: </h3> -->
+<!-- 	<h3>Params: </h3> -->
+<!-- </pre> -->	</div>
+
+	<!-- Footer -->
+	
+	<div class="container">
+		<div class="row">
+			<div class="col-sm-12">
+				<div id="app-footer-wrapper">
+					<div id="app-footer">
+						<div id="app-responsible">
+							<span class="vrtx-label">Responsible for this service</span>
+							<span><a href="https://www.hf.uio.no/humit/">HUMIT</a></span>
+
+							<span class="vrtx-label">Consent information</span>
+							<span>
+								<a href="#" data-consent-action="show-settings">Cookie Settings</a>
+								<a href="#" data-consent-action="revoke">Revoke Consent</a>
+							</span>
+
+							<span class="vrtx-label mt-3">Licensed for use</span>
+							<span><a target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></span>
+						</div>
+
+						<div id="contact-info">
+							<div class="phone-fax-email">
+								<span class="vrtx-label">Contact information</span>
+								<span class="email">E-mail: contact-ibsenstage@ibsen.uio.no</span>
+
+								<span class="vrtx-label mt-3">Accessibility</span>
+								<span class="email">
+									<a target="_blank" href="https://uustatus.no/nb/erklaringer/publisert/8815eb01-de89-4151-b1f9-fb4ff54444fa">Declaration</a>
+								</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Bootstrap Scripts -->
+	<script type='text/javascript' src="/js/popper.min.js"></script>
+	<script type='text/javascript' src="/bootstrap-5.1.3/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>

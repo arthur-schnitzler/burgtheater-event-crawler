@@ -1,0 +1,2864 @@
+[
+  {
+    "_id": "65c61b3fd3ced60fbe1f427a",
+    "uid": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "12",
+    "date": "1913-12-19T12:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0441.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-12-19.jpg"
+    ],
+    "comment": "Erneuert von Hugo von Hofmannsthal."
+  },
+  {
+    "_id": "667bfa07cd334071f74923be",
+    "uid": "b96e8b97-ce5a-4906-ac0b-cc23668c2191",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1913-12-20T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-12-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667bfa42cd334071f7492978",
+    "uid": "50eefeea-2d92-4d9a-a629-930f1c38b616",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1913-12-22T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-12-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667bfa93cd334071f749316a",
+    "uid": "d2f4d365-65c7-4db6-8f1d-1cbeef347063",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1913-12-25T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Jedermanns Mutter",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-12-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c051dcd334071f74a26cc",
+    "uid": "6f68fdef-69ba-42ae-85af-17c8a1bde9aa",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1913-12-29T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1913/1913-12-29.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c0571cd334071f74a2fc9",
+    "uid": "5d40ec20-3579-4619-b0e1-c61ca2bf2565",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-01-02T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Jedermanns Mutter",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-01-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c0675cd334071f74a470e",
+    "uid": "5458571f-5b14-4ff3-96af-191bdca5ebbd",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-01-07T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-01-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c0924cd334071f74a88f5",
+    "uid": "a0c5b958-c0e1-4cd6-9152-0950b1f4d185",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-01-20T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-01-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c0cf5cd334071f74aeaaf",
+    "uid": "7baed308-94b9-4d71-ab79-6b1cfc381e73",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-02-13T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-02-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c0fcfcd334071f74b3525",
+    "uid": "aec69628-d714-440a-8d6e-5f7edf7bf572",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-03-01T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Jedermanns Mutter",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-01.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-01_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c14c8cd334071f74bb641",
+    "uid": "aa7bc2df-e768-496e-9bbc-74533e097c63",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-03-27T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-03-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c30cacd334071f74e478d",
+    "uid": "5570df62-f712-45c3-8933-0d4c280d7557",
+    "productionId": "b291947c-2aec-4b3a-a8ec-0569f5c46c14",
+    "title": "Das alte Spiel vom Jedermann",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1914-06-21T11:00:00.000Z",
+    "season": "1913/1914",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Jedermann",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Jedermanns Mutter",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Jedermanns Guter Gesell",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Hausvogt",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Der Koch",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Armer Nachbar",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Ein Schuldknecht",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Des Schuldknechts Weib",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Ein Knecht",
+        "fullName": "Julius Strebinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Buhlschaft",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Dicker Vetter",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Dünner Vetter",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a662",
+        "additional": "",
+        "firstName": "Iphigenie",
+        "lastName": "Buchmann",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Iphigenie Buchmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6f",
+        "additional": "1890-1920",
+        "firstName": "Tilly",
+        "lastName": "Kutschera",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Tilly Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Etliche Junge Fräulein",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aecd",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Sailer",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Heinrich Sailer"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6567bbec008065850212c6f7",
+        "firstName": "Alfred Oscar",
+        "lastName": "Liebsch",
+        "additional": "",
+        "role": "Etliche von Jedermanns Tischgesellen",
+        "fullName": "Alfred Oscar Liebsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Mammon",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Werke",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a612",
+        "additional": "1868-1958",
+        "firstName": "Hedwig",
+        "lastName": "Bleibtreu (Römpler-Bleibtreu)",
+        "role": "Glaube",
+        "fullName": "Hedwig Bleibtreu (Römpler-Bleibtreu)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Tod",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Teufel",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b408",
+        "additional": "",
+        "firstName": "Hugo von",
+        "lastName": "Hofmannsthal",
+        "fullName": "Hugo von Hofmannsthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1914/1914-06-21.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "_id": "65c61b64d3ced60fbe1fcad1",
+    "uid": "a789f10c-2b59-46e4-95c5-748c9c1503e5",
+    "productionId": "a789f10c-2b59-46e4-95c5-748c9c1503e5",
+    "title": "Die Kassette",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1920-06-02T12:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Heinrich Krull",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Fanny Krull",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Lydia",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Elsbeth Treu",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Seidenschnur",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Emma",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Dettmichel",
+        "fullName": "Marcel Benard"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "656cbad5008065850234fe05",
+        "firstName": "Karl Alexander",
+        "lastName": "Wilke",
+        "additional": "",
+        "fullName": "Karl Alexander Wilke",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024bc56",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Sternheim",
+        "fullName": "Carl Sternheim"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0467.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1920/1920-06-02.jpg"
+    ],
+    "comment": "Von den 9 Aufführungen fanden 8 im Akademietheater statt."
+  }
+]

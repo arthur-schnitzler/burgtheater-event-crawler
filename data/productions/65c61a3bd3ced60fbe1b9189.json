@@ -1,0 +1,931 @@
+[
+  {
+    "_id": "65c61a3bd3ced60fbe1b9189",
+    "uid": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1865-02-23T12:00:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0287.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-02-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b9a06e027ead1c192868e",
+    "uid": "6916b5d4-9408-4f51-9fe2-63c8b3f89f0d",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-02-24T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-02-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b9a56e027ead1c1928edb",
+    "uid": "6fe46c9b-ed9b-4b4b-9d26-20e890f7b5f5",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-02-27T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-02-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b9b5be027ead1c192a8d0",
+    "uid": "bdc556e5-9473-40fa-a323-0367cd7f028f",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-03-08T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-03-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b9cb3e027ead1c192c80f",
+    "uid": "ab921810-11e9-4fc8-942b-8c90425d0035",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-03-08T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Frau Bernard",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-03-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b5054e027ead1c18c4d23",
+    "uid": "bf11f240-507e-4047-9e8e-da9fa0bcb304",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-04-18T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-04-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b51bae027ead1c18c718a",
+    "uid": "b2d1f95c-03a3-46ed-8652-4b4c1c0da339",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-04-24T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-04-24.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-04-24_00000002.jpg"
+    ],
+    "comment": "Wegen plötzlicher Unpässlichkeit des Herrn Gabillon kann das für heute angekündigte Lustspiel \"Der reiche Mann\" nicht gegeben werden; dafür:"
+  },
+  {
+    "_id": "664b55bfe027ead1c18cd726",
+    "uid": "a97de869-970e-45a2-81f5-b41f29765c06",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-05-03T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-05-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b5bffe027ead1c18d6883",
+    "uid": "4a490eed-f5af-41ef-aa38-5692035ed93b",
+    "productionId": "b536de44-22f8-411b-8dd4-22be5b6e97c0",
+    "title": "Mutterglück",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-05-22T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Albert von Rives",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Clémence",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Champrosay",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Aline",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae25",
+        "additional": "1861-1866",
+        "firstName": "Bernardine",
+        "lastName": "Reichel",
+        "role": "Frau Bernard",
+        "fullName": "Bernardine Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Eugénie",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Annette",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Antoine",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b75a",
+        "additional": "",
+        "firstName": "Hans von",
+        "lastName": "Hopfen",
+        "fullName": "Hans von Hopfen",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b354",
+        "additional": "",
+        "firstName": "Philippe François Pinel",
+        "lastName": "Dumanoir",
+        "fullName": "Philippe François Pinel Dumanoir"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-05-22.jpeg"
+    ],
+    "comment": ""
+  }
+]

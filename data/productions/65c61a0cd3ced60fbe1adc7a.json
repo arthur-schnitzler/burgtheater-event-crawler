@@ -1,0 +1,2911 @@
+[
+  {
+    "_id": "65c61a0cd3ced60fbe1adc7a",
+    "uid": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Erstaufführung",
+    "count": "32",
+    "date": "1857-01-16T12:00:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0264.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66412594e027ead1c1bc2e94",
+    "uid": "29faf7ce-343d-4b62-b0bf-26d42527de97",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-17T11:07:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66412940e027ead1c1bc7ad8",
+    "uid": "8929ff03-050e-4c34-a9dc-91d799d7bead",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-20T11:07:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66412c13e027ead1c1bcb62b",
+    "uid": "0d39f460-f158-40ee-9eb4-0484c4b606cd",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-23T11:07:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66412fdde027ead1c1bd05cd",
+    "uid": "83e71f32-70fe-46a9-9ba0-21c4f481a474",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-26T11:07:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640d166e027ead1c1b57cf6",
+    "uid": "5bac9af5-500c-466d-b1ec-2fc06851ec2b",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-02-03T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-02-03.jpeg"
+    ],
+    "comment": "Die Handlung spielt in der Wohnung des Professors."
+  },
+  {
+    "_id": "6641b10ee027ead1c1c6ff47",
+    "uid": "729acf94-d1a4-442d-b1ae-ea7b7297d368",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-02-16T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-02-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641b528e027ead1c1c756dd",
+    "uid": "b1663a58-4dc0-489e-b4a0-1d5826412e17",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-03-07T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-03-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641b6dae027ead1c1c77b1b",
+    "uid": "dfee6fc2-5600-4112-aa20-0f72efe85926",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-03-13T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-03-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641c192e027ead1c1c85858",
+    "uid": "4d78f9af-76f6-49ab-af11-1fae9e853336",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-04-17T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Dornbusch",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-04-17.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-04-17_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664341cae027ead1c1e6f674",
+    "uid": "c084c956-f206-4b6e-8131-90f9bb4f9d37",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-05-19T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Diener",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-05-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6643ba14e027ead1c1f0972f",
+    "uid": "21eaa111-d98f-4466-bc1d-49c08f00bb02",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-06-26T11:07:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-06-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66445685e027ead1c1fcb692",
+    "uid": "cb149d9d-8340-4adc-87d4-8f49509f5736",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-09-04T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-09-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66755534cd334071f7bf7a4f",
+    "uid": "65441914-45ec-4f4c-ae8e-1be95c859cb3",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-12-28T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6ed",
+        "additional": "",
+        "firstName": "Regina",
+        "lastName": "Delia",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Regina Delia"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-12-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6644f6ffe027ead1c10996c7",
+    "uid": "a2fcaf53-c3b3-4274-a421-87b2bc29b393",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-03-18T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6ed",
+        "additional": "",
+        "firstName": "Regina",
+        "lastName": "Delia",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Regina Delia"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-03-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664626b6e027ead1c121d17b",
+    "uid": "193b3bce-2aab-49d5-9787-c23f5041fe7f",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-11-23T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-11-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664646bae027ead1c1248c41",
+    "uid": "e1d41768-bad6-47a0-8cc6-7aea52e57aba",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-02-06T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-02-06.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-02-06_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66462a55e027ead1c1222771",
+    "uid": "23d17a50-a9aa-48b6-854d-78a4b8d3b6f2",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-05-25T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6647938be027ead1c13f8076",
+    "uid": "36b7efe1-e4f3-4b73-b716-b5cd64b54c0a",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-03-04T10:55:00.000Z",
+    "season": "1860/1861",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab62",
+        "additional": "auch Edelsheim-Gyulai",
+        "firstName": "Friederike",
+        "lastName": "Kronau",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Friederike Kronau"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Herrmann Brückner",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56a",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Barko",
+        "role": "Ein Diener des Professors",
+        "fullName": "Herr Barko"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-03-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b9e2fe027ead1c192ec4c",
+    "uid": "a3cfe417-5dd2-41ee-8f7d-8157bce15d8f",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-03-23T11:07:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-03-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b5074e027ead1c18c503b",
+    "uid": "19bda74e-1940-4fb7-ac1e-78adbf341a92",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-04-18T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-04-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b51f2e027ead1c18c76d4",
+    "uid": "0c75235f-88dc-459e-836e-da2f63c930cf",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-04-24T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-04-24.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-04-24_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c8401e027ead1c1a52ed7",
+    "uid": "691937f4-792c-4f08-ae8b-e22a9dba6b9c",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-06-25T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af80",
+        "additional": "",
+        "firstName": "Laura",
+        "lastName": "Schuberth",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Laura Schuberth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-06-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c91fee027ead1c1a66b08",
+    "uid": "0b9e2fa2-7a48-40c7-a226-11e25056fe59",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-08-26T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af80",
+        "additional": "",
+        "firstName": "Laura",
+        "lastName": "Schuberth",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Laura Schuberth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-08-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664ccd97e027ead1c1ab9422",
+    "uid": "a4ca51c3-efdf-4a14-acef-438983a9b4d4",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-10-05T10:55:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af80",
+        "additional": "",
+        "firstName": "Laura",
+        "lastName": "Schuberth",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Laura Schuberth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-10-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664dcbfae027ead1c1c10d94",
+    "uid": "1959054d-1da5-484b-8f92-477eedc7568d",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-06-15T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af80",
+        "additional": "",
+        "firstName": "Laura",
+        "lastName": "Schuberth",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Laura Schuberth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-06-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f07ede027ead1c1da5c6b",
+    "uid": "2ee46db0-125c-4ca0-9ad0-a38131730a55",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1869-04-02T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af80",
+        "additional": "",
+        "firstName": "Laura",
+        "lastName": "Schuberth",
+        "role": "Eveline, seine Tochter",
+        "fullName": "Laura Schuberth"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-04-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6650910ae027ead1c1fa81e1",
+    "uid": "ba6e2c8e-57bf-495c-add7-3f1c59ee4d4d",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1870-04-27T10:55:00.000Z",
+    "season": "1869/1870",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b17a",
+        "additional": "",
+        "firstName": "(WASOWICZ), Ida von",
+        "lastName": "WASOWITZ",
+        "role": "Eveline, seine Tochter",
+        "fullName": "(WASOWICZ), Ida von WASOWITZ"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1870/1870-04-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6650e8634e11902147d48e3a",
+    "uid": "a5063ea2-5695-4062-b8ab-8af88ceb9fd8",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1870-08-26T10:55:00.000Z",
+    "season": "1869/1870",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b17a",
+        "additional": "",
+        "firstName": "(WASOWICZ), Ida von",
+        "lastName": "WASOWITZ",
+        "role": "Eveline, seine Tochter",
+        "fullName": "(WASOWICZ), Ida von WASOWITZ"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1870/1870-08-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6651d2444e11902147e68236",
+    "uid": "4d610305-0d34-41b1-8098-7d2b18093c00",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1871-01-05T10:55:00.000Z",
+    "season": "1870/1871",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch, Professor des Kontrapunkts",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b17a",
+        "additional": "",
+        "firstName": "(WASOWICZ), Ida von",
+        "lastName": "WASOWITZ",
+        "role": "Eveline, seine Tochter",
+        "fullName": "(WASOWICZ), Ida von WASOWITZ"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde, seine Schwester",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann Brückner",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard Willig",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1871/1871-01-05.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1871/1871-01-05_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "65d34e5e58000e25426f2779",
+    "uid": "80f46975-acb0-4649-9997-a444f18c4e63",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1873-01-04T10:55:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a902",
+        "additional": "",
+        "firstName": "Clara",
+        "lastName": "Guinand",
+        "role": "Eveline",
+        "fullName": "Clara Guinand"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1873/1873-01-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6654766d4e119021471c55d4",
+    "uid": "33d0cde3-d15c-454c-a1b8-5c8186029b0c",
+    "productionId": "da8d17f9-7118-4e76-9a55-ba50ddbb7858",
+    "title": "Das hohe C",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1873-08-26T10:55:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Dornbusch",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8ae",
+        "additional": "",
+        "firstName": "Katharina",
+        "lastName": "Gilbert",
+        "role": "Eveline",
+        "fullName": "Katharina Gilbert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Rosalinde",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Herrmann",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Eberhard",
+        "fullName": "Carl Wilhelm Meixner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3bf",
+        "additional": "",
+        "firstName": "Eugène",
+        "lastName": "Grangé",
+        "fullName": "Eugène Grangé"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4c7",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Moinaux",
+        "fullName": "Jules Moinaux"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1873/1873-08-26.jpeg"
+    ],
+    "comment": ""
+  }
+]

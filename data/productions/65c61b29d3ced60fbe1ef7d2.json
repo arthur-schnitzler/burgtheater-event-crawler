@@ -1,0 +1,827 @@
+[
+  {
+    "_id": "65c61b29d3ced60fbe1ef7d2",
+    "uid": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1910-04-09T12:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a685",
+        "additional": "1882-1912",
+        "firstName": "Zdenko",
+        "lastName": "Chavrak",
+        "role": "Lubin",
+        "fullName": "Zdenko Chavrak"
+      },
+      {
+        "_id": "6504166ba47588ad6024a806",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Flemmich",
+        "role": "Colin",
+        "fullName": "Friedrich Flemmich"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0428.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667974b1cd334071f71388c3",
+    "uid": "c37067d8-abc2-43e4-add8-68a162b51211",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-10T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a685",
+        "additional": "1882-1912",
+        "firstName": "Zdenko",
+        "lastName": "Chavrak",
+        "role": "Lubin",
+        "fullName": "Zdenko Chavrak"
+      },
+      {
+        "_id": "6504166ba47588ad6024a806",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Flemmich",
+        "role": "Colin",
+        "fullName": "Friedrich Flemmich"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66797591cd334071f7139c30",
+    "uid": "cb73814e-e4b3-4bb3-b1dd-5be5ddc68124",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-12T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a685",
+        "additional": "1882-1912",
+        "firstName": "Zdenko",
+        "lastName": "Chavrak",
+        "role": "Lubin",
+        "fullName": "Zdenko Chavrak"
+      },
+      {
+        "_id": "6504166ba47588ad6024a806",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Flemmich",
+        "role": "Colin",
+        "fullName": "Friedrich Flemmich"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667977ebcd334071f713cecd",
+    "uid": "bfeb0d43-9516-4eb8-a010-1d5b9cf58e3b",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-15T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a685",
+        "additional": "1882-1912",
+        "firstName": "Zdenko",
+        "lastName": "Chavrak",
+        "role": "Lubin",
+        "fullName": "Zdenko Chavrak"
+      },
+      {
+        "_id": "6504166ba47588ad6024a806",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Flemmich",
+        "role": "Colin",
+        "fullName": "Friedrich Flemmich"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66797a52cd334071f71402a3",
+    "uid": "dc41d5b7-3fd6-4006-aba5-b461bedd8433",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-21T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a685",
+        "additional": "1882-1912",
+        "firstName": "Zdenko",
+        "lastName": "Chavrak",
+        "role": "Lubin",
+        "fullName": "Zdenko Chavrak"
+      },
+      {
+        "_id": "6504166ba47588ad6024a806",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Flemmich",
+        "role": "Colin",
+        "fullName": "Friedrich Flemmich"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66797ececd334071f7146421",
+    "uid": "db8cb11c-3bbe-482b-9098-3dd54284d299",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-30T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a685",
+        "additional": "1882-1912",
+        "firstName": "Zdenko",
+        "lastName": "Chavrak",
+        "role": "Lubin",
+        "fullName": "Zdenko Chavrak"
+      },
+      {
+        "_id": "6504166ba47588ad6024a806",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Flemmich",
+        "role": "Colin",
+        "fullName": "Friedrich Flemmich"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66799bbfcd334071f71716b9",
+    "uid": "06bb8387-a381-4b7a-ad31-32d3f5da0c74",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-05-28T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a685",
+        "additional": "1882-1912",
+        "firstName": "Zdenko",
+        "lastName": "Chavrak",
+        "role": "Lubin",
+        "fullName": "Zdenko Chavrak"
+      },
+      {
+        "_id": "6504166ba47588ad6024a806",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Flemmich",
+        "role": "Colin",
+        "fullName": "Friedrich Flemmich"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-05-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667a701ecd334071f727ff2b",
+    "uid": "038e5f83-b0fe-4df8-90ab-91ff853117b7",
+    "productionId": "c6db0b3c-6911-4a28-972b-d0644efd0866",
+    "title": "George Dandin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1911-05-14T11:00:00.000Z",
+    "season": "1910/1911",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Dandin",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Angelique",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Herr v. Sotenville",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Seine Frau",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Clitander",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Claudine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Lubin",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Colin",
+        "fullName": "Hermann Gehrs"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-05-14.jpg"
+    ],
+    "comment": ""
+  }
+]

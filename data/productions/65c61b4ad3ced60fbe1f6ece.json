@@ -1,0 +1,136 @@
+[
+  {
+    "_id": "65c61b4ad3ced60fbe1f6ece",
+    "uid": "22461cde-ffc0-4891-b0a8-93a90253e2ef",
+    "productionId": "22461cde-ffc0-4891-b0a8-93a90253e2ef",
+    "title": "Frau Suitner",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "5",
+    "date": "1916-05-20T12:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Paris",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Oenone",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Sklave Des Paris",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ad5",
+        "additional": "1856-1927",
+        "firstName": "Josef",
+        "lastName": "Füller",
+        "role": "Ein Anderer Sklave",
+        "fullName": "Josef Füller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2bb",
+        "additional": "",
+        "firstName": "Alfred von",
+        "lastName": "Berger",
+        "fullName": "Alfred von Berger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0448.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-05-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d5a2bcd334071f76693bb",
+    "uid": "b9780e5b-1191-4701-9c9f-2db7c4c0cd6b",
+    "productionId": "22461cde-ffc0-4891-b0a8-93a90253e2ef",
+    "title": "Oenone",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-06-01T10:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Paris",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Oenone",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Sklave des Paris",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ad5",
+        "additional": "1856-1927",
+        "firstName": "Josef",
+        "lastName": "Füller",
+        "role": "Anderer Sklave",
+        "fullName": "Josef Füller"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2bb",
+        "additional": "",
+        "firstName": "Alfred von",
+        "lastName": "Berger",
+        "fullName": "Alfred von Berger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-06-01.jpg"
+    ],
+    "comment": ""
+  }
+]

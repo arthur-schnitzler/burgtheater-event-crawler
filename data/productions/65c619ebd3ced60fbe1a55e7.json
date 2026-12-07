@@ -1,0 +1,616 @@
+[
+  {
+    "_id": "65c619ebd3ced60fbe1a55e7",
+    "uid": "ddf8f088-bce8-4e2f-b0c0-62074206ac7f",
+    "productionId": "ddf8f088-bce8-4e2f-b0c0-62074206ac7f",
+    "title": "Paolo Rocca",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1852-04-13T12:00:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Paolo Rocca",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Fenella",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Pierre de Moncriffe",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Invocavit",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Beppo",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Andrea",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ignazio",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Anführer der Häscher",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Häscher",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0245.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6632885bf0392a8e79dbcb59",
+    "uid": "797708d9-8804-4a53-85a5-cd91612e0e9a",
+    "productionId": "ddf8f088-bce8-4e2f-b0c0-62074206ac7f",
+    "title": "Paolo Rocca",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-04-14T11:07:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Paolo Rocca",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Fenella",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Pierre de Moncriffe",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Invocavit",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Beppo",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Andrea",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ignazio",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Anführer der Häscher",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Häscher",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-14.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-14_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66327131ebcc6a947c9e91c1",
+    "uid": "7d3ce988-9589-4163-91c8-5e4ddf50d228",
+    "productionId": "ddf8f088-bce8-4e2f-b0c0-62074206ac7f",
+    "title": "Paolo Rocca",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-04-16T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Paolo Rocca",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Fenella",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Pierre de Moncriffe",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Invocavit",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Beppo",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Andrea",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ignazio",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Anführer der Häscher",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Häscher",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663271c2ebcc6a947c9e9dd8",
+    "uid": "1d6dfe66-1c36-4073-a44d-fce7844e730e",
+    "productionId": "ddf8f088-bce8-4e2f-b0c0-62074206ac7f",
+    "title": "Paolo Rocca",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-04-19T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Paolo Rocca",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Fenella",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Pierre de Moncriffe",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Invocavit",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Beppo",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Andrea",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ignazio",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Anführer der Häscher",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Häscher",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66329066f0392a8e79dc7782",
+    "uid": "e9ae9f1e-080d-4458-985e-eed2ba67fcd2",
+    "productionId": "ddf8f088-bce8-4e2f-b0c0-62074206ac7f",
+    "title": "Paolo Rocca",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-06-21T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Paolo Rocca",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Fenella",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Pierre de Moncriffe",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Invocavit",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Beppo",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Andrea",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ignazio",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Anführer der Häscher",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Häscher",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-06-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66329977f0392a8e79dd3cc7",
+    "uid": "b9ff491d-293d-4a61-9090-2d763bd3e17b",
+    "productionId": "ddf8f088-bce8-4e2f-b0c0-62074206ac7f",
+    "title": "Paolo Rocca",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-08-08T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Paolo Rocca",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Fenella",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Pierre de Moncriffe",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Invocavit",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Beppo",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Andrea",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ignazio",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Anführer der Häscher",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Häscher",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-08-08.jpeg"
+    ],
+    "comment": ""
+  }
+]

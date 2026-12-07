@@ -1,0 +1,127 @@
+[
+  {
+    "_id": "65c61a0cd3ced60fbe1adb23",
+    "uid": "9dc11e44-e868-493e-a64b-bcb4a84ca37d",
+    "productionId": "9dc11e44-e868-493e-a64b-bcb4a84ca37d",
+    "title": "Rauchwolken",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Erstaufführung",
+    "count": "2",
+    "date": "1857-01-03T12:00:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Norbert",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Cäcilie, seine Frau",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Gumpel, Norberts Diener",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Ulrike, Cäciliens Kammerfrau",
+        "fullName": "Amalie Haizinger-Neumann"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b54e",
+        "additional": "",
+        "firstName": "Sigmund",
+        "lastName": "Schlesinger",
+        "fullName": "Sigmund Schlesinger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0264.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640cd41e027ead1c1b52595",
+    "uid": "ab9730a7-012b-45d8-a2f0-d67b77675fa4",
+    "productionId": "9dc11e44-e868-493e-a64b-bcb4a84ca37d",
+    "title": "Rauchwolken",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-04T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Norbert",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Cäcilie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Gumpel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Ulrike",
+        "fullName": "Amalie Haizinger-Neumann"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b54e",
+        "additional": "",
+        "firstName": "Sigmund",
+        "lastName": "Schlesinger",
+        "fullName": "Sigmund Schlesinger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-04.jpeg"
+    ],
+    "comment": ""
+  }
+]

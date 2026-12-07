@@ -1,0 +1,724 @@
+[
+  {
+    "_id": "65c61be8d3ced60fbe21c459",
+    "uid": "6b84e278-98b7-4b3a-82bc-bc7aa9106639",
+    "productionId": "6b84e278-98b7-4b3a-82bc-bc7aa9106639",
+    "title": "Der Raub der Sabinerinnen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "6",
+    "date": "1932-03-10T12:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Prof. Gollwitzw",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Frederike, Seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Paula",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Doktor Neumeister",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa65",
+        "additional": "1899-1976",
+        "firstName": "Ebba",
+        "lastName": "Johannsen",
+        "role": "Marianne, Seine Frau",
+        "fullName": "Ebba Johannsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Striese",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Karl Gross",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Emil Gross",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Rosa",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Meissner",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b898",
+        "additional": "",
+        "firstName": "Franz von",
+        "lastName": "Schönthan",
+        "fullName": "Franz von Schönthan"
+      },
+      {
+        "_id": "6504166ba47588ad6024b899",
+        "additional": "",
+        "firstName": "Paul von",
+        "lastName": "Schönthan",
+        "fullName": "Paul von Schönthan"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0543.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1932/00000075.jpg"
+    ],
+    "comment": "Eine der Aufführungen wurde im Burgtheater gespielt."
+  },
+  {
+    "_id": "6698c9616af2b0e29fc2ef75",
+    "uid": "8521d848-f06a-43fe-8203-8c0574013f6a",
+    "productionId": "6b84e278-98b7-4b3a-82bc-bc7aa9106639",
+    "title": "Der Raub der Sabinerinnen",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-03-13T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Professor Gollwitz",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dessen Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Paula",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Doktor Neumeister",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa65",
+        "additional": "1899-1976",
+        "firstName": "Ebba",
+        "lastName": "Johannsen",
+        "role": "Marianne, seine Frau",
+        "fullName": "Ebba Johannsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Striese",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Karl Gross",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Emil Gross",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Rosa",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Meissner",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b898",
+        "additional": "",
+        "firstName": "Franz von",
+        "lastName": "Schönthan",
+        "fullName": "Franz von Schönthan"
+      },
+      {
+        "_id": "6504166ba47588ad6024b899",
+        "additional": "",
+        "firstName": "Paul von",
+        "lastName": "Schönthan",
+        "fullName": "Paul von Schönthan"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1932/00000078.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6698c9c36af2b0e29fc2f984",
+    "uid": "2dc37d40-26c9-4776-b42c-8224dc1c5cad",
+    "productionId": "6b84e278-98b7-4b3a-82bc-bc7aa9106639",
+    "title": "Der Raub der Sabinerinnen",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-03-16T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Professor Gollwitz",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Dessen Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Paula",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Doktor Neumeister",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa65",
+        "additional": "1899-1976",
+        "firstName": "Ebba",
+        "lastName": "Johannsen",
+        "role": "Marianne, seine Frau",
+        "fullName": "Ebba Johannsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Striese",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Karl Gross",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Emil Gross",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Rosa",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Meissner",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b898",
+        "additional": "",
+        "firstName": "Franz von",
+        "lastName": "Schönthan",
+        "fullName": "Franz von Schönthan"
+      },
+      {
+        "_id": "6504166ba47588ad6024b899",
+        "additional": "",
+        "firstName": "Paul von",
+        "lastName": "Schönthan",
+        "fullName": "Paul von Schönthan"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1932/00000080.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6698cb916af2b0e29fc32074",
+    "uid": "d3a330c5-01a4-41f4-9b07-ba8eaf752ab8",
+    "productionId": "6b84e278-98b7-4b3a-82bc-bc7aa9106639",
+    "title": "Der Raub der Sabinerinnen",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-03-20T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Prof. Gollwitz",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Frederike, Seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Paula",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Doktor Neumeister",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa65",
+        "additional": "1899-1976",
+        "firstName": "Ebba",
+        "lastName": "Johannsen",
+        "role": "Marianne, Seine Frau",
+        "fullName": "Ebba Johannsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Striese",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Karl Gross",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Emil Gross",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Rosa",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Meissner",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b898",
+        "additional": "",
+        "firstName": "Franz von",
+        "lastName": "Schönthan",
+        "fullName": "Franz von Schönthan"
+      },
+      {
+        "_id": "6504166ba47588ad6024b899",
+        "additional": "",
+        "firstName": "Paul von",
+        "lastName": "Schönthan",
+        "fullName": "Paul von Schönthan"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1932/00000084.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6698cc656af2b0e29fc33577",
+    "uid": "bac34089-5028-4e61-9e10-fb6eb80939a5",
+    "productionId": "6b84e278-98b7-4b3a-82bc-bc7aa9106639",
+    "title": "Der Raub der Sabinerinnen",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-03-24T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Prof. Gollwitz",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Frederike, Seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Paula",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Doktor Neumeister",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa65",
+        "additional": "1899-1976",
+        "firstName": "Ebba",
+        "lastName": "Johannsen",
+        "role": "Marianne, Seine Frau",
+        "fullName": "Ebba Johannsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Striese",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Karl Gross",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Emil Gross",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Rosa",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Meissner",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b898",
+        "additional": "",
+        "firstName": "Franz von",
+        "lastName": "Schönthan",
+        "fullName": "Franz von Schönthan"
+      },
+      {
+        "_id": "6504166ba47588ad6024b899",
+        "additional": "",
+        "firstName": "Paul von",
+        "lastName": "Schönthan",
+        "fullName": "Paul von Schönthan"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1932/00000088.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669978096af2b0e29fd1e041",
+    "uid": "c5e78b15-58d9-4a3f-9b93-0c5e0e2ea5f2",
+    "productionId": "6b84e278-98b7-4b3a-82bc-bc7aa9106639",
+    "title": "Der Raub der Sabinerinnen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-03-27T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Martin Gollwitz, Professor",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Frederike, dessen Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Paula, deren Tochter",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Doktor Neumeister",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa65",
+        "additional": "1899-1976",
+        "firstName": "Ebba",
+        "lastName": "Johannsen",
+        "role": "Marianne, seine Frau",
+        "fullName": "Ebba Johannsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Emanuel Striese, Theaterdirektor",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Karl Gross",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Emil Gross, genannt Sterneck, dessen Sohn",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Rosa, Dienstmädchen bei Gollwitz",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Meissner, Schuldiener",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b898",
+        "additional": "",
+        "firstName": "Franz von",
+        "lastName": "Schönthan",
+        "fullName": "Franz von Schönthan"
+      },
+      {
+        "_id": "6504166ba47588ad6024b899",
+        "additional": "",
+        "firstName": "Paul von",
+        "lastName": "Schönthan",
+        "fullName": "Paul von Schönthan"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-03-27.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-03-27_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

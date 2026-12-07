@@ -1,0 +1,724 @@
+[
+  {
+    "_id": "65c61b28d3ced60fbe1ef555",
+    "uid": "a32555f6-169a-4292-8d6e-354731137319",
+    "productionId": "a32555f6-169a-4292-8d6e-354731137319",
+    "title": "Die Schule der Frauen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "6",
+    "date": "1910-04-09T12:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Arnolph",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Agnes",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Chrysald",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Oront",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Horace",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Alain",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Georgette",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Notar",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0428.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667974c1cd334071f7138a05",
+    "uid": "d0867ce7-5625-4272-badd-ed07f48fce82",
+    "productionId": "a32555f6-169a-4292-8d6e-354731137319",
+    "title": "Die Schule der Frauen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-10T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Arnolph",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Agnes",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Chrysald",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Oront",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Horace",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Alain",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Georgette",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Notar",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6679759dcd334071f7139d9e",
+    "uid": "4c5bb331-ca69-48d9-8dc4-bf18473b6aca",
+    "productionId": "a32555f6-169a-4292-8d6e-354731137319",
+    "title": "Die Schule der Frauen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-12T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Arnolph",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Agnes",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Chrysald",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Oront",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Horace",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Alain",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Georgette",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Notar",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667977f9cd334071f713d016",
+    "uid": "e0435598-81a4-42d3-8219-1cae24b0b37f",
+    "productionId": "a32555f6-169a-4292-8d6e-354731137319",
+    "title": "Die Schule der Frauen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-15T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Arnolph",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Agnes",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Chrysald",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Oront",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Horace",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Alain",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Georgette",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Notar",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66797a61cd334071f7140432",
+    "uid": "9af0b8ad-3134-473c-899d-ceb52989a9f9",
+    "productionId": "a32555f6-169a-4292-8d6e-354731137319",
+    "title": "Die Schule der Frauen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-21T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Arnolph",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Agnes",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Chrysald",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Oront",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Horace",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Alain",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Georgette",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Notar",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66797ed9cd334071f7146510",
+    "uid": "6be908b0-831b-46a4-bf3d-a3726ef0f4c5",
+    "productionId": "a32555f6-169a-4292-8d6e-354731137319",
+    "title": "Die Schule der Frauen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1910-04-30T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Arnolph",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Agnes",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Chrysald",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Oront",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "658e3e1f51cd38b4100098fa",
+        "firstName": "Kurt von",
+        "lastName": "Möllendorff",
+        "additional": "",
+        "role": "Horace",
+        "fullName": "Kurt von Möllendorff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Alain",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Georgette",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Notar",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1910/1910-04-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6679dc62cd334071f71ca7eb",
+    "uid": "694c650b-efaa-43cd-baec-43760316984a",
+    "productionId": "a32555f6-169a-4292-8d6e-354731137319",
+    "title": "Die Schule der Frauen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1911-02-20T11:00:00.000Z",
+    "season": "1910/1911",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Arnolph",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Agnes",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Chrysald",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Oront",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Horace",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b166",
+        "additional": "",
+        "firstName": "Erich",
+        "lastName": "Walter",
+        "role": "Alain",
+        "fullName": "Erich Walter"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Georgette",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Notar",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4c8",
+        "additional": "",
+        "firstName": "",
+        "lastName": "Molière",
+        "fullName": " Molière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-02-20.jpg"
+    ],
+    "comment": ""
+  }
+]

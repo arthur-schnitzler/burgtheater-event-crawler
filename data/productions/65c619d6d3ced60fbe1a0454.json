@@ -1,0 +1,4077 @@
+[
+  {
+    "_id": "65c619d6d3ced60fbe1a0454",
+    "uid": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "36",
+    "date": "1850-02-15T12:00:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0232.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-02-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662fc58ffa3118b094271b30",
+    "uid": "78202c45-c180-4c67-8cc8-c04053621973",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-02-20T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Feldjäger",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-02-20.jpeg"
+    ],
+    "comment": "Ort der Handlung: Berlin. Zeit: die zweite Hälfte des vorherigen Jahrhunderts."
+  },
+  {
+    "_id": "662fd40ffa3118b0942845de",
+    "uid": "3d14c957-15e0-4dd2-ab7f-38f025af703d",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-03-08T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Feldjäger",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-03-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662f956ffa3118b0942326fa",
+    "uid": "d2b21116-d18f-4749-91b3-6ed7ff7472e5",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-04-10T11:07:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Feldjäger",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-04-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662ff0f0fa3118b0942aa012",
+    "uid": "d847177d-6669-4876-8c0b-38876a068b62",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-06-10T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-06-10.jpeg"
+    ],
+    "comment": "Ort der Handlung: Berlin. Zeit: Die zweite Hälfte des vorigen Jahrhunderts."
+  },
+  {
+    "_id": "663088fdfa3118b094363021",
+    "uid": "7d5b28a8-921f-4ef3-bffa-927d19b31073",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-08-30T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-08-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66326199ebcc6a947c9d2cab",
+    "uid": "90d2197a-f81f-4ab5-b6bf-72daac2074e9",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-01-12T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-01-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66327170ebcc6a947c9e96b8",
+    "uid": "d5971aaf-6a24-4aec-9402-c5d8cf306cc7",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-04-17T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-17.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-17_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66328dd2f0392a8e79dc3cfc",
+    "uid": "561f8884-9ec0-435a-b248-5a190965075d",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-04-29T11:07:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-29.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-04-29_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663282e7ebcc6a947c9ff4de",
+    "uid": "256fc4bd-3926-4be7-a0ed-94ce2f78d6b6",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-05-20T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-05-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6633803cf0392a8e79ef5201",
+    "uid": "bd9dba3b-b242-4e24-afbf-be806282ac32",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-09-15T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a2",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Gliemann",
+        "role": "Werner",
+        "fullName": "Georg Gliemann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-09-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6635225ff0392a8e79100666",
+    "uid": "44365877-bdd8-49f0-982a-be0612a3b484",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-11-19T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-11-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663751e1f0392a8e793bb58a",
+    "uid": "74ea3dec-06d6-4c88-a9fc-5b048e68d815",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-04-30T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tellheim",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Minna",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Franziska",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a598",
+        "additional": "",
+        "firstName": "Wilhelm",
+        "lastName": "Baumeister",
+        "role": "Werner",
+        "fullName": "Wilhelm Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Riccaut",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Feldjäger",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-04-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a32f6f0392a8e79771eae",
+    "uid": "531b6874-9924-4b37-b593-69071e7b8ba2",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-06-16T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-06-16.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-06-16_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a3dd3f0392a8e79781260",
+    "uid": "b7a4a52f-feb9-4152-87a1-4e6e50dfec0f",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-08-31T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-08-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b51b3f0392a8e798dd4c3",
+    "uid": "4b52585c-c40f-4704-b108-8c095a202c14",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-01-22T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b5a46f0392a8e798e9211",
+    "uid": "c1830a45-376d-4e79-b404-d45dbc2e4724",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-02-15T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-02-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663c9cbdf0392a8e79a80e17",
+    "uid": "b5b116e3-ca69-4fc1-920d-a1591d307158",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-06-10T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-06-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663c9940f0392a8e79a7c105",
+    "uid": "768afecf-7427-4580-a14f-f24805560629",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-09-03T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-09-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663ddf20f0392a8e79c15d1b",
+    "uid": "9f54daba-39c9-425d-ad9d-c8f0f010433b",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-01-22T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-01-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663faa40e027ead1c19e42ef",
+    "uid": "94127bc1-7bf6-4499-b2b8-09281628c37e",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-06-22T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-06-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640c785e027ead1c1b4a99e",
+    "uid": "4f0f7712-8f35-4eb9-9f85-982da2aa85fc",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-12-11T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Franziska",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-12-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66412b04e027ead1c1bc9fce",
+    "uid": "1290b398-5801-4f61-8967-4958f918b404",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-22T11:07:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Major von Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna von Barnhelm",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af53",
+        "additional": "",
+        "firstName": "Emilie",
+        "lastName": "Scholz",
+        "role": "Franziska, ihr Mädchen",
+        "fullName": "Emilie Scholz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just, Bedienter des Majors",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul Werner, gewesener Wachtmeister des Majors",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Der Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Eine Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut de la Marlinière",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641ff18e027ead1c1cd4ffb",
+    "uid": "d512eef3-2248-48a7-abe6-9a2fc8020fdd",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-06-22T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Major von Tellheim",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna von Barnhelm",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af53",
+        "additional": "",
+        "firstName": "Emilie",
+        "lastName": "Scholz",
+        "role": "Franziska, ihr Mädchen",
+        "fullName": "Emilie Scholz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just, Bedienter des Majors",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul Werner, gewesener Wachtmeister des Majors",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Der Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Eine Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut de la Marlinière",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-06-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66433d4ce027ead1c1e69787",
+    "uid": "6f6e5ef2-a492-43f3-ae83-39e17a9dd5e1",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-05-03T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Major von Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna von Barnhelm",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af53",
+        "additional": "",
+        "firstName": "Emilie",
+        "lastName": "Scholz",
+        "role": "Franziska, ihr Mädchen",
+        "fullName": "Emilie Scholz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just, Bedienter des Majors",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul Werner, gewesener Wachtmeister des Majors",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Der Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Eine Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut de la Marlinière",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-05-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6643bdf4e027ead1c1f0e91b",
+    "uid": "11803441-142c-4e26-b2b0-4f22c1f8076d",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-08-16T11:07:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Major von Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna von Barnhelm",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska, ihr Mädchen",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just, Bedienter des Majors",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul Werner, gewesener Wachtmeister des Majors",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Der Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Eine Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut de la Marlinière",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-08-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6644f672e027ead1c1098ac8",
+    "uid": "fb226f97-3449-45f0-8049-3227f6d9210b",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-03-17T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Major von Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna von Barnhelm",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska, ihr Mädchen",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just, Bedienter des Majors",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul Werner, gewesener Wachtmeister des Majors",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Der Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Eine Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut de la Marlinière",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-03-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666b3bb5cd334071f7f21f7e",
+    "uid": "49f67625-339e-4727-a4c8-341d9faaf94a",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-06-22T11:07:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Major von Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna von Barnhelm",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska, ihr Mädchen",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just, Bedienter des Majors",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul Werner, gewesener Wachtmeister des Majors",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Der Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Eine Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut de la Marlinière",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-06-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6645cfdfe027ead1c11a9f53",
+    "uid": "3085d3e7-14db-4b02-93fb-f356427a24d9",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "oder Das Soldatenglück",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-08-23T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Major von Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna von Barnhelm",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska, ihr Mädchen",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just, Bedienter des Majors",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul Werner, gewesener Wachtmeister des Majors",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Der Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Eine Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut de la Marlinière",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Ein Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-08-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664672ffe027ead1c1284778",
+    "uid": "07ca6b30-7f37-4c43-8e4b-0610b62717c4",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-09-05T10:55:00.000Z",
+    "season": "1860/1861",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Dame in Trauer",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-09-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66478b6ae027ead1c13ebff7",
+    "uid": "2e18a070-7173-4b27-ae27-5a8c67ae535c",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-01-22T10:55:00.000Z",
+    "season": "1860/1861",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Dame in Trauer",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-01-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664866e1e027ead1c15024e9",
+    "uid": "c3289973-97c0-47d8-b117-3e75ba10416d",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-09-05T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Dame in Trauer",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-09-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66489775e027ead1c1546e3d",
+    "uid": "2a80eb64-4813-4be0-ba44-a52e85768b3b",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1862-05-06T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Dame in Trauer",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1862/1862-05-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6648e4a9e027ead1c15abdbe",
+    "uid": "d48f0410-b178-455b-b4d7-89612556b6c2",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1862-09-09T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Dame in Trauer",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1862/1862-09-09.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1862/1862-09-09_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6649b797e027ead1c16b62d0",
+    "uid": "c9854986-394c-4e4e-89c7-200b5f3a18ba",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1863-04-21T10:55:00.000Z",
+    "season": "1862/1863",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024abbe",
+        "additional": "",
+        "firstName": "Guido",
+        "lastName": "Lehmann",
+        "role": "Werner",
+        "fullName": "Guido Lehmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Dame in Trauer",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohndiener",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1863/1863-04-21.jpeg"
+    ],
+    "comment": "Herr Guido Lehman, vom Stadttheater in Brünn, den \"Werner\" als Gast."
+  },
+  {
+    "_id": "664af7e4e027ead1c184ea5e",
+    "uid": "5d8509c9-4ba6-42cf-9093-0a5c8d721138",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-01-21T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Dame in Trauer",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-01-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b34a7e027ead1c189f3ce",
+    "uid": "f4663c85-88ae-4866-970a-7f6f2e56087f",
+    "productionId": "54ec36a2-8b90-4e9f-97bd-70061fd00fe7",
+    "title": "Minna von Barnhelm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-08-18T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Tellheim",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Minna",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Franziska",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Just",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Werner",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Wirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Dame in Trauer",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Feldjäger",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Riccaut",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Lohnbedienter",
+        "fullName": "Josef Schmidt"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b47d",
+        "additional": "",
+        "firstName": "Gotthold Ephraim",
+        "lastName": "Lessing",
+        "fullName": "Gotthold Ephraim Lessing"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-08-18.jpeg"
+    ],
+    "comment": ""
+  }
+]

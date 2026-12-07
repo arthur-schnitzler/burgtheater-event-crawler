@@ -1,0 +1,1759 @@
+[
+  {
+    "_id": "65c619bad3ced60fbe198f09",
+    "uid": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "14",
+    "date": "1846-03-31T12:00:00.000Z",
+    "season": "1845/1846",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0216.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1846/1846-03-31.jpeg"
+    ],
+    "comment": "Neuinszenierung."
+  },
+  {
+    "_id": "6629081c8325f475475ec933",
+    "uid": "312c0c00-f4a0-4122-b643-353592febaf8",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1846-04-04T10:55:00.000Z",
+    "season": "1845/1846",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1846/1846-04-04.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1846/1846-04-04_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662909078325f47547609c11",
+    "uid": "b68abca7-18ec-4c43-892b-7075c98cb718",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1846-04-15T10:55:00.000Z",
+    "season": "1845/1846",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1846/1846-04-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662915878325f475477c5d12",
+    "uid": "060d36a0-1280-4fe0-a0b1-08e465e7405f",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1846-05-13T10:55:00.000Z",
+    "season": "1845/1846",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1846/1846-05-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662a95fa8325f475476f46f0",
+    "uid": "99e31042-b71e-4a70-93b0-afdc9736fcfb",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-06-08T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-06-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662ab12f8325f475479bcccd",
+    "uid": "120d264a-e7a5-4ad3-8104-e599c7a8be55",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1847-09-02T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1847/1847-09-02.jpeg"
+    ],
+    "comment": "Die Scene ist in Petersburg, in der sogenannten Petershütte."
+  },
+  {
+    "_id": "662c26348325f475473be7b0",
+    "uid": "a0418486-a2b3-4705-9087-c8d1a64cf312",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1848-05-10T10:55:00.000Z",
+    "season": "1847/1848",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-05-10.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1848/1848-05-10_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662e4df68325f47547798228",
+    "uid": "d04b1615-cd45-4909-8d72-ecc9d4038dce",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-06-29T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Katharina",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-06-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "673671268d8fc0856bc32a17",
+    "uid": "b4d69424-c87d-4248-8776-b4a16b62f6be",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-08-02T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Katharina",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-08-02.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-08-02_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662e8d6d8325f47547dbffcb",
+    "uid": "435dbebb-99c6-4e86-bff7-a4ffcda6375c",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-08-31T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Peter der Große",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina, Kaiserin",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul, Kapitän",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-08-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662f99e4fa3118b094238787",
+    "uid": "59febb62-5bfd-42b1-8c43-b5345578808c",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-12-11T11:07:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Peter der Große",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina, Kaiserin",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul, Kapitän",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-12-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662fadc3fa3118b094252d8c",
+    "uid": "119d105e-c69a-47f3-a42f-25341796933e",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-02-04T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Katharina",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Lisbeth",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-02-04.jpeg"
+    ],
+    "comment": "Die Scene ist in Petersburg, in der sogenannten Petershütte."
+  },
+  {
+    "_id": "663294def0392a8e79dcd8c0",
+    "uid": "70d13302-f937-4469-b1c4-b269fc8dce82",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-06-29T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Katharina",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gollovin",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Lisbeth",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Page",
+        "fullName": "Eduard Kierschner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-06-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66379d34f0392a8e7941a6d7",
+    "uid": "13fdb6e1-dfda-4333-8cec-f8734387b641",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-01-20T11:07:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Große, Kaiser von Russland",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Katharina, Kaiserin",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul, Kapitän eines holländischen Schiffes",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Lisbeth, seine Schwägerin",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-01-20.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-01-20_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6637c0c8f0392a8e794499e9",
+    "uid": "11478863-298f-4e41-83ac-b3ec760e9e15",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-08-03T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Große, Kaiser von Russland",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Katharina, Kaiserin",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul, Kapitän eines holländischen Schiffes",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b126",
+        "additional": "",
+        "firstName": "Karoline",
+        "lastName": "Vanini",
+        "role": "Lisbeth, seine Schwägerin",
+        "fullName": "Karoline Vanini"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-08-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6638845ff0392a8e7953e028",
+    "uid": "1b4922d0-be72-45cb-aa0e-e802f25760a8",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-09-23T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Katharina",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b126",
+        "additional": "",
+        "firstName": "Karoline",
+        "lastName": "Vanini",
+        "role": "Lisbeth",
+        "fullName": "Karoline Vanini"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Page",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-09-23.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-09-23_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640cd96e027ead1c1b52cbd",
+    "uid": "3c0889a8-8c53-46be-aa83-efadd5ad4d72",
+    "productionId": "572b626d-288b-4ae8-8614-5fe6fd4ee092",
+    "title": "Peter und Paul",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-07T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Peter der Grosse",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Katharina",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024adbf",
+        "additional": "1780-1863",
+        "firstName": "Carl",
+        "lastName": "Pistor",
+        "role": "Lefort",
+        "fullName": "Carl Pistor"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Menzikoff",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Gollovin",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Paul",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6640cc0c2ab4d9095f6169e1",
+        "firstName": "Frln.",
+        "lastName": "Scholz",
+        "additional": "vom königlichen Hoftheater zu Hannover",
+        "role": "Lisbeth",
+        "fullName": "Frln. Scholz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Page",
+        "fullName": "Marie Gutperl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b30e",
+        "additional": "Pseud. Römer Georg",
+        "firstName": "Ignaz Franz",
+        "lastName": "Castelli",
+        "fullName": "Ignaz Franz Castelli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b463",
+        "additional": "",
+        "firstName": "Jean Henri Fernand",
+        "lastName": "Lamartellière",
+        "fullName": "Jean Henri Fernand Lamartellière"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-07.jpeg"
+    ],
+    "comment": ""
+  }
+]

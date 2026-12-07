@@ -1,0 +1,6642 @@
+[
+  {
+    "_id": "65c61bedd3ced60fbe21dbe1",
+    "uid": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "26",
+    "date": "1932-09-01T12:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Etienne",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0547.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669902a56af2b0e29fc7e057",
+    "uid": "c81b177c-d310-4039-9455-67ad0e67387f",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-09-02T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669902ed6af2b0e29fc7e77d",
+    "uid": "1416d053-bd86-424e-83a8-ebe489d8b8b7",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-09-04T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669903396af2b0e29fc7ee9c",
+    "uid": "99df9adc-261c-4e6d-97eb-51a3ebaf2ed1",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-09-07T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669903ab6af2b0e29fc7f8cb",
+    "uid": "9a1b92f0-162b-4c6f-8276-9d4fb2daf910",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-09-08T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6699043a6af2b0e29fc80733",
+    "uid": "51699f77-aead-43c2-80e6-2d4d6ae64465",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-09-13T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669904a76af2b0e29fc810af",
+    "uid": "a0f195f0-1cec-46e6-bd78-77f20b6449e5",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-09-15T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669905526af2b0e29fc82157",
+    "uid": "d6bce0c1-ed99-45fe-9bde-5f9d1ea47c59",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-09-19T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-09-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669905d76af2b0e29fc82ecf",
+    "uid": "cb0c50a2-6f75-47a5-b875-2c77ea787477",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-10-04T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-10-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a4d486af2b0e29fe298fb",
+    "uid": "a6a352e2-8a14-469e-a83f-b5c05ef0c927",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-10-15T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-10-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a4e286af2b0e29fe2ae94",
+    "uid": "e4feaef8-80b0-48ef-a970-73dcae335cb6",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-10-17T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Etienne",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-10-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a59b16af2b0e29fe3aa16",
+    "uid": "c276f3da-f92d-44d2-b151-fde9a5eecc73",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-10-26T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-10-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a5b216af2b0e29fe3ca0b",
+    "uid": "622d42ed-e795-4248-bc50-fa278b313e91",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-10-28T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-10-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a67e66af2b0e29fe4dc47",
+    "uid": "5c6a1ad6-d67f-4cb3-9b0b-1ac89ef13113",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-11-06T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-11-06.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-11-06_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a8c856af2b0e29fe7c169",
+    "uid": "94e742c6-b7ac-424e-9c0d-8c80ee9412cd",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-11-26T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-11-26.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-11-26_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a735b6af2b0e29fe5c423",
+    "uid": "fe60ab63-de88-4b16-87f5-1c44a9fba3ef",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-11-27T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-11-27.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-11-27_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669a8cfe6af2b0e29fe7cc77",
+    "uid": "1ebba447-856d-4b77-b213-df0f1fd74e21",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-12-03T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "La Hire",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Talbot",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a83f",
+        "additional": "",
+        "firstName": "Dorothea",
+        "lastName": "Frass",
+        "role": "Margot",
+        "fullName": "Dorothea Frass"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae4f",
+        "additional": "",
+        "firstName": "Christine",
+        "lastName": "Reisinger",
+        "role": "Louison",
+        "fullName": "Christine Reisinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-12-03.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-12-03_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669fcad16af2b0e29f51d93e",
+    "uid": "aa5e2501-e8b0-4d4c-a871-6f4278289722",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-11-11T11:00:00.000Z",
+    "season": "1934/1935",
+    "cast": [
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Karl VII. ",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof von Reims",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99d",
+        "additional": "1934-1937",
+        "firstName": "Trude",
+        "lastName": "Helmreich",
+        "role": "Margot",
+        "fullName": "Trude Helmreich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c9",
+        "additional": "",
+        "firstName": "Helga",
+        "lastName": "Czech-Rechtensee",
+        "role": "Louison",
+        "fullName": "Helga Czech-Rechtensee"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Etienne",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-11-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a200796af2b0e29f7f2684",
+    "uid": "3fc449b5-7aaf-4240-bf72-f66d9e912f65",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-18T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII. ",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Isabeau",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein Englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99d",
+        "additional": "1934-1937",
+        "firstName": "Trude",
+        "lastName": "Helmreich",
+        "role": "Margot",
+        "fullName": "Trude Helmreich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c9",
+        "additional": "",
+        "firstName": "Helga",
+        "lastName": "Czech-Rechtensee",
+        "role": "Louison",
+        "fullName": "Helga Czech-Rechtensee"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Etienne",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-18.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1935/1935-12-18_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a2a2816af2b0e29f8cf36b",
+    "uid": "9ff974c9-a1ac-4978-acf5-b4ca677501b9",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-01-25T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII., König von Frankreich",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Königin Isabeau, seine Mutter",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel, seine Geliebte",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp der Gute, Herzog von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois, Bastard von Orleans",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire, königlicher Offizier",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel, königlicher Offizier",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Rheims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul, ein lothringischer Ritter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot, Feldherr der Engländer",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel, englischer Anführer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf, englischer Anführer",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery, ein Walliser",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr von Orleans",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut d'Arc, ein reicher Landmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Margot, seine Tochter",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c9",
+        "additional": "",
+        "firstName": "Helga",
+        "lastName": "Czech-Rechtensee",
+        "role": "Louison, seine Tochter",
+        "fullName": "Helga Czech-Rechtensee"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna, seine Tochter",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne, ihr Freier",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie, ihr Freier",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond, ihr Freier",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand, ein anderer Landmann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-25.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-01-25_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a2a7e46af2b0e29f8d61c8",
+    "uid": "789f114a-be45-41f6-b3d7-454523de2e91",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-02-16T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII., König von Frankreich",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Königin Isabeau, seine Mutter",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel, seine Geliebte",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp der Gute, Herzog von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois, Bastard von Orleans",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire, königlicher Offizier",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel, königlicher Offizier",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Erzbischof von Rheims",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul, ein lothringischer Ritter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Talbot, Feldherr der Engländer",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel, englischer Anführer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf, englischer Anführer",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery, ein Walliser",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr von Orleans",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut d'Arc, ein reicher Landmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Margot, seine Tochter",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c9",
+        "additional": "",
+        "firstName": "Helga",
+        "lastName": "Czech-Rechtensee",
+        "role": "Louison, seine Tochter",
+        "fullName": "Helga Czech-Rechtensee"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna, seine Tochter",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne, ihr Freier",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie, ihr Freier",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond, ihr Freier",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand, ein anderer Landmann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-02-16.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-02-16_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a374ee6af2b0e29f9d3238",
+    "uid": "01e09439-7ccc-4ea4-9798-bed09a11f0b7",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-06T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII., König von Frankreich",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Königin Isabeau, seine Mutter",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel, seine Geliebte",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp der Gute, Herzog von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois, Bastard von Orleans",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire, königlicher Offizier",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel, königlicher Offizier",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Rheims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul, ein lothringischer Ritter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot, Feldherr der Engländer",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel, englischer Anführer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf, englischer Anführer",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery, ein Walliser",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr von Orleans",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut d'Arc, ein reicher Landmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Margot, seine Tochter",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6c9",
+        "additional": "",
+        "firstName": "Helga",
+        "lastName": "Czech-Rechtensee",
+        "role": "Louison, seine Tochter",
+        "fullName": "Helga Czech-Rechtensee"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna, seine Tochter",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne, ihr Freier",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie, ihr Freier",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond, ihr Freier",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand, ein anderer Landmann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-06.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-06_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a387526af2b0e29f9eafc4",
+    "uid": "e7c9b332-c199-4dac-94b3-772a15275faf",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-13T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII., König von Frankreich",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Königin Isabeau, seine Mutter",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel, seine Geliebte",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp der Gute, Herzog von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois, Bastard von Orleans",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "La Hire, königlicher Offizier",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel, königlicher Offizier",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Rheims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul, ein lothringischer Ritter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot, Feldherr der Engländer",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel, englischer Anführer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf, englischer Anführer",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery, ein Walliser",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr von Orleans",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut d'Arc, ein reicher Landmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Margot, seine Tochter",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99d",
+        "additional": "1934-1937",
+        "firstName": "Trude",
+        "lastName": "Helmreich",
+        "role": "Louison, seine Tochter",
+        "fullName": "Trude Helmreich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna, seine Tochter",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne, ihr Freier",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie, ihr Freier",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond, ihr Freier",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand, ein anderer Landmann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-13.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-13_00000002.jpg"
+    ],
+    "comment": "Nachmittagsvorstellung"
+  },
+  {
+    "_id": "6683ccc54801253dbd728eaa",
+    "uid": "12be43da-2970-4192-8095-f64500e6b903",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1938-03-23T11:00:00.000Z",
+    "season": "1937/1938",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII., König von Frankreich",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Königin Isabeau, seine Mutter",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel, seine Geliebte",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp der Gute, Herzog von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois, Bastard von Orleans",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "La Hire",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul, ein lothringischer Ritter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot, Feldherr d. Engländer",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Fastolf",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery, ein Walliser",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Ein Ratsherr von Orleans",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc, reicher Landmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Margot",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a578",
+        "additional": "Erni",
+        "firstName": "Ernestine",
+        "lastName": "Bauer",
+        "role": "Louison, seine Töchter",
+        "fullName": "Ernestine Bauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne, ihr Freier",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie, ihr Freier",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond, ihr Freier",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand, ein anderer Landmann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Burgtheater/1938/00000105.jpg"
+    ],
+    "comment": "Nachmittags 3 Uhr"
+  },
+  {
+    "_id": "6683ce024801253dbd72aab0",
+    "uid": "d121d902-057c-4720-b13e-6f64d64c2147",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1938-03-26T11:00:00.000Z",
+    "season": "1937/1938",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII., König von Frankreich",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Königin Isabeau, seine Mutter",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel, seine Geliebte",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp der Gute, Herzog von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Graf Dunois, Bastard von Orleans",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "La Hire",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul, ein lothringischer Ritter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot, Feldherr d. Engländer",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "658f02b451cd38b410089b43",
+        "firstName": "Otto",
+        "lastName": "Storm",
+        "additional": "1874-1950",
+        "role": "Fastolf",
+        "fullName": "Otto Storm"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery, ein Walliser",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Ratsherr von Orleans",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc, reicher Landmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Margot",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a578",
+        "additional": "Erni",
+        "firstName": "Ernestine",
+        "lastName": "Bauer",
+        "role": "Louison, seine Töchter",
+        "fullName": "Ernestine Bauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Johanna",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne, ihr Freier",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Claude Marie, ihr Freier",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond, ihr Freier",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand, ein anderer Landmann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Burgtheater/1938/00000108.jpg"
+    ],
+    "comment": "Nachmittags 3 Uhr"
+  },
+  {
+    "_id": "6683d3014801253dbd731860",
+    "uid": "78d156f9-69a9-4eab-b4c7-3119b57cbea9",
+    "productionId": "5b733bbb-b3f3-4f34-ae96-4d468dcf13e0",
+    "title": "Die Jungfrau von Orleans",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1938-04-03T11:00:00.000Z",
+    "season": "1937/1938",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Karl VII., König von Frankreich",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Königin Isabeau, seine Mutter",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Agnes Sorel, seine Geliebte",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Philipp der Gute, Herzog von Burgund",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Graf Dunois, Bastard von Orleans",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "La Hire",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Du Chatel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Erzbischof von Reims",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Raoul, ein lothringischer Ritter",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Talbot, Feldherr d. Engländer",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Lionel",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "658f02b451cd38b410089b43",
+        "firstName": "Otto",
+        "lastName": "Storm",
+        "additional": "1874-1950",
+        "role": "Fastolf",
+        "fullName": "Otto Storm"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Montgomery, ein Walliser",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Ratsherr von Orleans",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Ein englischer Herold",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Thibaut D'Arc, reicher Landmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Margot",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a578",
+        "additional": "Erni",
+        "firstName": "Ernestine",
+        "lastName": "Bauer",
+        "role": "Louison, seine Töchter",
+        "fullName": "Ernestine Bauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b2",
+        "additional": "",
+        "firstName": "Toni van",
+        "lastName": "Eyck",
+        "role": "Johanna",
+        "fullName": "Toni van Eyck"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Etienne, ihr Freier",
+        "fullName": "Rudolf Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Claude Marie, ihr Freier",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Raimond, ihr Freier",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bertrand, ein anderer Landmann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Ein Edelmann",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Ein Edelknecht",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b8d1",
+        "additional": "",
+        "firstName": "Georg",
+        "lastName": "Terramare",
+        "fullName": "Georg Terramare",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b544",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Schiller",
+        "fullName": "Friedrich Schiller"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Burgtheater/1938/00000116.jpg"
+    ],
+    "comment": ""
+  }
+]

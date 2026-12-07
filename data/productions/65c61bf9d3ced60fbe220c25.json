@@ -1,0 +1,3320 @@
+[
+  {
+    "_id": "65c61bf9d3ced60fbe220c25",
+    "uid": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "13",
+    "date": "1933-05-20T12:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0554.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-05-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669c09216af2b0e29f059d9a",
+    "uid": "4b95113c-482e-40bd-9e05-abcbccf8f6d5",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-05-23T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-05-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e81306af2b0e29f3737c7",
+    "uid": "5184703a-5a50-4f5b-9969-23d037c3141f",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-05-25T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-05-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669ea57f6af2b0e29f3a07bd",
+    "uid": "4c857ef1-5c88-46d3-b3bc-6a0d37a6b8a4",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-05-25T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-05-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e867f6af2b0e29f379f47",
+    "uid": "d53d345b-2def-46d9-b4c0-d35ca287fb35",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-05-28T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-05-28.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-05-28_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e88566af2b0e29f37c3bc",
+    "uid": "529a04f6-5b9e-435d-8fed-e11245ddc085",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-05-31T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Dietrich von Bern",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-05-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e8f3e6af2b0e29f384b21",
+    "uid": "9c992838-2b68-47ee-afc1-c16dd439f987",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-06-07T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Dietrich von Bern",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-06-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e90476af2b0e29f385fc3",
+    "uid": "2f1ccce1-51f0-4795-b2f0-5ef93c98dcfd",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-06-09T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-06-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e915c6af2b0e29f3875cd",
+    "uid": "a07fc469-75fa-410d-ad20-de6005927be5",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-06-12T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-06-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e91ed6af2b0e29f38815f",
+    "uid": "168a9eff-d64a-4368-a6aa-e9f09449aab2",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-06-13T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-06-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e94406af2b0e29f38ae8f",
+    "uid": "5abc09b4-e5fa-4cc7-801e-1e0e6281ac78",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-06-15T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Dietrich von Bern",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-06-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669e94d56af2b0e29f38b9f1",
+    "uid": "8004630e-3287-45c9-8f25-7052bf0dfa83",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-06-16T11:00:00.000Z",
+    "season": "1932/1933",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "König Etzel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Dietrich von Bern",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hildebrant",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Markgraf Rüdiger",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Werbel",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Swemmel",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Hunne",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-06-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f4f066af2b0e29f46ee99",
+    "uid": "48b43c98-5698-4f41-b558-5e375e9c0466",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "Der gehörnte Siegfried - Siegfrieds Tod",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-02T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Eine Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-02.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-02_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f52e56af2b0e29f4747e1",
+    "uid": "adbe9233-877b-4b22-a017-bba5958a9dc7",
+    "productionId": "b51713d7-bcbd-425a-baa0-7839c880eddc",
+    "title": "Die Nibelungen (Hebbel)",
+    "subtitle": "Der gehörnte Siegfried - Siegfrieds Tod",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-06T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "König Gunther",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Hagen",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Dankwart",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Volker",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Giselher",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Gerenot",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Siegfried",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Kaplan",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Rumolt",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Ute",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Kriemhild",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Brunhild",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Frigga",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kämmerer",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Wulf",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Truchs",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Eine Stimme im Dom",
+        "fullName": "Rudolf Kleiser"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad12",
+        "additional": "1958-1960",
+        "firstName": "Friedrich",
+        "lastName": "Neubauer",
+        "fullName": "Friedrich Neubauer",
+        "role": "Einrichtung"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-06.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-06_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

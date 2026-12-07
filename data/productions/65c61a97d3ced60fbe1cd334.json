@@ -1,0 +1,553 @@
+[
+  {
+    "_id": "65c61a97d3ced60fbe1cd334",
+    "uid": "fc747d89-93f4-4898-9743-e4b1f1254d8b",
+    "productionId": "fc747d89-93f4-4898-9743-e4b1f1254d8b",
+    "title": "Johann Ohlerich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "5",
+    "date": "1884-01-23T12:00:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Ohlerich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Liesbeth",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Julius",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Albrecht",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Jungmann",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Alter Mann",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Schiffsmaat",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Matrosen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "Matrosen",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Mädchen",
+        "fullName": "Anna Bock"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5d6",
+        "additional": "1837-1911",
+        "firstName": "Adolf",
+        "lastName": "Wilbrandt",
+        "fullName": "Adolf Wilbrandt"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0337.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1884/1884-01-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665ded004e11902147dcbdce",
+    "uid": "31585730-d99a-4e9b-a877-f5430550139e",
+    "productionId": "fc747d89-93f4-4898-9743-e4b1f1254d8b",
+    "title": "Johann Ohlerich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1884-02-11T11:07:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Johann Ohlerich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Liesbeth, seine Frau",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Julius",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Schiffer Albrecht",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Peter Jungmann, Wirt",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Alter Mann",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Schiffsmaat",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "1. Matrose",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "2. Matrose",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Ein Mädchen",
+        "fullName": "Anna Bock"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5d6",
+        "additional": "1837-1911",
+        "firstName": "Adolf",
+        "lastName": "Wilbrandt",
+        "fullName": "Adolf Wilbrandt"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1884/1884-02-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665dca464e11902147d9dd2e",
+    "uid": "95d9578b-ac68-4f82-b391-def8a1e302b1",
+    "productionId": "fc747d89-93f4-4898-9743-e4b1f1254d8b",
+    "title": "Johann Ohlerich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1884-02-22T10:55:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Ohlerich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Liesbeth",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Julius",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Albrecht",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Jungmann",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Alter Mann",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Schiffsmaat",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Matrosen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "Matrosen",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Mädchen",
+        "fullName": "Anna Bock"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5d6",
+        "additional": "1837-1911",
+        "firstName": "Adolf",
+        "lastName": "Wilbrandt",
+        "fullName": "Adolf Wilbrandt"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1884/1884-02-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665df69e4e11902147dd9105",
+    "uid": "87916d2f-1f66-42ec-b99c-11a75a7d8e6d",
+    "productionId": "fc747d89-93f4-4898-9743-e4b1f1254d8b",
+    "title": "Johann Ohlerich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1884-03-27T11:07:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Johann Ohlerich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Liesbeth, seine Frau",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Julius",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Schiffer Albrecht",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Peter Jungmann, Wirt",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Alter Mann",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Schiffsmaat",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "1. Matrose",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "2. Matrose",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Ein Mädchen",
+        "fullName": "Anna Bock"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5d6",
+        "additional": "1837-1911",
+        "firstName": "Adolf",
+        "lastName": "Wilbrandt",
+        "fullName": "Adolf Wilbrandt"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1884/1884-03-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665dc4354e11902147d95e0f",
+    "uid": "cc4968d0-2749-448c-bc1f-1ac6e401d66b",
+    "productionId": "fc747d89-93f4-4898-9743-e4b1f1254d8b",
+    "title": "Johann Ohlerich",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1884-05-02T10:55:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Ohlerich",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Liesbeth",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Julius",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Albrecht",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Jungmann",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Alter Mann",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Schiffsmaat",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Matrosen",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "Matrosen",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Mädchen",
+        "fullName": "Anna Bock"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5d6",
+        "additional": "1837-1911",
+        "firstName": "Adolf",
+        "lastName": "Wilbrandt",
+        "fullName": "Adolf Wilbrandt"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1884/1884-05-02.jpg"
+    ],
+    "comment": ""
+  }
+]

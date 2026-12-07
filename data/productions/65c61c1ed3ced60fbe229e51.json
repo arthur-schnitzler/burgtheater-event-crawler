@@ -1,0 +1,668 @@
+[
+  {
+    "_id": "65c61c1ed3ced60fbe229e51",
+    "uid": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "productionId": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "title": "Das nächste Schiff",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "7",
+    "date": "1935-11-27T12:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Billie",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0df",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Thimig",
+        "role": "Jonny",
+        "fullName": "Hermann Thimig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Von der Meulen",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Hoteldirektor",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Alter Mann",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kellner",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b335",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Dattner",
+        "fullName": "Franz Dattner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0575.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000282.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a0e70a6af2b0e29f689298",
+    "uid": "44c478a1-db9a-4d0c-92f7-c4ea889a433e",
+    "productionId": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "title": "Das nächste Schiff",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-11-28T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Billie",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0df",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Thimig",
+        "role": "Jonny",
+        "fullName": "Hermann Thimig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Von der Meulen",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Hoteldirektor",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Alter Mann",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kellner",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b335",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Dattner",
+        "fullName": "Franz Dattner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000283.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a0e7926af2b0e29f689e9d",
+    "uid": "0f971781-1299-47a6-97b0-2406ca52a6f5",
+    "productionId": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "title": "Das nächste Schiff",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-02T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Billie",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0df",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Thimig",
+        "role": "Jonny",
+        "fullName": "Hermann Thimig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Von der Meulen",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Hoteldirektor",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Alter Mann",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kellner",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b335",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Dattner",
+        "fullName": "Franz Dattner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000288.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a0e9cd6af2b0e29f68d030",
+    "uid": "efd8918e-9163-4759-929c-1543e34abfce",
+    "productionId": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "title": "Das nächste Schiff",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-04T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Billie",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0df",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Thimig",
+        "role": "Jonny",
+        "fullName": "Hermann Thimig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Von der Meulen",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Hoteldirektor",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Alter Mann",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kellner",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b335",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Dattner",
+        "fullName": "Franz Dattner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000290.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a0ea5e6af2b0e29f68de75",
+    "uid": "2c4b42e6-f47c-4a76-a210-dac4d22056b3",
+    "productionId": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "title": "Das nächste Schiff",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-08T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Billie",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0df",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Thimig",
+        "role": "Jonny",
+        "fullName": "Hermann Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Von der Meulen",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Hoteldirektor",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Alter Mann",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kellner",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b335",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Dattner",
+        "fullName": "Franz Dattner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000294.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a0eb0a6af2b0e29f68f1f6",
+    "uid": "7fe36a9a-26f6-4e35-96e3-d71ec0e4b628",
+    "productionId": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "title": "Das nächste Schiff",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-10T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Billie",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0df",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Thimig",
+        "role": "Jonny",
+        "fullName": "Hermann Thimig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Von der Meulen",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Hoteldirektor",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Alter Mann",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kellner",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b335",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Dattner",
+        "fullName": "Franz Dattner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000296.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a0ef476af2b0e29f695a00",
+    "uid": "6af8d831-eb68-4d73-9e24-30333959315e",
+    "productionId": "f6ee9092-3efc-4182-a56d-229efc2f660f",
+    "title": "Das nächste Schiff",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1935-12-19T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Billie",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0df",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Thimig",
+        "role": "Jonny",
+        "fullName": "Hermann Thimig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Von der Meulen",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Hoteldirektor",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Alter Mann",
+        "fullName": "Richard Eybner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Kellner",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "fullName": "Philipp Zeska",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b335",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Dattner",
+        "fullName": "Franz Dattner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1935/00000306.jpg"
+    ],
+    "comment": ""
+  }
+]

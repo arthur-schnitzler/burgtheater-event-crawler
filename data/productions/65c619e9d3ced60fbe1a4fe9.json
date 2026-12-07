@@ -1,0 +1,764 @@
+[
+  {
+    "_id": "65c619e9d3ced60fbe1a4fe9",
+    "uid": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1852-05-11T12:00:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Marguerite",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Léonide",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Charles",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Léon",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0245.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-05-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66328149ebcc6a947c9fd23e",
+    "uid": "3f0442ef-7b61-4c93-abe6-f2b35627d75d",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-05-12T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Marguerite",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Léonide",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Charles",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Léon",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-05-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6632828febcc6a947c9fed39",
+    "uid": "d19bcebe-3c04-4ae1-8e37-a8a8884a677f",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-05-17T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Marguerite",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Léonide",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Charles",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Léon",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-05-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6632830debcc6a947c9ff856",
+    "uid": "4addc1b1-0a00-4cb0-a49e-11e481229780",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-05-21T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Marguerite",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Léonide",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Charles",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Léon",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-05-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663290f8f0392a8e79dc85af",
+    "uid": "45b75bd6-3aed-466a-9391-6b990c3ed661",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-05-26T11:07:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Marguerite",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Léonide",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Charles",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Léon",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-05-26.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-05-26_00000002.jpg"
+    ],
+    "comment": "Am 23. d. M. wurde in diesem k. k. Hof- und Nationaltheater ein Stock gefunden. Der Eigenthümer beliebe sich deshalb an die Theatercasse zu wenden."
+  },
+  {
+    "_id": "66329086f0392a8e79dc7ac9",
+    "uid": "919a33c0-3568-46d9-916a-c7d3a887e4d5",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-06-21T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Marguerite",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Léonide",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Charles",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Léon",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-06-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66338eddf0392a8e79f08eb6",
+    "uid": "e8290855-c689-41fa-890b-d56bec9180a6",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-09-24T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Marguerite",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Léonide",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Charles",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Léon",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-09-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663c91aaf0392a8e79a71cdf",
+    "uid": "49b89c80-ff7a-498a-946a-77a849098356",
+    "productionId": "5f61f6fa-864b-4377-aece-eb8db5e300a7",
+    "title": "Der Blaubart",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-06-25T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Manneville",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Marguerite",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Léonide",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Berlagot",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Charles",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96f",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Hartmann",
+        "role": "Léon",
+        "fullName": "Margarethe Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bedienter",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b614",
+        "additional": "",
+        "firstName": "Jean François Alfred",
+        "lastName": "Bayard",
+        "fullName": "Jean François Alfred Bayard"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-06-25.jpeg"
+    ],
+    "comment": ""
+  }
+]

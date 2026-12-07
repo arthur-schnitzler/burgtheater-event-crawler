@@ -1,0 +1,778 @@
+[
+  {
+    "_id": "65c61b46d3ced60fbe1f5f17",
+    "uid": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "10",
+    "date": "1915-01-19T12:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller, vormals Schullehrer",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Eyolf, ihr Kind, neun Jahre alt",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Die Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0445.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-01-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c8b01cd334071f7556d46",
+    "uid": "135c7077-6bfc-4dbd-b5ac-f3a4e6c19703",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-02-06T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller, vormals Schullehrer",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Eyolf, ihr Kind, neun Jahre alt",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Die Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-02-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d4ba6cd334071f76513df",
+    "uid": "6af955b6-3d8f-4bdd-9782-192d94417dba",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-01-27T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller, vormals Schullehrer",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Eyolf, ihr Kind, neun Jahre alt",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Die Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-01-27.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d6364cd334071f7677bb5",
+    "uid": "18fccf4c-f2bb-4275-a606-4062027cf67a",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1916-09-26T10:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller, vormals Schullehrer",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b220",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Witzmann",
+        "role": "Eyolf, ihr Kind, neun Jahre alt",
+        "fullName": "Margarethe Witzmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Die Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1916/1916-09-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c34d2cd334071f74e9f20",
+    "uid": "62ba1984-76b3-4b28-922d-41b01dd1b9f0",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-09-24T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76d",
+        "additional": "",
+        "firstName": "Ottmar",
+        "lastName": "Ecker",
+        "role": "Eyolf, ihr Kind",
+        "fullName": "Ottmar Ecker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-09-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667f033c4801253dbd1320e5",
+    "uid": "740397b3-c9f2-4cd8-91ff-2360781a057f",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-10-18T11:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac55",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Manhart (Manhardt)",
+        "role": "Eyolf, ihr Kind",
+        "fullName": "Herr Manhart (Manhardt)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-10-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667fee8b4801253dbd25447d",
+    "uid": "86f3bc37-ad33-4c6f-a637-b91cadcba33f",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1920-09-22T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b215",
+        "additional": "1919-1923",
+        "firstName": "Edi",
+        "lastName": "Wolf",
+        "role": "Eyolf, ihr Kind",
+        "fullName": "Edi Wolf"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1920/1920-09-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6681650a4801253dbd4243fc",
+    "uid": "086c2eb4-5e9d-4c75-aa2d-15cd26e9f53b",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-05-10T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b215",
+        "additional": "1919-1923",
+        "firstName": "Edi",
+        "lastName": "Wolf",
+        "role": "Eyolf, ihr Kind",
+        "fullName": "Edi Wolf"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-05-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668ab3c64801253dbdfce0a2",
+    "uid": "768eaf14-608e-41af-810e-903457bcc4a1",
+    "productionId": "fc8cede4-3996-4715-9a3b-3e5bce3b2fc0",
+    "title": "Klein Eyolf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1923-11-20T11:00:00.000Z",
+    "season": "1923/1924",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Alfred Allmers, Gutsbesitzer und Schriftsteller",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Rita, seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b080",
+        "additional": "1919-1931",
+        "firstName": "Lisi",
+        "lastName": "Stillmark",
+        "role": "Eyolf, ihr Kind",
+        "fullName": "Lisi Stillmark"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Asta Allmers, Alfreds jüngere Stiefschwester",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Borgheim, Ingenieur",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Rattenmamsell",
+        "fullName": "Auguste Wilbrandt"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1923/1923-11-20.jpg"
+    ],
+    "comment": ""
+  }
+]

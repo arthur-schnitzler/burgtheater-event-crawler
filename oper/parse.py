@@ -27,7 +27,8 @@ FLAGS = {
     "Neuinszenierung": "new_production",
     "Neueinstudierung": "revival",
 }
-PLACEHOLDER_PERSONS = {"Unbekannt", "Diverse"}
+# "Unbekannt" and "Diverse": placeholders, removed from all links.
+PLACEHOLDER_PERSONS = {202, 203}
 ARTICLES = "Der|Die|Das|Des|Ein|Eine|Le|La|Les|L'|L’|Il|Lo|I|Gli|El|Los|Las|The|A|Un|Una|Une|Uno|Un'|Un’"
 # Bracketed text that distinguishes a work or version rather than naming it differently.
 NOT_A_VARIANT = re.compile(r"Fassung|fassung|^als Ballett$|^nach |^\d{4}$")
@@ -278,7 +279,6 @@ def parse_person(path: Path) -> dict:
         "lifespan": lifespan,
         "note": fields.get("Anmerkung", ""),
         "literature": fields.get("Literaturnachweis", ""),
-        "is_placeholder": name in PLACEHOLDER_PERSONS,
         "sections": sections,
     }
 
@@ -428,7 +428,8 @@ def absorb(kept: dict, duplicate: dict) -> None:
 
 def clean_up(rows: list[dict], works: dict, persons: dict) -> list[dict]:
     """Merge same-day double entries, drop performances that did not take place,
-    then drop works without performances and persons linked to nothing."""
+    then drop works without performances, the placeholder persons and persons
+    linked to nothing."""
     by_key = {}
     for row in rows:
         key = (row["date"], row["work_id"])
@@ -454,6 +455,12 @@ def clean_up(rows: list[dict], works: dict, persons: dict) -> list[dict]:
         print(
             f"removed work without performances: {work_id} {works.pop(work_id)['performance_title']}"
         )
+
+    for work in works.values():
+        for key in ("composers", "librettists"):
+            work[key] = [p for p in work[key] if p[0] not in PLACEHOLDER_PERSONS]
+    for row in rows:
+        row["persons"] = [p for p in row["persons"] if p[0] not in PLACEHOLDER_PERSONS]
 
     roles = defaultdict(set)
     for work in works.values():
@@ -572,7 +579,6 @@ def main() -> None:
             "lifespan",
             "note",
             "literature",
-            "is_placeholder",
             "roles",
         ],  # fmt: skip
         [

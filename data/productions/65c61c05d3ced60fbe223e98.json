@@ -1,0 +1,767 @@
+[
+  {
+    "_id": "65c61c05d3ced60fbe223e98",
+    "uid": "e70d76e3-2906-4d41-95e9-2489bfc27d55",
+    "productionId": "e70d76e3-2906-4d41-95e9-2489bfc27d55",
+    "title": "Die fremde Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "4",
+    "date": "1934-05-18T12:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Lucien Fleuriot",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Seine Frau",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Raymond",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Noel",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Chesnel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Frau Varenne",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Rose",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Laroque",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Perissard",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Merivel",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Valmorin",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Helene",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Vorsitzender Des Schwurgerichts",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Obmann der Geschworenen",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Gerichtsschreiber",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gerichtsdiener",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Fontaine, Gendarm",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Viktor, Kellner",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa06",
+        "additional": "",
+        "firstName": "Melanie",
+        "lastName": "Horeschovsky",
+        "role": "Felicie",
+        "fullName": "Melanie Horeschovsky"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b630",
+        "additional": "",
+        "firstName": "Alexandre",
+        "lastName": "Bisson",
+        "fullName": "Alexandre Bisson"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0564.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1934/00000134.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669dec526af2b0e29f2aba86",
+    "uid": "4c364914-b5c0-4bc6-857f-a68087b40804",
+    "productionId": "e70d76e3-2906-4d41-95e9-2489bfc27d55",
+    "title": "Die fremde Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-05-20T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Lucien Fleuriot",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Seine Frau",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Raymond",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Noel",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Chesnel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Frau Varenne",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Rose",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Laroque",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Perissard",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Merivel",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Valmorin",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Helene",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Vorsitzender Des Schwurgerichts",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Obmann der Geschworenen",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Gerichtsschreiber",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gerichtsdiener",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Fontaine, Gendarm",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Viktor, Kellner",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa06",
+        "additional": "",
+        "firstName": "Melanie",
+        "lastName": "Horeschovsky",
+        "role": "Felicie",
+        "fullName": "Melanie Horeschovsky"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b630",
+        "additional": "",
+        "firstName": "Alexandre",
+        "lastName": "Bisson",
+        "fullName": "Alexandre Bisson"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1934/00000137.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669dedba6af2b0e29f2ad801",
+    "uid": "667d12c0-3b31-4fbe-ad00-10b6bd0fb1fb",
+    "productionId": "e70d76e3-2906-4d41-95e9-2489bfc27d55",
+    "title": "Die fremde Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-05-23T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Lucien Fleuriot",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Seine Frau",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Raymond",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Noel",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Chesnel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Frau Varenne",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Rose",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Laroque",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Perissard",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Merivel",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Valmorin",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Helene",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Vorsitzender Des Schwurgerichts",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Obmann der Geschworenen",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Gerichtsschreiber",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gerichtsdiener",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Fontaine, Gendarm",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Viktor, Kellner",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa06",
+        "additional": "",
+        "firstName": "Melanie",
+        "lastName": "Horeschovsky",
+        "role": "Felicie",
+        "fullName": "Melanie Horeschovsky"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b630",
+        "additional": "",
+        "firstName": "Alexandre",
+        "lastName": "Bisson",
+        "fullName": "Alexandre Bisson"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1934/00000141.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669df0596af2b0e29f2b0d3b",
+    "uid": "759225d8-c8b8-4f3c-8091-bd6ac25a70fd",
+    "productionId": "e70d76e3-2906-4d41-95e9-2489bfc27d55",
+    "title": "Die fremde Frau",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-05-31T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Lucien Fleuriot",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a786",
+        "additional": "1896-1954",
+        "firstName": "Maria",
+        "lastName": "Eis",
+        "role": "Seine Frau",
+        "fullName": "Maria Eis"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b23",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Liewehr",
+        "role": "Raymond",
+        "fullName": "Fred Liewehr"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Noel",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Chesnel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Frau Varenne",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Rose",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a8",
+        "additional": "",
+        "firstName": "Fred",
+        "lastName": "Hennings",
+        "role": "Laroque",
+        "fullName": "Fred Hennings"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Perissard",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Merivel",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Valmorin",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Helene",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Vorsitzender Des Schwurgerichts",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Obmann der Geschworenen",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Gerichtsschreiber",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Gerichtsdiener",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Fontaine, Gendarm",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Viktor, Kellner",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa06",
+        "additional": "",
+        "firstName": "Melanie",
+        "lastName": "Horeschovsky",
+        "role": "Felicie",
+        "fullName": "Melanie Horeschovsky"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b630",
+        "additional": "",
+        "firstName": "Alexandre",
+        "lastName": "Bisson",
+        "fullName": "Alexandre Bisson"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Akademietheater/1934/00000147.jpg"
+    ],
+    "comment": ""
+  }
+]

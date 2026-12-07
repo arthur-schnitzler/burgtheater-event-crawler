@@ -1,0 +1,1934 @@
+[
+  {
+    "_id": "65c61b6bd3ced60fbe1fe5f5",
+    "uid": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "productionId": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "title": "Der Hof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "7",
+    "date": "1921-01-05T12:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Herr vom Muthof",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Rottmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Sein Vater",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Loisl",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Sein Vater",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Vevi",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Torwartel",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c3",
+        "additional": "1896-1969",
+        "firstName": "Amalie",
+        "lastName": "Hermanotti",
+        "role": "Märtyrerschusterin",
+        "fullName": "Amalie Hermanotti"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d3",
+        "additional": "1865-1933",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. Ä.",
+        "role": "Gemeinderat",
+        "fullName": "Joseph Danegger d. Ä."
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Fuhrmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Briefträger",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6e2",
+        "additional": "1920-1922",
+        "firstName": "Fritzi",
+        "lastName": "Datz",
+        "role": "Braut",
+        "fullName": "Fritzi Datz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Musikant",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Arzt",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Versicherungsagent",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Sepp",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Hans",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Girgl",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Toni",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Franz",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gretl",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agerl",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Leni",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abf7",
+        "additional": "geborene Gräfin Bubna",
+        "firstName": "Maria",
+        "lastName": "Littitz",
+        "role": "Rosl",
+        "fullName": "Maria Littitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7de",
+        "additional": "1835-1946",
+        "firstName": "Paula",
+        "lastName": "Fiala",
+        "role": "Nani",
+        "fullName": "Paula Fiala"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Liesl",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae9c",
+        "additional": "1918-1922",
+        "firstName": "B.",
+        "lastName": "Rose",
+        "role": "Klein Hansl",
+        "fullName": "B. Rose"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Alte Bauern",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Alte Bauern",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bettelmönch",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "656ee3e00080658502389e0b",
+        "firstName": "Elisabeth",
+        "lastName": "Räming",
+        "additional": "",
+        "fullName": "Elisabeth Räming"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0471.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-05.jpg"
+    ],
+    "comment": "Das Bühnenbild entstand durch Gilbert Lehner, nach Entwürfen von K. A. Wilke."
+  },
+  {
+    "_id": "668066234801253dbd2ea1bb",
+    "uid": "2788d484-f264-4544-a8bc-e012342bf650",
+    "productionId": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "title": "Der Hof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-01-07T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Herr vom Muthof",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Rottmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Sein Vater",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Loisl",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Sein Vater",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Vevi",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Torwartel",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c3",
+        "additional": "1896-1969",
+        "firstName": "Amalie",
+        "lastName": "Hermanotti",
+        "role": "Märtyrerschusterin",
+        "fullName": "Amalie Hermanotti"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d3",
+        "additional": "1865-1933",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. Ä.",
+        "role": "Gemeinderat",
+        "fullName": "Joseph Danegger d. Ä."
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Fuhrmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Briefträger",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6e2",
+        "additional": "1920-1922",
+        "firstName": "Fritzi",
+        "lastName": "Datz",
+        "role": "Braut",
+        "fullName": "Fritzi Datz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Musikant",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Arzt",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Versicherungsagent",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Sepp",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Hans",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Girgl",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Toni",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Franz",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gretl",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agerl",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Leni",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abf7",
+        "additional": "geborene Gräfin Bubna",
+        "firstName": "Maria",
+        "lastName": "Littitz",
+        "role": "Rosl",
+        "fullName": "Maria Littitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7de",
+        "additional": "1835-1946",
+        "firstName": "Paula",
+        "lastName": "Fiala",
+        "role": "Nani",
+        "fullName": "Paula Fiala"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Liesl",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "656ee3e00080658502389e0b",
+        "firstName": "Elisabeth",
+        "lastName": "Räming",
+        "additional": "",
+        "fullName": "Elisabeth Räming"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66818df84801253dbd457918",
+    "uid": "495f091f-6ed9-45d5-8042-e8195b5be6f5",
+    "productionId": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "title": "Der Hof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-01-09T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Herr vom Muthof",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Rottmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Sein Vater",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Loisl",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Sein Vater",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Vevi",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Torwartel",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c3",
+        "additional": "1896-1969",
+        "firstName": "Amalie",
+        "lastName": "Hermanotti",
+        "role": "Märtyrerschusterin",
+        "fullName": "Amalie Hermanotti"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d3",
+        "additional": "1865-1933",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. Ä.",
+        "role": "Gemeinderat",
+        "fullName": "Joseph Danegger d. Ä."
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Fuhrmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Briefträger",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6e2",
+        "additional": "1920-1922",
+        "firstName": "Fritzi",
+        "lastName": "Datz",
+        "role": "Braut",
+        "fullName": "Fritzi Datz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Musikant",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Arzt",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Versicherungsagent",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Sepp",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Hans",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Girgl",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Toni",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Franz",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gretl",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agerl",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Leni",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abf7",
+        "additional": "geborene Gräfin Bubna",
+        "firstName": "Maria",
+        "lastName": "Littitz",
+        "role": "Rosl",
+        "fullName": "Maria Littitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7de",
+        "additional": "1835-1946",
+        "firstName": "Paula",
+        "lastName": "Fiala",
+        "role": "Nani",
+        "fullName": "Paula Fiala"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Liesl",
+        "fullName": "Maria Burg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "656ee3e00080658502389e0b",
+        "firstName": "Elisabeth",
+        "lastName": "Räming",
+        "additional": "",
+        "fullName": "Elisabeth Räming"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-09.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-09_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668067b64801253dbd2ec302",
+    "uid": "99dbdbb3-c5ef-4345-a825-3cc5ada9042f",
+    "productionId": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "title": "Der Hof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-01-12T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Herr vom Muthof",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Rottmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Sein Vater",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Loisl",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Sein Vater",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Vevi",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Torwartel",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c3",
+        "additional": "1896-1969",
+        "firstName": "Amalie",
+        "lastName": "Hermanotti",
+        "role": "Märtyrerschusterin",
+        "fullName": "Amalie Hermanotti"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d3",
+        "additional": "1865-1933",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. Ä.",
+        "role": "Gemeinderat",
+        "fullName": "Joseph Danegger d. Ä."
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Fuhrmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Briefträger",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6e2",
+        "additional": "1920-1922",
+        "firstName": "Fritzi",
+        "lastName": "Datz",
+        "role": "Braut",
+        "fullName": "Fritzi Datz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Musikant",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Arzt",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Versicherungsagent",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Sepp",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Hans",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Girgl",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Toni",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Franz",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gretl",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agerl",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Leni",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa93",
+        "additional": "1892-1923",
+        "firstName": "Marie",
+        "lastName": "Kasznica",
+        "role": "Rosl",
+        "fullName": "Marie Kasznica"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7de",
+        "additional": "1835-1946",
+        "firstName": "Paula",
+        "lastName": "Fiala",
+        "role": "Nani",
+        "fullName": "Paula Fiala"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Liesl",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae9c",
+        "additional": "1918-1922",
+        "firstName": "B.",
+        "lastName": "Rose",
+        "role": "Klein Hansl",
+        "fullName": "B. Rose"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "656ee3e00080658502389e0b",
+        "firstName": "Elisabeth",
+        "lastName": "Räming",
+        "additional": "",
+        "fullName": "Elisabeth Räming"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668068874801253dbd2ed5c0",
+    "uid": "31118041-0727-46ba-a5e3-eb2dec0a95c0",
+    "productionId": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "title": "Der Hof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-01-18T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Herr vom Muthof",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Rottmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Sein Vater",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Loisl",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Sein Vater",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Vevi",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Torwartel",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c3",
+        "additional": "1896-1969",
+        "firstName": "Amalie",
+        "lastName": "Hermanotti",
+        "role": "Märtyrerschusterin",
+        "fullName": "Amalie Hermanotti"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Gemeinderat",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Fuhrmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Briefträger",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6e2",
+        "additional": "1920-1922",
+        "firstName": "Fritzi",
+        "lastName": "Datz",
+        "role": "Braut",
+        "fullName": "Fritzi Datz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Musikant",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Arzt",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Versicherungsagent",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Sepp",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Hans",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Girgl",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Toni",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Franz",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gretl",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agerl",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Leni",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa93",
+        "additional": "1892-1923",
+        "firstName": "Marie",
+        "lastName": "Kasznica",
+        "role": "Rosl",
+        "fullName": "Marie Kasznica"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7de",
+        "additional": "1835-1946",
+        "firstName": "Paula",
+        "lastName": "Fiala",
+        "role": "Nani",
+        "fullName": "Paula Fiala"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Liesl",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae9c",
+        "additional": "1918-1922",
+        "firstName": "B.",
+        "lastName": "Rose",
+        "role": "Klein Hansl",
+        "fullName": "B. Rose"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "656ee3e00080658502389e0b",
+        "firstName": "Elisabeth",
+        "lastName": "Räming",
+        "additional": "",
+        "fullName": "Elisabeth Räming"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668070394801253dbd2f756d",
+    "uid": "53ec086f-499d-473e-b5f8-bd68710f565f",
+    "productionId": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "title": "Der Hof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-01-30T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Herr vom Muthof",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Rottmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Sein Vater",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Loisl",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Sein Vater",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Vevi",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Torwartel",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c3",
+        "additional": "1896-1969",
+        "firstName": "Amalie",
+        "lastName": "Hermanotti",
+        "role": "Märtyrerschusterin",
+        "fullName": "Amalie Hermanotti"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Gemeinderat",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Fuhrmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Briefträger",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6e2",
+        "additional": "1920-1922",
+        "firstName": "Fritzi",
+        "lastName": "Datz",
+        "role": "Braut",
+        "fullName": "Fritzi Datz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Musikant",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Arzt",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Versicherungsagent",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Sepp",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Hans",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Girgl",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Toni",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Franz",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gretl",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agerl",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Leni",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa93",
+        "additional": "1892-1923",
+        "firstName": "Marie",
+        "lastName": "Kasznica",
+        "role": "Rosl",
+        "fullName": "Marie Kasznica"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7de",
+        "additional": "1835-1946",
+        "firstName": "Paula",
+        "lastName": "Fiala",
+        "role": "Nani",
+        "fullName": "Paula Fiala"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Liesl",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae9c",
+        "additional": "1918-1922",
+        "firstName": "B.",
+        "lastName": "Rose",
+        "role": "Klein Hansl",
+        "fullName": "B. Rose"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Alte Bauern",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Alte Bauern",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bettelmönch",
+        "fullName": "Fritz Strassni"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "656ee3e00080658502389e0b",
+        "firstName": "Elisabeth",
+        "lastName": "Räming",
+        "additional": "",
+        "fullName": "Elisabeth Räming"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-30.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-01-30_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668070df4801253dbd2f8364",
+    "uid": "db48f252-1620-4283-9858-f85fccd3c01e",
+    "productionId": "c9d67203-84d4-4d0b-be94-540ea68dfeec",
+    "title": "Der Hof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-02-17T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Herr vom Muthof",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Marie",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Rottmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Sein Vater",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Loisl",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Sein Vater",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Vevi",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0dd",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Thimig",
+        "role": "Torwartel",
+        "fullName": "Hans Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c3",
+        "additional": "1896-1969",
+        "firstName": "Amalie",
+        "lastName": "Hermanotti",
+        "role": "Märtyrerschusterin",
+        "fullName": "Amalie Hermanotti"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d3",
+        "additional": "1865-1933",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. Ä.",
+        "role": "Gemeinderat",
+        "fullName": "Joseph Danegger d. Ä."
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Fuhrmann",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Briefträger",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6e2",
+        "additional": "1920-1922",
+        "firstName": "Fritzi",
+        "lastName": "Datz",
+        "role": "Braut",
+        "fullName": "Fritzi Datz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acbc",
+        "additional": "1906-1944",
+        "firstName": "Ludwig",
+        "lastName": "Miesner",
+        "role": "Musikant",
+        "fullName": "Ludwig Miesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Arzt",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Versicherungsagent",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Sepp",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Hans",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Girgl",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Toni",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Franz",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Gretl",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agerl",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Leni",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa93",
+        "additional": "1892-1923",
+        "firstName": "Marie",
+        "lastName": "Kasznica",
+        "role": "Rosl",
+        "fullName": "Marie Kasznica"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7de",
+        "additional": "1835-1946",
+        "firstName": "Paula",
+        "lastName": "Fiala",
+        "role": "Nani",
+        "fullName": "Paula Fiala"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Liesl",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae9c",
+        "additional": "1918-1922",
+        "firstName": "B.",
+        "lastName": "Rose",
+        "role": "Klein Hansl",
+        "fullName": "B. Rose"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "656ee3e00080658502389e0b",
+        "firstName": "Elisabeth",
+        "lastName": "Räming",
+        "additional": "",
+        "fullName": "Elisabeth Räming"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-02-17.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,4450 @@
+[
+  {
+    "_id": "65c61b56d3ced60fbe1f9902",
+    "uid": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "14",
+    "date": "1918-06-14T12:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Holofernes",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Ephraim",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Hauptleute",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e7",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Tiedke (Tiedtke)",
+        "role": "Kämmerer",
+        "fullName": "Jakob Tiedke (Tiedtke)"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ältester von Bethulien",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Hosea",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Priester",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Eine Mutter",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0455.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0456.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-14.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-14_00000002.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-14_00000003.jpg"
+    ],
+    "comment": "Bühnenbild nach Entwürfen von K. A. Wilke"
+  },
+  {
+    "_id": "667c2b01cd334071f74dc48b",
+    "uid": "4ebfc21b-2033-43e6-aaad-50ce3acfdc86",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-06-17T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Holofernes",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Ephraim",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Hauptleute",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e7",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Tiedke (Tiedtke)",
+        "role": "Kämmerer",
+        "fullName": "Jakob Tiedke (Tiedtke)"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ältester von Bethulien",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Hosea",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Priester",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Eine Mutter",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667c2c90cd334071f74de738",
+    "uid": "4cfbd9ce-a856-4169-9c6d-1235916e9968",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-06-23T10:00:00.000Z",
+    "season": "1917/1918",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Holofernes",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Ephraim",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Hauptleute",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ältester von Bethulien",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Hosea",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Priester",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Eine Mutter",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-06-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d0745cd334071f75edf21",
+    "uid": "22a00662-620a-4fd2-9dd9-389df7292a39",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-10-08T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Holofernes",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza, Magd Judiths",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Ephraim",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior, Hauptmann",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024b012",
+        "additional": "1884-1918",
+        "firstName": "Karl",
+        "lastName": "Skoda",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Karl Skoda"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ältester von Bethulien",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Hosea",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Priester",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Priester",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Wache",
+        "fullName": "Julius Strebinger"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-10-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667f257f4801253dbd15e80f",
+    "uid": "af929d9d-ab77-4c72-b3f9-4cc4040e8ca2",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-12-20T11:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d6",
+        "additional": "1898-1959",
+        "firstName": "Theodor",
+        "lastName": "Danegger",
+        "role": "Holofernes",
+        "fullName": "Theodor Danegger"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Oberpriester",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Daniel",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Priester",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Bürger",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-12-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667e5adecd334071f77b7fa7",
+    "uid": "3a939a57-2ad5-4c0b-9f05-cf616beed280",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1920-01-28T11:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Holofernes",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Samaja",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Priester",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1920/1920-01-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667e63c5cd334071f77c48d8",
+    "uid": "1447714c-4b96-4912-a78e-28d4efaacc0f",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1920-02-13T11:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Holofernes",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Samaja",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Priester",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1920/1920-02-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667e7846cd334071f77e2f5d",
+    "uid": "6d39877e-1d9a-41f9-8b9a-b5d3a18a689a",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1920-03-08T11:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Holofernes",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Priester",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Mutter",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1920/1920-03-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66802ff14801253dbd2a57e4",
+    "uid": "d6e63122-7ab3-43f3-bc8d-e62cbdb14ce3",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1920-09-17T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Holofernes",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Josua",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Priester",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Bürger",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d3",
+        "additional": "1865-1933",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. Ä.",
+        "role": "Ältere Bürger",
+        "fullName": "Joseph Danegger d. Ä."
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1920/1920-09-17.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66804f944801253dbd2cd58e",
+    "uid": "707efca6-cd95-4c6f-b91e-8aa9bb1025ad",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1920-11-13T11:00:00.000Z",
+    "season": "1920/1921",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Holofernes",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Hauptleute",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Kämmerer",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Oberpriester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a888",
+        "additional": "1878-1921",
+        "firstName": "Hermann",
+        "lastName": "Gehrs",
+        "role": "Krieger",
+        "fullName": "Hermann Gehrs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81b",
+        "additional": "1874-1944",
+        "firstName": "Carl",
+        "lastName": "Forest",
+        "role": "Priester",
+        "fullName": "Carl Forest"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1920/1920-11-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6681c02a4801253dbd49801e",
+    "uid": "39ab2bee-6923-4269-81e9-62288c597179",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1921-10-14T11:00:00.000Z",
+    "season": "1921/1922",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Holofernes",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Hauptleute",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kämmerer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Oberpriester",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Krieger",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Josua",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Sein Enkel",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Priester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1921/1921-10-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66729fe5cd334071f78696f7",
+    "uid": "7ca1fef3-1046-4c58-9ca7-70537dca2633",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1922-01-04T11:00:00.000Z",
+    "season": "1921/1922",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a899",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "George",
+        "role": "Holofernes",
+        "fullName": "Heinrich George"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Ephraim",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Hauptleute",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Hauptleute",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kämmerer",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Oberpriester",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Trabant",
+        "fullName": "Alexander Elmhorst"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Krieger",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Assad",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Sein Enkel",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Priester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Priester",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Burgtheater/1922/00000004.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/bth_1922/1922-01-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6679944fcd334071f716623b",
+    "uid": "1057b855-6aec-45d1-a83f-6e32a772ecd4",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1922-02-10T11:00:00.000Z",
+    "season": "1921/1922",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a899",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "George",
+        "role": "Holofernes",
+        "fullName": "Heinrich George"
+      },
+      {
+        "_id": "6504166ba47588ad6024afea",
+        "additional": "1874-1941",
+        "firstName": "Tini",
+        "lastName": "Senders",
+        "role": "Mirza, die Magd Judiths",
+        "fullName": "Tini Senders"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kämmerer des Holofernes",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Oberpriester",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Trabant",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Krieger",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Ältester von Bethulien",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Assad",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Samaja, Assads Freund",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af50",
+        "additional": "1890-1968",
+        "firstName": "Otto",
+        "lastName": "Schmöle",
+        "role": "Josua",
+        "fullName": "Otto Schmöle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia, Weib des Samaja",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel, ein uralter Greis",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Sein Enkel",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Priester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Priester",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ein Weib",
+        "fullName": "Angela Helm"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Eine Mutter",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b08d",
+        "additional": "1864-1937",
+        "firstName": "Julius",
+        "lastName": "Strebinger",
+        "role": "Wache",
+        "fullName": "Julius Strebinger"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/Theaterzettel_Burgtheater/1922/00000048.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/bth_1922/1922-02-10.jpg"
+    ],
+    "comment": "\"Holofernes\" Hr. Heinrich George als Gast."
+  },
+  {
+    "_id": "668982d24801253dbde59036",
+    "uid": "faf44ae1-13bc-4b26-8fde-cd4c010a2372",
+    "productionId": "5db60034-ff71-4c05-8bd3-b975fd0a50ac",
+    "title": "Judith",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1923-06-04T11:00:00.000Z",
+    "season": "1922/1923",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae98",
+        "additional": "1917-1923",
+        "firstName": "Annie",
+        "lastName": "Rosar",
+        "role": "Judith",
+        "fullName": "Annie Rosar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6d4",
+        "additional": "1889-1948",
+        "firstName": "Joseph",
+        "lastName": "Danegger d. J.",
+        "role": "Holofernes",
+        "fullName": "Joseph Danegger d. J."
+      },
+      {
+        "_id": "6504166ba47588ad6024a8a8",
+        "additional": "1893-1952",
+        "firstName": "Blanka",
+        "lastName": "Glossy",
+        "role": "Mirza, die Magd Judiths",
+        "fullName": "Blanka Glossy"
+      },
+      {
+        "_id": "6504166ba47588ad6024af74",
+        "additional": "1915-1923",
+        "firstName": "Werner",
+        "lastName": "Schott",
+        "role": "Ephraim",
+        "fullName": "Werner Schott"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achior",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c4",
+        "additional": "1919-1924",
+        "firstName": "Marcel",
+        "lastName": "Benard",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Marcel Benard"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9aa",
+        "additional": "1854-1935",
+        "firstName": "Eduard",
+        "lastName": "Heller",
+        "role": "Hauptleute des Holofernes",
+        "fullName": "Eduard Heller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Kämmerer des Holofernes",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab2e",
+        "additional": "1880-1926",
+        "firstName": "Arpad",
+        "lastName": "Kramer",
+        "role": "Oberpriester",
+        "fullName": "Arpad Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Trabant",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b07",
+        "additional": "1923-1926",
+        "firstName": "Paul",
+        "lastName": "Horn",
+        "role": "Krieger",
+        "fullName": "Paul Horn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Bote",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Gesandter von Lybien",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Gesandter von Mesopotamien ",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Ältester von Bethulien",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Hosea",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Amon",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Assad",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Daniel",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Samaja, Assads Freund",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae8a",
+        "additional": "1882-1929",
+        "firstName": "Hermann",
+        "lastName": "Romberg",
+        "role": "Josua",
+        "fullName": "Hermann Romberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Delia, Weib des Samaja",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Samuel, ein uralter Greis",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6da",
+        "additional": "1901-1924",
+        "firstName": "Cyrill",
+        "lastName": "Dachler",
+        "role": "Sein Enkel",
+        "fullName": "Cyrill Dachler"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Priester",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Priester",
+        "fullName": "Hermann Moncza"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Bürger",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Ältere Bürger",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Ältere Bürger",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abf7",
+        "additional": "geborene Gräfin Bubna",
+        "firstName": "Maria",
+        "lastName": "Littitz",
+        "role": "Ein Weib",
+        "fullName": "Maria Littitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Mutter",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Wache",
+        "fullName": "Fritz Müller"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba2",
+        "additional": "",
+        "firstName": "Gilbert",
+        "lastName": "Lehner",
+        "fullName": "Gilbert Lehner",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3e6",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Hebbel",
+        "fullName": "Friedrich Hebbel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1923/1923-06-04.jpg"
+    ],
+    "comment": ""
+  }
+]

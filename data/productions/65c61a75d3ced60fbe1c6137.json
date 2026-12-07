@@ -1,0 +1,1468 @@
+[
+  {
+    "_id": "65c61a75d3ced60fbe1c6137",
+    "uid": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1877-01-06T12:00:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alonso",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Antonio",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Francisco",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0318.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-01-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665734e64e1190214754d413",
+    "uid": "a049a8c1-698d-449b-9f66-0f1b16c24945",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-01-07T10:55:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alonso",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Antonio",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Francisco",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-01-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665735e34e1190214754e9f4",
+    "uid": "5d5799cb-c9b1-4477-8380-378962a7c124",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-01-10T10:55:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alonso",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Antonio",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Francisco",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-01-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665736a54e1190214754fb0c",
+    "uid": "e025e940-5e23-469a-9cb1-4a098ab8b9a0",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-01-15T10:55:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alonso",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Antonio",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Francisco",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-01-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66584e574e119021476acd82",
+    "uid": "65ff9093-e5f5-46ca-8f1c-d93c73c39718",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-09-14T11:07:00.000Z",
+    "season": "1877/1878",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alonso",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Antonio",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Francisco",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-09-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66589bed4e119021477149be",
+    "uid": "637cb781-8364-46da-9480-1f55e053c4a6",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1878-06-21T10:55:00.000Z",
+    "season": "1877/1878",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Alonso",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Antonio",
+        "fullName": "Josef Lippert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Francisco",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1878/1878-06-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66589d384e1190214771683b",
+    "uid": "4ca34f6b-3fa6-423f-bfab-b29198798356",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1878-06-30T11:07:00.000Z",
+    "season": "1877/1878",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Alonso",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abea",
+        "additional": "1834-1913",
+        "firstName": "Josef",
+        "lastName": "Lippert",
+        "role": "Antonio",
+        "fullName": "Josef Lippert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Francisco",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1878/1878-06-30.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1878/1878-06-30_00000002.jpg"
+    ],
+    "comment": "Das k. k. Hof-Burgtheater bleibt von Montag den 1. Juli bis inclusive Samstag den 31. August 1878 *geschlossen*."
+  },
+  {
+    "_id": "66589f874e11902147719adb",
+    "uid": "31da99d1-f56a-48c2-9f0a-366caa9da399",
+    "productionId": "06935152-ba73-4248-8ed0-d7879aad27ed",
+    "title": "Der Sturm",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1878-09-04T10:55:00.000Z",
+    "season": "1878/1879",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alonso",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Ferdinand",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Sebastian",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Prospero",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Miranda",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Antonio",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Gonzalo",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Adrian",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Francisco",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Caliban",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Trinculo",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Stephano",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Kapitän",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Bootsmann",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Ariel",
+        "fullName": "Stella Hohenfels"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "655e6b350080658502ca8090",
+        "firstName": "Franz von",
+        "lastName": "Dingelstedt",
+        "additional": "1814-1881",
+        "fullName": "Franz von Dingelstedt",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "656371180080658502d64d95",
+        "firstName": "Wilhelm",
+        "lastName": "Taubert",
+        "additional": "",
+        "fullName": "Wilhelm Taubert",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87a",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Gaul",
+        "fullName": "Franz Gaul",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1878/1878-09-04.jpeg"
+    ],
+    "comment": ""
+  }
+]

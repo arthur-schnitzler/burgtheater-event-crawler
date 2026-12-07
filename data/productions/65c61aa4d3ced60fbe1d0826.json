@@ -1,0 +1,836 @@
+[
+  {
+    "_id": "65c61aa4d3ced60fbe1d0826",
+    "uid": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "productionId": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "title": "Haus Fourchambault",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "7",
+    "date": "1887-06-02T12:00:00.000Z",
+    "season": "1886/1887",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b111",
+        "additional": "1848-1929, Hofschauspieler",
+        "firstName": "Dr. Rudolf",
+        "lastName": "Tyrolt",
+        "role": "Fourchambault",
+        "fullName": "Dr. Rudolf Tyrolt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Cornelia",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Leopold",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Blanche",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024af64",
+        "additional": "1826-1903, Hofschauspielerin, geb. Neumann",
+        "firstName": "Louise",
+        "lastName": "Schönfeld",
+        "role": "Frau Bernard",
+        "fullName": "Louise Schönfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Ihr Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Marie",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Präfekt",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Germain",
+        "fullName": "Franz Fiala"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b857",
+        "additional": "Pseud. f. Theophil Zolling",
+        "firstName": "Gottlieb",
+        "lastName": "Ritter",
+        "fullName": "Gottlieb Ritter",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0346.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1887/1887-06-02.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666180d54e119021472483bd",
+    "uid": "aedc254b-489a-4329-8721-d63729627b24",
+    "productionId": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "title": "Haus Fourchambault",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1887-06-03T10:55:00.000Z",
+    "season": "1886/1887",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b111",
+        "additional": "1848-1929, Hofschauspieler",
+        "firstName": "Dr. Rudolf",
+        "lastName": "Tyrolt",
+        "role": "Fourchambault",
+        "fullName": "Dr. Rudolf Tyrolt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Cornelia",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Leopold",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Blanche",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024af64",
+        "additional": "1826-1903, Hofschauspielerin, geb. Neumann",
+        "firstName": "Louise",
+        "lastName": "Schönfeld",
+        "role": "Frau Bernard",
+        "fullName": "Louise Schönfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Ihr Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Marie",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Präfekt",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Germain",
+        "fullName": "Franz Fiala"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b857",
+        "additional": "Pseud. f. Theophil Zolling",
+        "firstName": "Gottlieb",
+        "lastName": "Ritter",
+        "fullName": "Gottlieb Ritter",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1887/1887-06-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666181234e11902147248a1d",
+    "uid": "b7e6ce26-bd01-431d-b904-5a59b35457ba",
+    "productionId": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "title": "Haus Fourchambault",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1887-06-05T10:55:00.000Z",
+    "season": "1886/1887",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b111",
+        "additional": "1848-1929, Hofschauspieler",
+        "firstName": "Dr. Rudolf",
+        "lastName": "Tyrolt",
+        "role": "Fourchambault",
+        "fullName": "Dr. Rudolf Tyrolt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Cornelia",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Leopold",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Blanche",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024af64",
+        "additional": "1826-1903, Hofschauspielerin, geb. Neumann",
+        "firstName": "Louise",
+        "lastName": "Schönfeld",
+        "role": "Frau Bernard",
+        "fullName": "Louise Schönfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Ihr Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Marie",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Präfekt",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Germain",
+        "fullName": "Franz Fiala"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b857",
+        "additional": "Pseud. f. Theophil Zolling",
+        "firstName": "Gottlieb",
+        "lastName": "Ritter",
+        "fullName": "Gottlieb Ritter",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1887/1887-06-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666183154e1190214724b574",
+    "uid": "4a75157a-e6d5-4c74-b084-39d61e16a195",
+    "productionId": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "title": "Haus Fourchambault",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1887-06-10T10:55:00.000Z",
+    "season": "1886/1887",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b111",
+        "additional": "1848-1929, Hofschauspieler",
+        "firstName": "Dr. Rudolf",
+        "lastName": "Tyrolt",
+        "role": "Fourchambault",
+        "fullName": "Dr. Rudolf Tyrolt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Cornelia",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Leopold",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Blanche",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024af64",
+        "additional": "1826-1903, Hofschauspielerin, geb. Neumann",
+        "firstName": "Louise",
+        "lastName": "Schönfeld",
+        "role": "Frau Bernard",
+        "fullName": "Louise Schönfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Ihr Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Marie",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Präfekt",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Germain",
+        "fullName": "Franz Fiala"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b857",
+        "additional": "Pseud. f. Theophil Zolling",
+        "firstName": "Gottlieb",
+        "lastName": "Ritter",
+        "fullName": "Gottlieb Ritter",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1887/1887-06-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666185e04e1190214724f0d1",
+    "uid": "f6429013-6b2a-4662-a0b0-5700dbf748e8",
+    "productionId": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "title": "Haus Fourchambault",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1887-06-16T10:55:00.000Z",
+    "season": "1886/1887",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b111",
+        "additional": "1848-1929, Hofschauspieler",
+        "firstName": "Dr. Rudolf",
+        "lastName": "Tyrolt",
+        "role": "Fourchambault",
+        "fullName": "Dr. Rudolf Tyrolt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Cornelia",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Leopold",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Blanche",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024af64",
+        "additional": "1826-1903, Hofschauspielerin, geb. Neumann",
+        "firstName": "Louise",
+        "lastName": "Schönfeld",
+        "role": "Frau Bernard",
+        "fullName": "Louise Schönfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Ihr Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Marie",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Präfekt",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Germain",
+        "fullName": "Franz Fiala"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b857",
+        "additional": "Pseud. f. Theophil Zolling",
+        "firstName": "Gottlieb",
+        "lastName": "Ritter",
+        "fullName": "Gottlieb Ritter",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1887/1887-06-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6661f93ecd334071f7382a04",
+    "uid": "0092442c-ae97-49bf-a328-e1d238ef169e",
+    "productionId": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "title": "Haus Fourchambault",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1887-09-23T11:07:00.000Z",
+    "season": "1887/1888",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b111",
+        "additional": "1848-1929, Hofschauspieler",
+        "firstName": "Dr. Rudolf",
+        "lastName": "Tyrolt",
+        "role": "Fourchambault",
+        "fullName": "Dr. Rudolf Tyrolt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Cornelia",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Leopold",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Blanche",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024af64",
+        "additional": "1826-1903, Hofschauspielerin, geb. Neumann",
+        "firstName": "Louise",
+        "lastName": "Schönfeld",
+        "role": "Frau Bernard",
+        "fullName": "Louise Schönfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Ihr Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Marie",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Präfekt",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Germain",
+        "fullName": "Franz Fiala"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b857",
+        "additional": "Pseud. f. Theophil Zolling",
+        "firstName": "Gottlieb",
+        "lastName": "Ritter",
+        "fullName": "Gottlieb Ritter",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1887/1887-09-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66619dfa4e1190214727132d",
+    "uid": "29df679d-0ab3-4573-85dd-e8db3cc86754",
+    "productionId": "dbfd1660-4109-45f8-a7f7-6c6a1fe8788e",
+    "title": "Haus Fourchambault",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1888-04-26T10:55:00.000Z",
+    "season": "1887/1888",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b111",
+        "additional": "1848-1929, Hofschauspieler",
+        "firstName": "Dr. Rudolf",
+        "lastName": "Tyrolt",
+        "role": "Fourchambault",
+        "fullName": "Dr. Rudolf Tyrolt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Cornelia",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Leopold",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Blanche",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024af64",
+        "additional": "1826-1903, Hofschauspielerin, geb. Neumann",
+        "firstName": "Louise",
+        "lastName": "Schönfeld",
+        "role": "Frau Bernard",
+        "fullName": "Louise Schönfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Ihr Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Marie",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Präfekt",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Germain",
+        "fullName": "Franz Fiala"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b857",
+        "additional": "Pseud. f. Theophil Zolling",
+        "firstName": "Gottlieb",
+        "lastName": "Ritter",
+        "fullName": "Gottlieb Ritter",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1888/1888-04-26.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,3320 @@
+[
+  {
+    "_id": "65c61bbad3ced60fbe210b95",
+    "uid": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "13",
+    "date": "1927-10-05T12:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0516.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668fb40f6af2b0e29f084c07",
+    "uid": "487b5e77-8aee-4d30-b6d3-b4d60b5c7194",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-06T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668fb7536af2b0e29f08a699",
+    "uid": "ad2260e4-e027-4cbe-a9b8-11b3912971d1",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-09T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Cassandra",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Andromache",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-09.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-09_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668fea9d6af2b0e29f0d151a",
+    "uid": "bc219442-6865-423e-bf02-8ee966a093e1",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-12T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Cassandra",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Andromache",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668feb2d6af2b0e29f0d23fb",
+    "uid": "4f2d94fc-278c-4685-9397-12dd99360f66",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-13T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Cassandra",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024a741",
+        "additional": "1924-1932",
+        "firstName": "Gerda",
+        "lastName": "Dreger",
+        "role": "Andromache",
+        "fullName": "Gerda Dreger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668febf46af2b0e29f0d38bb",
+    "uid": "85d16ed5-b814-4a3a-8f5b-88a646228d47",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-15T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Paris",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668fef5d6af2b0e29f0d99ed",
+    "uid": "74807251-aa2d-42b2-9e91-6783e7f5891d",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-19T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668ff9656af2b0e29f0e77d2",
+    "uid": "c2babd9b-30db-40b5-8d40-a18a31676c3d",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-30T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Alexander",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Helena",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-30.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-30_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66915c026af2b0e29f2b06e5",
+    "uid": "07ebe556-880c-4cbc-a864-e9d0dbbf4c2c",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-02-06T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Calchas",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Menelaus",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66915c576af2b0e29f2b0ec4",
+    "uid": "69e76ea8-8e0d-4f24-914d-b0c30fe7d08e",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-02-07T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Calchas",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Menelaus",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Helena",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66915cf36af2b0e29f2b1cdc",
+    "uid": "e07e1f6e-a994-43fe-a8e6-8d51365a9bbd",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-02-13T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Calchas",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Menelaus",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Helena",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66915d126af2b0e29f2b1f2b",
+    "uid": "bbbb636a-cf3b-41e1-a5aa-1f78cce068d6",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-02-14T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ed",
+        "additional": "1906-1967",
+        "firstName": "Wolfgang",
+        "lastName": "Albach-Retty",
+        "role": "Paris",
+        "fullName": "Wolfgang Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Calchas",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Menelaus",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Helena",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Cressida",
+        "fullName": "Hilde Wagener"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669165cd6af2b0e29f2bccea",
+    "uid": "55797925-145a-4818-aae1-f5dd1ca61cd8",
+    "productionId": "742c31ab-5f29-4f04-a3b8-35eb711973ea",
+    "title": "Troilus und Cressida",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-02-20T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Priamus",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Hector",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Troilus",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Paris",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Aeneas",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Calchas",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Pandarus",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Margarelon",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Alexander",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Diener Des Paris",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Diener Des Troilus",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Agamemnon",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Menelaus",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Achilles",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Ajax",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Ulysses",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Nestor",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Diomedes",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024acf2",
+        "additional": "",
+        "firstName": "Ferdinand",
+        "lastName": "Mussi",
+        "role": "Patroclus",
+        "fullName": "Ferdinand Mussi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Thersites",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Cassandra",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Andromache",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Helena",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Cressida",
+        "fullName": "Albert Heine"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b52b",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Rothe",
+        "fullName": "Hans Rothe",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b765",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Huber",
+        "fullName": "Rudolf Huber",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "fullName": "Hofrat Franz Herterich",
+        "role": "Regie"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b4e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Täuber",
+        "fullName": "Harry Täuber",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-20.jpg"
+    ],
+    "comment": ""
+  }
+]

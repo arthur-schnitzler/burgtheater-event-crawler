@@ -1,0 +1,3881 @@
+[
+  {
+    "_id": "65c619f4d3ced60fbe1a79be",
+    "uid": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "40",
+    "date": "1853-03-05T12:00:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Marie",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0250.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-03-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66365d1ef0392a8e7928a981",
+    "uid": "4571b55f-1d7e-4f81-a37f-57a12cc4204f",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-03-06T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Marie",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-03-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66366c7bf0392a8e7929e911",
+    "uid": "ccc1a51f-0779-43a7-80df-b656eae8ce23",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-03-16T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Marie",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-03-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66367574f0392a8e792aa360",
+    "uid": "d599d90e-93cd-4477-a1c3-d31f8a5ea3dc",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-03-29T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Marie",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-03-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6637b079f0392a8e79433abf",
+    "uid": "db4086e8-bee9-4c27-a528-704a768f7b27",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-04-10T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Marie",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-04-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6637b2e5f0392a8e79436ef1",
+    "uid": "49c4ecb9-a965-4427-beca-ea4781ea1e2f",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-04-13T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Marie",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-04-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6637441bf0392a8e793aa1d7",
+    "uid": "a40cea02-cf94-4c4f-9e80-13b90a4104cb",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-04-25T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5b6",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Berg",
+        "role": "Marie",
+        "fullName": "Ottilie Berg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-04-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663753fff0392a8e793be0fa",
+    "uid": "2fab78ee-3a9f-4e69-8b49-3c3da5b84f44",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-05-03T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-05-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663780b3f0392a8e793f6d9e",
+    "uid": "b2eb4c7a-a5d6-4a9a-82e9-7c1002ff8705",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-06-03T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-06-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6637c6d5f0392a8e79452382",
+    "uid": "5bb05119-caa9-49e1-9fa5-3ddc9c4ac036",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-08-14T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-08-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6637cc2df0392a8e794596e0",
+    "uid": "5ad059a3-94b4-4de7-b826-982217282bcf",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-08-27T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-08-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663892fcf0392a8e79552bfb",
+    "uid": "3de45c9b-7ea9-428d-bb7b-5a6d86475596",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-11-04T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-11-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6638c569f0392a8e79594123",
+    "uid": "1664a83d-8857-4d71-bfee-1c0206fb3603",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-11-25T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6f0",
+        "additional": "Hamburg",
+        "firstName": "Bogumil",
+        "lastName": "Dawison",
+        "role": "Edward Gibbon",
+        "fullName": "Bogumil Dawison"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-11-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a30eef0392a8e7976e906",
+    "uid": "afb171e2-36e7-45a5-aab2-5346a9d554f8",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-05-20T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-05-20.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-05-20_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a319ef0392a8e7976fb3d",
+    "uid": "61f887e1-e0b3-437c-89ba-81818d650c30",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-06-07T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-06-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a37faf0392a8e797795fd",
+    "uid": "059abab5-a9c3-4996-a402-45ca40654ba8",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-06-29T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-06-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a3b2df0392a8e7977da39",
+    "uid": "2f3477be-b39d-44eb-a301-f8c61569f516",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-08-21T10:55:00.000Z",
+    "season": "1853/1854",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-08-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b472ff0392a8e798cfcea",
+    "uid": "78742d05-5b9f-4fef-8b9e-cbf14558a4b2",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-10-30T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-10-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b343ef0392a8e798b74a5",
+    "uid": "32896ea8-b9f8-4001-8761-e14a8e5f034b",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-12-28T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-12-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663dd95cf0392a8e79c0e4ce",
+    "uid": "955dcd5a-bdd2-4b5c-b407-a085c6aa3568",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-01-07T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Adele Treuuhr",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Jean",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-01-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640cc3de027ead1c1b50f25",
+    "uid": "5a46adf9-3ac4-420a-8d7d-305a57dde6c1",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-12-28T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Adele Treuuhr",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-12-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66420218e027ead1c1cd9200",
+    "uid": "921f5e30-13d2-41ea-985e-f100d6189b51",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-08-22T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Adele Treuuhr",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Emilie Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Edward Gibbon",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-08-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66431bbee027ead1c1e3c64f",
+    "uid": "0043f16f-aad6-4750-8b4f-bd669a663431",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-03-03T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Adele Treuuhr",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Seine Frau",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-03-03.jpeg"
+    ],
+    "comment": "Scene: Berlin."
+  },
+  {
+    "_id": "66452213e027ead1c10d1d55",
+    "uid": "9803d6df-6945-4e1f-95cb-d8fdd738a2b8",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-05-25T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Adele Treuuhr",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Marie",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Rosa, dessen Gattin",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-05-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6661b18f4e1190214728c341",
+    "uid": "65affd76-fdbe-44b3-b06b-d4d04b110444",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-10-04T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Adele Treuuhr",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Marie",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Rosa, dessen Gattin",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-10-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66467cfae027ead1c1291c87",
+    "uid": "f317b2a1-0c05-4d8f-a6c3-54b72fcd34cb",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-09-21T10:55:00.000Z",
+    "season": "1860/1861",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Adele Treuuhr",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Marie",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Rosa, dessen Gattin",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-09-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66487d6ae027ead1c15216ef",
+    "uid": "a1f500bc-3e36-4b55-9b07-c0650be73f13",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-11-18T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Adele Treuuhr",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Marie",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Seine Frau",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-11-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6648aafce027ead1c15635fa",
+    "uid": "6d58ca0b-3516-45ff-a529-0def834213a1",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1862-06-24T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Adele Treuuhr",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Marie",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Seine Frau",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6648a9252ab4d9095f4c6b45",
+        "firstName": "Julius",
+        "lastName": "Hübner",
+        "additional": "Gast aus Hamburg",
+        "role": "Edward Gibbon",
+        "fullName": "Julius Hübner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1862/1862-06-24.jpeg"
+    ],
+    "comment": "Herr Julius Hübner, vom Thalia Theater zu Hamburg, \"Havelin\" und \"Gibbon\" zum letzten Mal als Gast."
+  },
+  {
+    "_id": "664ca9ffe027ead1c1a880f7",
+    "uid": "afb17678-2a67-4077-be2f-f49fea85386d",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-01-04T11:07:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr, eine junge Witwe",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Marie, ihr Mädchen",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Salomon Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Rosa, dessen Gattin",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John, dessen Diener",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Billig, Gastwirt zum \"Römischen Kaiser\"",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz, Kellner",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean, Kellner",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-01-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cb743e027ead1c1a9ab7b",
+    "uid": "3fe17927-85b8-4bd7-af10-196487a905c5",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-02-19T11:07:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr, eine junge Witwe",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Marie, ihr Mädchen",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Salomon Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Rosa, dessen Gattin",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John, dessen Diener",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig, Gastwirt zum \"Römischen Kaiser\"",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz, Kellner",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean, Kellner",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-02-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c7bc8e027ead1c1a478f7",
+    "uid": "e6b4b667-4e54-4756-880f-81d2d8fd242e",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-06-06T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Marie",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bankier Ippelberger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada4",
+        "additional": "1806-1882",
+        "firstName": "Therese",
+        "lastName": "Peche",
+        "role": "Seine Frau",
+        "fullName": "Therese Peche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-06-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664e75d0e027ead1c1cef87c",
+    "uid": "774c7f66-04d2-471d-ac2d-98a718199d49",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-10-22T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab11",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Korner",
+        "role": "Marie",
+        "fullName": "Charlotte Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Bankier Ippelberger",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad6b",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Osten",
+        "role": "Edward Gibbon",
+        "fullName": "Emil Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-10-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f6713e027ead1c1e27702",
+    "uid": "564a3ee6-087c-4584-8cf7-f1081c5f18dc",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1869-02-28T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab11",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Korner",
+        "role": "Marie",
+        "fullName": "Charlotte Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Bankier Ippelberger",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-02-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f35e4e027ead1c1de4196",
+    "uid": "0469f080-0b73-4053-9248-a8d852b6393d",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1869-07-19T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab11",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Korner",
+        "role": "Marie",
+        "fullName": "Charlotte Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Bankier Ippelberger",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-07-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6650e87f4e11902147d49074",
+    "uid": "fc6a6aa7-5b8a-4b65-a321-9f40fb019c9f",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1870-08-26T10:55:00.000Z",
+    "season": "1869/1870",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab11",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Korner",
+        "role": "Marie",
+        "fullName": "Charlotte Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Bankier Ippelberger",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1870/1870-08-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665206a44e11902147eb00da",
+    "uid": "22cb0055-4e9b-4169-afe6-c062dbd4c5b2",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1871-06-03T10:55:00.000Z",
+    "season": "1870/1871",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Adele Treuuhr",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab11",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Korner",
+        "role": "Marie",
+        "fullName": "Charlotte Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Bankier Ippelberger",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Edward Gibbon",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fritz",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1871/1871-06-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665b9e6d4e11902147ae0400",
+    "uid": "61eb4eaa-703d-479b-940f-8ff9560d5d93",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1881-10-11T10:55:00.000Z",
+    "season": "1881/1882",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Adele Treuuhr",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Marie",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Bankier Ippelberger",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Seine Frau",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edward Gibbon",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Fritz",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1881/1881-10-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665c44924e11902147ba8636",
+    "uid": "83b93237-ffb8-4cf5-80f4-285f5afb3750",
+    "productionId": "9b65721a-c93a-4873-9dee-fa00f9ad6c89",
+    "title": "Englisch",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1881-10-20T10:55:00.000Z",
+    "season": "1881/1882",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Adele Treuuhr",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Marie",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Bankier Ippelberger",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Seine Frau",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Edward Gibbon",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "John",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Billig",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Fritz",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Jean",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1881/1881-10-20.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1881/1881-10-20_00000002.jpg"
+    ],
+    "comment": "Wegen Unpässlichkeit der Frau Strassmann statt: Emila Galotti, heute: Der Fabrikant und Englisch"
+  }
+]

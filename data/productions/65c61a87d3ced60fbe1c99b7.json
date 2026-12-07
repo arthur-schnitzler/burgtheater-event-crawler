@@ -1,0 +1,955 @@
+[
+  {
+    "_id": "65c61a87d3ced60fbe1c99b7",
+    "uid": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1880-11-29T12:00:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0328.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1880/1880-11-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665a42584e119021479327e9",
+    "uid": "f09f755b-5a23-4df1-a874-22ae0bcb4319",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1880-11-30T10:55:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1880/1880-11-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665a43d74e119021479345e1",
+    "uid": "1efc39c2-44f5-48c6-a3b3-98e8b8d598fa",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1880-12-02T10:55:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1880/1880-12-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665a456d4e11902147936694",
+    "uid": "f56e888b-ad49-4bcd-b3d6-8ae8429a78e0",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1880-12-05T10:55:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1880/1880-12-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665a461c4e11902147937515",
+    "uid": "46118059-a0e0-413b-9d76-7fa5749b5d05",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1880-12-08T10:55:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1880/1880-12-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665a46c54e11902147938314",
+    "uid": "ecd090a1-62d4-47f7-a601-37a2f7b01580",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1880-12-11T10:55:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1880/1880-12-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665a4b204e1190214793dbcf",
+    "uid": "f7932f47-fe38-4f3c-b96c-33cbe2ae1865",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1880-12-21T10:55:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1880/1880-12-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665a513b4e119021479458b6",
+    "uid": "4e9d9e8f-e957-467f-969d-0c144dfd911b",
+    "productionId": "01a52b49-fa2f-41c8-9ada-6972a130d639",
+    "title": "Die Abenteurerin",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1881-01-10T10:55:00.000Z",
+    "season": "1880/1881",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Monte Prado",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Fabrizio, sein Sohn",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Don Hannibal",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a941",
+        "additional": "1833-1892",
+        "firstName": "Konrad",
+        "lastName": "Hallenstein",
+        "role": "Dario",
+        "fullName": "Konrad Hallenstein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Horazio",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Donna Clorinda",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1cf",
+        "additional": "1860-1887",
+        "firstName": "Josefine",
+        "lastName": "Wessely",
+        "role": "Celia",
+        "fullName": "Josefine Wessely"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b5ce",
+        "additional": "",
+        "firstName": "Albrecht Graf",
+        "lastName": "Wickenburg",
+        "fullName": "Albrecht Graf Wickenburg",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a67b",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Burghart (Burghardt)",
+        "fullName": "Hermann Burghart (Burghardt)",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024a865",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Fux",
+        "fullName": "Josef Fux",
+        "role": "Kostüme"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b60c",
+        "additional": "",
+        "firstName": "Emile",
+        "lastName": "Augier",
+        "fullName": "Emile Augier"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1881/1881-01-10.jpeg"
+    ],
+    "comment": ""
+  }
+]

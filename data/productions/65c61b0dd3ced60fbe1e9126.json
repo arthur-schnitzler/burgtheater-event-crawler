@@ -1,0 +1,827 @@
+[
+  {
+    "_id": "65c61b0dd3ced60fbe1e9126",
+    "uid": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1905-09-19T12:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0412.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675431ecd334071f7bdce18",
+    "uid": "70f358a1-2f00-4525-abaf-5d72e2908dfe",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-20T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754381cd334071f7bdd79a",
+    "uid": "4cb20473-ea4d-441d-ab0c-104e97b04db6",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-22T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754436cd334071f7bde967",
+    "uid": "4b6688b3-226f-41a8-a35a-c82125891503",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-25T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675449acd334071f7bdf300",
+    "uid": "857ab4a3-1dc6-4e9d-ba89-82dfbba258a9",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-28T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754552cd334071f7be042a",
+    "uid": "749b66a2-f61e-471c-9649-1fd3da9f6b7c",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-10-01T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-10-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754642cd334071f7be1bb2",
+    "uid": "f2129c38-22fe-4183-9f3d-07647a2b7a41",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-10-10T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-10-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754856cd334071f7be55dd",
+    "uid": "e6f454f0-338f-4788-bc03-db159545b58c",
+    "productionId": "22fbe5a3-b14f-4279-a709-a61d53c183dd",
+    "title": "Das Rätsel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-10-31T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Raymond V. Gourgirau",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela, Seine Frau",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad36",
+        "additional": "1853-1914",
+        "firstName": "Hermann",
+        "lastName": "Nissen",
+        "role": "Gerard",
+        "fullName": "Hermann Nissen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Leonore",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Marquis V. Neste",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Vivarce",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Laurent, Waldheger",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "fullName": "Ernst Hartmann",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b746",
+        "additional": "",
+        "firstName": "Paul",
+        "lastName": "Hervieu",
+        "fullName": "Paul Hervieu"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-10-31.jpg"
+    ],
+    "comment": ""
+  }
+]

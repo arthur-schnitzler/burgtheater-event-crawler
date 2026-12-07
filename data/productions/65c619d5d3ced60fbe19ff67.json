@@ -1,0 +1,497 @@
+[
+  {
+    "_id": "65c619d5d3ced60fbe19ff67",
+    "uid": "b2424e8e-e55a-485d-a570-4fe18a21f098",
+    "productionId": "b2424e8e-e55a-485d-a570-4fe18a21f098",
+    "title": "Er sucht seine Braut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "5",
+    "date": "1850-01-03T12:00:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Casimir",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Ottilie",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Magnus",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Stefanie",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Eduard Ratcliff",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Prinzess Friederike",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Hans Ring",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Fräulein d'Orville",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Ferdinand",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0231.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-01-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662fa381fa3118b09424564f",
+    "uid": "90cf5ca4-ca3d-4ec9-b0a6-8ad9fa957fa7",
+    "productionId": "b2424e8e-e55a-485d-a570-4fe18a21f098",
+    "title": "Er sucht seine Braut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-01-04T11:07:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Casimir",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Ottilie",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Magnus",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Stefanie",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Eduard Ratcliff",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Prinzess Friederike",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Hans Ring",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Fräulein d'Orville",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Ferdinand",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-01-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662fa2f8fa3118b094244aed",
+    "uid": "e8256224-188a-4729-b639-845760516d69",
+    "productionId": "b2424e8e-e55a-485d-a570-4fe18a21f098",
+    "title": "Er sucht seine Braut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-01-07T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Casimir",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Ottilie",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Magnus",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Stefanie",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Eduard Ratcliff",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Prinzess Friederike",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Hans Ring",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Fräulein d'Orville",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Ferdinand",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-01-07.jpeg"
+    ],
+    "comment": "Die Handlung spielt in einer deutschen Residenz."
+  },
+  {
+    "_id": "6630801bfa3118b094357d9d",
+    "uid": "3f9078cb-4187-43b9-8503-b8201a9a41cd",
+    "productionId": "b2424e8e-e55a-485d-a570-4fe18a21f098",
+    "title": "Er sucht seine Braut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-08-19T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Casimir",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Ottilie",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Magnus",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Stefanie",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Eduard Ratcliff",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Prinzess Friederike",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Hans Ring",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Fräulein d'Orville",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-08-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6630b278fa3118b09439a0e0",
+    "uid": "7fcb4975-c8c1-4632-842c-18d2c2e760b9",
+    "productionId": "b2424e8e-e55a-485d-a570-4fe18a21f098",
+    "title": "Er sucht seine Braut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-12-06T10:55:00.000Z",
+    "season": "1850/1851",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Casimir",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Ottilie",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Magnus",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Stefanie",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Eduard Ratcliff",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Prinzess Friederike",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Hans Ring",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Fräulein d'Orville",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b83a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Prechtler",
+        "fullName": "Otto Prechtler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-12-06.jpeg"
+    ],
+    "comment": "Die Handlung spielt in einer deutschen Residenz."
+  }
+]

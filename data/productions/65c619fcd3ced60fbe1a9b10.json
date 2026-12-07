@@ -1,0 +1,4433 @@
+[
+  {
+    "_id": "65c619fcd3ced60fbe1a9b10",
+    "uid": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Österreichische Erstaufführung",
+    "count": "19",
+    "date": "1854-10-03T12:00:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Eine Elfe",
+        "fullName": "Hermine Eidlitz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0255.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-10-03.jpeg"
+    ],
+    "comment": "Das Märchenspiel wurde weiters auch einmal in der Hofoper aufgeführt (1873). "
+  },
+  {
+    "_id": "663a91b8f0392a8e797eb6b3",
+    "uid": "623447fb-6d80-4f62-aa6b-34313610790c",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-10-04T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Elfe",
+        "fullName": "Hermine Eidlitz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-10-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a9246f0392a8e797ec351",
+    "uid": "0c647272-d03e-4925-a44f-c572ab91b725",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-10-07T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Eine Elfe",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-10-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a9379f0392a8e797edde6",
+    "uid": "72423129-8ed1-4ea3-a379-0eb131d91ce4",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-10-10T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Eine Elfe",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-10-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663a96f9f0392a8e797f2889",
+    "uid": "c2e8ff9f-a4a2-4f5f-8f27-802eef387cad",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-10-15T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Eine Elfe",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-10-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b1f0bf0392a8e7989b126",
+    "uid": "72013a9e-dfe1-4997-bee2-e09f784c0613",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-11-06T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Eine Elfe",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-11-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b201ff0392a8e7989c875",
+    "uid": "3516617c-17f1-4058-91e7-7ec97a87e6b1",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-11-12T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Eine Elfe",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-11-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b2564f0392a8e798a341c",
+    "uid": "e05ef8c0-e0dc-4cf8-bc9e-6895db63554b",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-11-21T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14f",
+        "additional": "geb. Unzelmann",
+        "firstName": "Bertha",
+        "lastName": "Wagner",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Bertha Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Eine Elfe",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-11-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b2b07f0392a8e798ab035",
+    "uid": "ad41996c-5862-461c-a7c3-f35c14bf0fa6",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1854-12-10T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Eine Elfe",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1854/1854-12-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b35bff0392a8e798b9606",
+    "uid": "1cbfba22-a071-457b-94a2-d9189a9f0960",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-01-01T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abdd",
+        "additional": "geb. Schuller, Hofschauspielerin",
+        "firstName": "Regina",
+        "lastName": "Lieder",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Regina Lieder"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad95",
+        "additional": "",
+        "firstName": "Leontine",
+        "lastName": "Paulmann",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Leontine Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Eine Elfe",
+        "fullName": "Hermine Eidlitz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-01.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663c89f4f0392a8e79a67169",
+    "uid": "c7a273cc-07e4-48b0-a4af-8259d79fd906",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-05-31T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab78",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Landvogt",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Landvogt"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa38",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Jauner",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Franz Jauner"
+      },
+      {
+        "_id": "6504166ba47588ad6024afd9",
+        "additional": "1830-1897",
+        "firstName": "Marie",
+        "lastName": "Seebach",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Marie Seebach"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Puck, ein Elfe",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "654aa1840080658502b03b16",
+        "firstName": "Karoline (Caroline)",
+        "lastName": "Steger (Stoeger, Steeger)",
+        "additional": "",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Karoline (Caroline) Steger (Stoeger, Steeger)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acb3",
+        "additional": "",
+        "firstName": "Franziska",
+        "lastName": "Minarzik",
+        "role": "Motte, Elfe",
+        "fullName": "Franziska Minarzik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a876",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Gassner (Gaßner)",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Maria Gassner (Gaßner)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Eine Elfe",
+        "fullName": "Hermine Eidlitz"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-05-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66464bfce027ead1c1250375",
+    "uid": "26141b51-d2d1-4d65-8ce2-8a35776ddc96",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-02-18T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Puck, ein Elfe",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "664617c92ab4d9095fc4d686",
+        "firstName": "Henriette",
+        "lastName": "Ligotzka",
+        "additional": "auch Henriette Liga",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Henriette Ligotzka"
+      },
+      {
+        "_id": "6504166ba47588ad6024a60c",
+        "additional": "",
+        "firstName": "Agnes",
+        "lastName": "Blattner",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Agnes Blattner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Motte, Elfe",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Eine Elfe",
+        "fullName": "Therese Paulmann"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-02-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66464f1ce027ead1c12546e8",
+    "uid": "10e8b21d-a8aa-4866-a981-7e94e0e8dc7f",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-02-19T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock, der Schreiner",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Puck, ein Elfe",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "664617c92ab4d9095fc4d686",
+        "firstName": "Henriette",
+        "lastName": "Ligotzka",
+        "additional": "auch Henriette Liga",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Henriette Ligotzka"
+      },
+      {
+        "_id": "6504166ba47588ad6024a60c",
+        "additional": "",
+        "firstName": "Agnes",
+        "lastName": "Blattner",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Agnes Blattner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Motte, Elfe",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Eine Elfe",
+        "fullName": "Therese Paulmann"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-02-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66465720e027ead1c125f61e",
+    "uid": "5b5eab7d-c3c3-4444-987b-1d34f0047dcc",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-03-05T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock, der Schreiner",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Puck, ein Elfe",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "664617c92ab4d9095fc4d686",
+        "firstName": "Henriette",
+        "lastName": "Ligotzka",
+        "additional": "auch Henriette Liga",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Henriette Ligotzka"
+      },
+      {
+        "_id": "6504166ba47588ad6024a60c",
+        "additional": "",
+        "firstName": "Agnes",
+        "lastName": "Blattner",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Agnes Blattner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Motte, Elfe",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Eine Elfe",
+        "fullName": "Therese Paulmann"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-03-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66465f2de027ead1c1269da9",
+    "uid": "9a386c5a-90e6-4bde-921e-3d5a8c30ddf8",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-03-20T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock, der Schreiner",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024a917",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Gutperl",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Marie Gutperl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Puck, ein Elfe",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "664617c92ab4d9095fc4d686",
+        "firstName": "Henriette",
+        "lastName": "Ligotzka",
+        "additional": "auch Henriette Liga",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Henriette Ligotzka"
+      },
+      {
+        "_id": "6504166ba47588ad6024a60c",
+        "additional": "",
+        "firstName": "Agnes",
+        "lastName": "Blattner",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Agnes Blattner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Motte, Elfe",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Eine Elfe",
+        "fullName": "Therese Paulmann"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-03-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b14d4e027ead1c18750fe",
+    "uid": "dfc84ba6-78af-4c51-a3ca-a2ed8b113b6b",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-04-23T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock, der Schreiner",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Puck, ein Elfe",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "664b15932ab4d9095f27a967",
+        "firstName": "Amalie",
+        "lastName": "Prehalek",
+        "additional": "",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Amalie Prehalek"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba9",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Leier",
+        "role": "Motte, Elfe",
+        "fullName": "Anna Leier"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6bb",
+        "additional": "",
+        "firstName": "(KORDEL), Christine",
+        "lastName": "CORDEEL",
+        "role": "Eine Elfe",
+        "fullName": "(KORDEL), Christine CORDEEL"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-04-23.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-04-23_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b1642e027ead1c1876e43",
+    "uid": "3a7f06f4-f508-474e-bdfd-553bab361981",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-04-24T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock, der Schreiner",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Puck, ein Elfe",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "664b15932ab4d9095f27a967",
+        "firstName": "Amalie",
+        "lastName": "Prehalek",
+        "additional": "",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Amalie Prehalek"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba9",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Leier",
+        "role": "Motte, Elfe",
+        "fullName": "Anna Leier"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6bb",
+        "additional": "",
+        "firstName": "(KORDEL), Christine",
+        "lastName": "CORDEEL",
+        "role": "Eine Elfe",
+        "fullName": "(KORDEL), Christine CORDEEL"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-04-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b170ae027ead1c1877f32",
+    "uid": "c0a64141-478b-4fe8-a6ab-51bcbe1be29f",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-04-27T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock, der Schreiner",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Puck, ein Elfe",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "664b15932ab4d9095f27a967",
+        "firstName": "Amalie",
+        "lastName": "Prehalek",
+        "additional": "",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Amalie Prehalek"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba9",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Leier",
+        "role": "Motte, Elfe",
+        "fullName": "Anna Leier"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6bb",
+        "additional": "",
+        "firstName": "(KORDEL), Christine",
+        "lastName": "CORDEEL",
+        "role": "Eine Elfe",
+        "fullName": "(KORDEL), Christine CORDEEL"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-04-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b1806e027ead1c1879473",
+    "uid": "793fd997-9c42-4383-8d0b-1491a50d3eff",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-04-30T10:55:00.000Z",
+    "season": "1863/1864",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Lysander, Liebhaber der Hermia",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Demetrius, Liebhaber der Hermia",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe des Theseus",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Schnock, der Schreiner",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Zettel, der Weber",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Flaut, der Bälgenflicker",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Schnauz, der Kesselflicker",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e8",
+        "additional": "",
+        "firstName": "Anna von",
+        "lastName": "Greiner",
+        "role": "Hippolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Anna von Greiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Hermia, Tochter des Egeus, in Lysander verliebt",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Helena, in Demetrius verliebt",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac61",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Mathes",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Marie Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Puck, ein Elfe",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14b",
+        "additional": "",
+        "firstName": "Fanny",
+        "lastName": "Wagener",
+        "role": "Bohnenblüte, Elfe",
+        "fullName": "Fanny Wagener"
+      },
+      {
+        "_id": "664b15932ab4d9095f27a967",
+        "firstName": "Amalie",
+        "lastName": "Prehalek",
+        "additional": "",
+        "role": "Spinnweb, Elfe",
+        "fullName": "Amalie Prehalek"
+      },
+      {
+        "_id": "6504166ba47588ad6024aba9",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Leier",
+        "role": "Motte, Elfe",
+        "fullName": "Anna Leier"
+      },
+      {
+        "_id": "664333972ab4d9095f03514b",
+        "firstName": "Marianne",
+        "lastName": "Austerlitz",
+        "additional": "",
+        "role": "Senfsamen, Elfe",
+        "fullName": "Marianne Austerlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6bb",
+        "additional": "",
+        "firstName": "(KORDEL), Christine",
+        "lastName": "CORDEEL",
+        "role": "Eine Elfe",
+        "fullName": "(KORDEL), Christine CORDEEL"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-04-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "691c2a09e2ce48b1ac9b6098",
+    "uid": "0a8d5763-9e08-4d82-a3b7-91da1ce4b929",
+    "productionId": "66d86f29-e941-41bd-918e-8e460e18d3ab",
+    "title": "Ein Sommernachtstraum",
+    "subtitle": "",
+    "location": "Hofoperntheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1873-04-18T10:55:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Theseus, Herzog von Athen",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Hipolyta, Königin der Amazonen, mit Theseus verlobt",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Egeus, Vater der Hermia",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b15",
+        "additional": "1848-1920",
+        "firstName": "Antonie",
+        "lastName": "Janisch",
+        "role": "Hermia, Egeus Tochter",
+        "fullName": "Antonie Janisch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a902",
+        "additional": "",
+        "firstName": "Clara",
+        "lastName": "Guinand",
+        "role": "Helena",
+        "fullName": "Clara Guinand"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Lysander",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Demetrius",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Philostrat, Aufseher der Lustbarkeiten am Hofe Theseus",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Squenz, der Zimmermann (im Zwischenspiele \"Prologus\")",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Schnock, der Schreiner (im Zwischenspiele \"Löwe\")",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Zettel, der Weber (im Zwischenspiele \"Pyramus\")",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Flaut, der Bälgenflicker (im Zwischenspiele \"Thisbe\")",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a849",
+        "additional": "1842-1908",
+        "firstName": "Leo",
+        "lastName": "Friedrich",
+        "role": "Schnauz, der Kesselflicker (im Zwischenspiele \"Wand\")",
+        "fullName": "Leo Friedrich"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Schlucker, der Schneider (im Zwischenspiele \"Mondschein\")",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6651f00a2ab4d9095f2cf03b",
+        "firstName": "Frln.",
+        "lastName": "Brecheisen",
+        "additional": "",
+        "role": "Oberon, König der Elfen",
+        "fullName": "Frln. Brecheisen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Titania, Königin der Elfen",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Puck, ein Elfe",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "691c2c00ef522219d567daaa",
+        "firstName": "Frau",
+        "lastName": "Wilt",
+        "additional": "",
+        "role": "Elfen",
+        "fullName": "Frau Wilt"
+      },
+      {
+        "_id": "691c2c12ef522219d567daad",
+        "firstName": "Fräulein",
+        "lastName": "Ehnn",
+        "additional": "",
+        "role": "Elfen",
+        "fullName": "Fräulein Ehnn"
+      },
+      {
+        "_id": "6504166ba47588ad6024abf1",
+        "additional": "1866-1882",
+        "firstName": "Sofie",
+        "lastName": "Link",
+        "role": "Elfen",
+        "fullName": "Sofie Link"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b548",
+        "additional": "",
+        "firstName": "August Wilhelm",
+        "lastName": "Schlegel",
+        "fullName": "August Wilhelm Schlegel",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "655bb6b40080658502c551fc",
+        "firstName": "Felix",
+        "lastName": "Mendelssohn-Bartholdy",
+        "additional": "",
+        "fullName": "Felix Mendelssohn-Bartholdy",
+        "role": "Musik"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1873/1873-04-18.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1873/1873-04-18_00000002.jpg"
+    ],
+    "comment": "Am 18. April 1873 wurde anläßlich eines „Théatre Paré\" in der Hofoper zur Vermählung der Erzherzogin Gisella mit König Leopold von Bayern \"Ein Sommernachtstraum\" gegeben. Von da an wurden Immer wieder anspruchsvolle Inszenierungen gelegentlich in die Hofoper verlegt, deren Direktor seit 30. Juni 1867 der spätere Burgtheaterdirektor Dingelstedt war.\n\nFräulein Link vermutlich Sofie Link."
+  }
+]

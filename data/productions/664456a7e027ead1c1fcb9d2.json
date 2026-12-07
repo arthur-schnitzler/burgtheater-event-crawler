@@ -1,0 +1,930 @@
+[
+  {
+    "_id": "65c6198cd3ced60fbe18daf2",
+    "uid": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1839-02-09T12:00:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Dübreuil",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Monbrun",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Beauchamp",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Commandant",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaf0",
+        "additional": "1774-1857",
+        "firstName": "Josef",
+        "lastName": "Koberwein",
+        "role": "Orthes",
+        "fullName": "Josef Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Josephine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae28",
+        "additional": "1816-1842",
+        "firstName": "Wilhelmine",
+        "lastName": "Reichel",
+        "role": "Adéle",
+        "fullName": "Wilhelmine Reichel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0193.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-02-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66202e3cf31ebf1707a30429",
+    "uid": "f6e1b9cd-ccf7-4a4f-9526-2af3b421f31a",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-02-10T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Dübreuil",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Monbrun",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Beauchamp",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Commandant",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaf0",
+        "additional": "1774-1857",
+        "firstName": "Josef",
+        "lastName": "Koberwein",
+        "role": "Orthes",
+        "fullName": "Josef Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Josephine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae28",
+        "additional": "1816-1842",
+        "firstName": "Wilhelmine",
+        "lastName": "Reichel",
+        "role": "Adéle",
+        "fullName": "Wilhelmine Reichel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-02-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66203c1ef31ebf1707bb012b",
+    "uid": "81b66d68-317d-4b04-ac7e-74ec7dc26186",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-02-15T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Dübreuil",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Monbrun",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Beauchamp",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Commandant",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaf0",
+        "additional": "1774-1857",
+        "firstName": "Josef",
+        "lastName": "Koberwein",
+        "role": "Orthes",
+        "fullName": "Josef Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Josephine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae28",
+        "additional": "1816-1842",
+        "firstName": "Wilhelmine",
+        "lastName": "Reichel",
+        "role": "Adéle",
+        "fullName": "Wilhelmine Reichel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-02-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66203f10f31ebf1707c00a7c",
+    "uid": "c79a7379-b7f5-4f98-a614-1d3f99a63011",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-03-04T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Dübreuil",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Monbrun",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Beauchamp",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Commandant",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaf0",
+        "additional": "1774-1857",
+        "firstName": "Josef",
+        "lastName": "Koberwein",
+        "role": "Orthes",
+        "fullName": "Josef Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Josephine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae28",
+        "additional": "1816-1842",
+        "firstName": "Wilhelmine",
+        "lastName": "Reichel",
+        "role": "Adéle",
+        "fullName": "Wilhelmine Reichel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-03-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6620b54ff31ebf17078b2de4",
+    "uid": "8dfc3693-1b13-4be8-a871-e6d80251ac97",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-03-16T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Dübreuil",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Monbrun",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Beauchamp",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Commandant",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaf0",
+        "additional": "1774-1857",
+        "firstName": "Josef",
+        "lastName": "Koberwein",
+        "role": "Orthes",
+        "fullName": "Josef Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Josephine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae28",
+        "additional": "1816-1842",
+        "firstName": "Wilhelmine",
+        "lastName": "Reichel",
+        "role": "Adéle",
+        "fullName": "Wilhelmine Reichel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-03-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6620eb74f31ebf170703a36e",
+    "uid": "07451fcd-d54e-4791-b3b9-e466c25c39dc",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-04-25T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Dübreuil",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Monbrun",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Beauchamp",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Commandant",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaf0",
+        "additional": "1774-1857",
+        "firstName": "Josef",
+        "lastName": "Koberwein",
+        "role": "Orthes",
+        "fullName": "Josef Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Josephine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae28",
+        "additional": "1816-1842",
+        "firstName": "Wilhelmine",
+        "lastName": "Reichel",
+        "role": "Adéle",
+        "fullName": "Wilhelmine Reichel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-04-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66213f0df31ebf1707ca778f",
+    "uid": "8b4a07b9-911c-41f7-ab2b-b3048af23a9c",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-09-13T11:07:00.000Z",
+    "season": "1839/1840",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Dübreuil",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Monbrun",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Beauchamp",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13d",
+        "additional": "",
+        "firstName": "Adolf",
+        "lastName": "Vollkomm",
+        "role": "Commandant",
+        "fullName": "Adolf Vollkomm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a66f",
+        "additional": "1783-1842, geb. Koberwein",
+        "firstName": "Sophie",
+        "lastName": "Koberwein-Bulla",
+        "role": "Orthes",
+        "fullName": "Sophie Koberwein-Bulla"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Josephine",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae28",
+        "additional": "1816-1842",
+        "firstName": "Wilhelmine",
+        "lastName": "Reichel",
+        "role": "Adéle",
+        "fullName": "Wilhelmine Reichel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-09-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664456a7e027ead1c1fcb9d2",
+    "uid": "ff9af596-6247-49e8-885e-51782d79a84c",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-09-06T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Dübreuil",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Monbrun",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Beauchamp",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Commandant",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Orthes",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Josephine",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Adéle",
+        "fullName": "Marie Kierschner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-09-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66445a17e027ead1c1fd0462",
+    "uid": "79465fec-8bf8-482f-b215-d67e82146ca9",
+    "productionId": "e97dce3e-be76-427e-976c-11dbe6de1950",
+    "title": "Der Reise-Kommis",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-09-25T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Dübreuil",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Monbrun",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Berthelin",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Beauchamp",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Commandant",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Orthes",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Josephine",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Adéle",
+        "fullName": "Marie Kierschner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "fullName": "Caroline Müller",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b566",
+        "additional": "",
+        "firstName": "Augustin Eugène",
+        "lastName": "Scribe",
+        "fullName": "Augustin Eugène Scribe"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-09-25.jpeg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,645 @@
+[
+  {
+    "_id": "65c61a38d3ced60fbe1b865c",
+    "uid": "60450550-3bfa-4e11-83bb-090e11f4212b",
+    "productionId": "60450550-3bfa-4e11-83bb-090e11f4212b",
+    "title": "Herzog Albrecht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "3",
+    "date": "1864-11-19T12:00:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Ernst, Herzog von Baiern-München",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Albrecht",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Hans von Degenberg",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Hartmann von Adelsreiter",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Paul Aresinger",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Hans Zenger",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Archibald Zenger",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Berthold",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Konrad",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Emeran von Nussperg",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ea",
+        "additional": "1820-1892",
+        "firstName": "Carl",
+        "lastName": "Wilke",
+        "role": "Elias von Wannen",
+        "fullName": "Carl Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Erster Ritter",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Zweiter Ritter",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Turniervogt",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Waffenherold",
+        "fullName": "Josef Buel"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Richter",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Richter",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Richter",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Diener",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Agnes Bernauerin",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Oberin",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Elsbeth",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Sabine",
+        "fullName": "Anna Kratz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4b9",
+        "additional": "",
+        "firstName": "Melchior",
+        "lastName": "Meyr",
+        "fullName": "Melchior Meyr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0286.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-11-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b599ae027ead1c18d3077",
+    "uid": "272928dd-ed21-4c8c-ae5f-6617ef997ea0",
+    "productionId": "60450550-3bfa-4e11-83bb-090e11f4212b",
+    "title": "Herzog Albrecht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-11-20T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Ernst, Herzog von Baiern-München",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Albrecht",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Hans von Degenberg",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Hartmann von Adelsreiter",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Paul Aresinger",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Hans Zenger",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Archibald Zenger",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Berthold",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Konrad",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Emeran von Nussperg",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ea",
+        "additional": "1820-1892",
+        "firstName": "Carl",
+        "lastName": "Wilke",
+        "role": "Elias von Wannen",
+        "fullName": "Carl Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Erster Ritter",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Zweiter Ritter",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Turniervogt",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Waffenherold",
+        "fullName": "Josef Buel"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Richter",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Richter",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Richter",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Diener",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Agnes Bernauerin",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Oberin",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Elsbeth",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Sabine",
+        "fullName": "Anna Kratz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4b9",
+        "additional": "",
+        "firstName": "Melchior",
+        "lastName": "Meyr",
+        "fullName": "Melchior Meyr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-11-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664b5a82e027ead1c18d4490",
+    "uid": "96491607-6b76-433d-83e2-49c994dd8664",
+    "productionId": "60450550-3bfa-4e11-83bb-090e11f4212b",
+    "title": "Herzog Albrecht",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1864-11-23T10:55:00.000Z",
+    "season": "1864/1865",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Ernst, Herzog von Baiern-München",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Albrecht",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc4",
+        "additional": "1822-1883",
+        "firstName": "Eduard",
+        "lastName": "Leuchert",
+        "role": "Hans von Degenberg",
+        "fullName": "Eduard Leuchert"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Hartmann von Adelsreiter",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Paul Aresinger",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Hans Zenger",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Archibald Zenger",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Berthold",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Konrad",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Emeran von Nussperg",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ea",
+        "additional": "1820-1892",
+        "firstName": "Carl",
+        "lastName": "Wilke",
+        "role": "Elias von Wannen",
+        "fullName": "Carl Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Erster Ritter",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Zweiter Ritter",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Turniervogt",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Waffenherold",
+        "fullName": "Josef Buel"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Richter",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Richter",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Richter",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Diener",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Agnes Bernauerin",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Oberin",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9d3",
+        "additional": "auch Hilke",
+        "firstName": "Marie",
+        "lastName": "Hilcke",
+        "role": "Elsbeth",
+        "fullName": "Marie Hilcke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Sabine",
+        "fullName": "Anna Kratz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4b9",
+        "additional": "",
+        "firstName": "Melchior",
+        "lastName": "Meyr",
+        "fullName": "Melchior Meyr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1864/1864-11-23.jpeg"
+    ],
+    "comment": ""
+  }
+]

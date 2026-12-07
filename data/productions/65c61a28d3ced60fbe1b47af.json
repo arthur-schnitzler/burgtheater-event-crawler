@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "65c61a28d3ced60fbe1b47af",
+    "uid": "e963ae78-3b46-46b6-87ef-1cfb9afc044f",
+    "productionId": "e963ae78-3b46-46b6-87ef-1cfb9afc044f",
+    "title": "Die Großmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "2",
+    "date": "1861-11-04T12:00:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Grossmutter",
+        "fullName": "Julie Rettich (geb. Gley)"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0277.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-11-04.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-11-04_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66487a23e027ead1c151cbaf",
+    "uid": "cd243e85-cd28-48fd-b0c6-9c42ec31007c",
+    "productionId": "e963ae78-3b46-46b6-87ef-1cfb9afc044f",
+    "title": "Die Großmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-11-05T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Grossmutter",
+        "fullName": "Julie Rettich (geb. Gley)"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-11-05.jpeg"
+    ],
+    "comment": ""
+  }
+]

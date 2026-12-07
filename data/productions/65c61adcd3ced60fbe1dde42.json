@@ -1,0 +1,954 @@
+[
+  {
+    "_id": "65c61adcd3ced60fbe1dde42",
+    "uid": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "10",
+    "date": "1896-02-20T12:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0382.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-02-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c1560cd334071f702f0f0",
+    "uid": "5b024c37-5c71-4cbd-a865-0dd4a2d2b4dc",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-02-21T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-02-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c15f0cd334071f702feff",
+    "uid": "c1965b02-d100-47ff-81f8-16b6dde7a5d7",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-02-23T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-02-23.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-02-23_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c1660cd334071f7030900",
+    "uid": "3ca9eb76-8e15-44e1-ab1a-e2b9888ce5ba",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-02-26T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-02-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c1862cd334071f70335c9",
+    "uid": "8917adb3-cbed-4883-8f9c-3e6d02a03614",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-03-05T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-03-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c197fcd334071f7034e57",
+    "uid": "d1d120fe-40e0-4def-9de9-d896fcf234e2",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-03-11T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-03-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c325bcd334071f7054f05",
+    "uid": "09d7dbd1-e3cd-4813-a05d-2761cda57bd0",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-05-04T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-05-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c4050cd334071f70664bb",
+    "uid": "872b6d9d-cbf7-4ff8-bfc2-73929f990f39",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-05-23T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-05-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666d3267cd334071f7191c8d",
+    "uid": "7b520575-c515-477f-ae09-5b9d8f793b78",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-09-06T11:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-09-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666f372ccd334071f741a01c",
+    "uid": "c9819cfc-8ec1-48d9-8827-89f0d49f0aa7",
+    "productionId": "950d97f6-2cbf-4008-87d2-bca8f8263c9d",
+    "title": "Freudlose Liebe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-03-04T11:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Scarli",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024aedf",
+        "additional": "",
+        "firstName": "Adele",
+        "lastName": "Sandrock",
+        "role": "Emma",
+        "fullName": "Adele Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b02f",
+        "additional": "1883-1896",
+        "firstName": "Melanie",
+        "lastName": "Spielmann",
+        "role": "Gemma",
+        "fullName": "Melanie Spielmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf Hektor",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab70",
+        "additional": "1863-1933",
+        "firstName": "Viktor",
+        "lastName": "Kutschera",
+        "role": "Fabrizio",
+        "fullName": "Viktor Kutschera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Nanetti",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Martha",
+        "fullName": "Fanny Walbeck"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b35a",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Eisenschitz",
+        "fullName": "Otto Eisenschitz",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3ad",
+        "additional": "",
+        "firstName": "Giuseppe",
+        "lastName": "Giacosa",
+        "fullName": "Giuseppe Giacosa"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-04.jpg"
+    ],
+    "comment": ""
+  }
+]

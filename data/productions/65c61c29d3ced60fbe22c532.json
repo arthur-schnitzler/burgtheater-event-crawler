@@ -1,0 +1,4984 @@
+[
+  {
+    "_id": "65c61c29d3ced60fbe22c532",
+    "uid": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "12",
+    "date": "1936-06-06T12:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab37",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Krauss",
+        "role": "Der Mann",
+        "fullName": "Wolfgang Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme Aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0580.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-06.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-06_00000002.jpg"
+    ],
+    "comment": "Festspiel-Zyklus \"Stimmen der Völker im Drama\" (10. Abend: Polen)"
+  },
+  {
+    "_id": "66a3755b6af2b0e29f9d3b7d",
+    "uid": "c47f3b13-3f9c-4ad8-a26c-6a03b9aa572e",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-07T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab37",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Krauss",
+        "role": "Der Mann",
+        "fullName": "Wolfgang Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Stimme Aus der Gruft",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a376486af2b0e29f9d4e9c",
+    "uid": "0d576ebb-bbc7-4105-a535-7f52abcba592",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-09T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab37",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Krauss",
+        "role": "Der Mann",
+        "fullName": "Wolfgang Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Erster Irrer",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae22",
+        "additional": "1886-1970",
+        "firstName": "Emmerich",
+        "lastName": "Reimers",
+        "role": "Stimme Aus der Gruft",
+        "fullName": "Emmerich Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-09.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a385a86af2b0e29f9e8d58",
+    "uid": "e698745c-cbe7-4f14-89e3-4897bd9cae9c",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-11T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab37",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Krauss",
+        "role": "Der Mann",
+        "fullName": "Wolfgang Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme Aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a38a826af2b0e29f9ef68e",
+    "uid": "4f89f559-abe4-4379-81ed-d374302807aa",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-13T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab37",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Krauss",
+        "role": "Der Mann",
+        "fullName": "Wolfgang Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme Aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-13.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-13_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a389b96af2b0e29f9ee538",
+    "uid": "7d3c0ec5-a1d5-42d1-9dc8-14b6dde45d9a",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-15T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Der Mann, Graf Henryk genannt",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau, Maria",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Orcio (Georg Stanislaus), der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Jakob, der alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate, Verwandter des Mannes",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin, Verwandte des Mannes",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin, der Schlosskaplan",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Der Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Die Gattin des Arztes",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy, der Volksmann",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard, sein Jünger",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti, sein General",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Der Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Ein Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Ein Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a38b496af2b0e29f9f0869",
+    "uid": "4d0cf004-69ac-4168-aeb1-dbb6006a2013",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-16T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab37",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Krauss",
+        "role": "Der Mann",
+        "fullName": "Wolfgang Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Seine Frau",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme Aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a38b846af2b0e29f9f0e20",
+    "uid": "a6885c0f-354c-4252-a245-fdabe9729984",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-18T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Der Mann, Graf Henryk genannt",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau, Maria",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Orcio (Georg Stanislaus), der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Jakob, der alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate, Verwandter des Mannes",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin, Verwandte des Mannes",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin, der Schlosskaplan",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Der Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Die Gattin des Arztes",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy, der Volksmann",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard, sein Jünger",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti, sein General",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Der Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Ein Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Ein Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a38c056af2b0e29f9f1a5e",
+    "uid": "e384c5c0-5a6c-43ba-b8b4-d9695ccd586f",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-23T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Der Mann, Graf Henryk genannt",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau, Maria",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Orcio (Georg Stanislaus), der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Jakob, der alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate, Verwandter des Mannes",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin, Verwandte des Mannes",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin, der Schlosskaplan",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Der Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Die Gattin des Arztes",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy, der Volksmann",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard, sein Jünger",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti, sein General",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Der Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Ein Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Ein Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a38c366af2b0e29f9f1ea0",
+    "uid": "780e3d7f-536c-4fb6-9899-28ada0eccb8d",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-24T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Der Mann, Graf Henryk genannt",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau, Maria",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Orcio (Georg Stanislaus), der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Jakob, der alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate, Verwandter des Mannes",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin, Verwandte des Mannes",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin, der Schlosskaplan",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Der Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Die Gattin des Arztes",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy, der Volksmann",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard, sein Jünger",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti, sein General",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Der Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Ein Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Ein Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a3c2946af2b0e29fa37fb3",
+    "uid": "0b0ed2ee-dd6b-4ec6-bcda-f3cc68bc4433",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-06-26T11:00:00.000Z",
+    "season": "1935/1936",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Der Mann, Graf Henryk genannt",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau, Maria",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Orcio (Georg Stanislaus), der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Jakob, der alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate, Verwandter des Mannes",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin, Verwandte des Mannes",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Verwandte",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin, der Schlosskaplan",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Der Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Die Gattin des Arztes",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy, der Volksmann",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard, sein Jünger",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti, sein General",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Der Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Ein Baron",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Ein Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-06-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a392b16af2b0e29f9fb21d",
+    "uid": "3b9e120b-96cf-4d5d-849e-963db71f2f5f",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-09-07T11:00:00.000Z",
+    "season": "1936/1937",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab36",
+        "additional": "1884-1959",
+        "firstName": "Werner",
+        "lastName": "Krauss (Krauß)",
+        "role": "Der Mann, Graf Henryk genannt",
+        "fullName": "Werner Krauss (Krauß)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau, Maria",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Orcio (Georg Stanislaus), der Sohn",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Jakob, der alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate, Verwandter des Mannes",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin, Verwandte des Mannes",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Verwandte",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin, der Schlosskaplan",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Der Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Die Gattin des Arztes",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy, der Volksmann",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard, sein Jünger",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti, sein General",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Der Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Ein Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Ein Baron",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Ein Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen aus dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-09-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66a392bb6af2b0e29f9fb32f",
+    "uid": "e3d0e700-5703-4dfd-b2e2-59f536291819",
+    "productionId": "baf3c6c0-f770-4b10-8553-d316d2fba36e",
+    "title": "Die ungöttliche Komödie",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1936-09-09T11:00:00.000Z",
+    "season": "1936/1937",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab37",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Krauss",
+        "role": "Der Mann, Graf Henryk",
+        "fullName": "Wolfgang Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad65",
+        "additional": "1928-1953",
+        "firstName": "Elisabeth",
+        "lastName": "Ortner-Kallina (Kallina)",
+        "role": "Die Frau, Maria",
+        "fullName": "Elisabeth Ortner-Kallina (Kallina)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad41",
+        "additional": "",
+        "firstName": "Hanns",
+        "lastName": "Obonya",
+        "role": "Der Sohn, Orico",
+        "fullName": "Hanns Obonya"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Der Alte Diener",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Kinderfrau",
+        "fullName": "Lilly Karoly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Taufpate",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a678",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Burg",
+        "role": "Taufpatin",
+        "fullName": "Maria Burg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0cd",
+        "additional": "",
+        "firstName": "Wolfgang",
+        "lastName": "Thaller",
+        "role": "Verwandte",
+        "fullName": "Wolfgang Thaller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Verwandte",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f9",
+        "additional": "",
+        "firstName": "Tassilo",
+        "lastName": "Holik",
+        "role": "Verwandte",
+        "fullName": "Tassilo Holik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Pater Benjamin",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Arzt",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Seine Frau",
+        "fullName": "Maria Mayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Erster Irrer",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Zweiter Irrer",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Dritter Irrer",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Vierter Irrer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b33",
+        "additional": "1881-1970",
+        "firstName": "Ferdinand",
+        "lastName": "Onno",
+        "role": "Der Schutzengel",
+        "fullName": "Ferdinand Onno"
+      },
+      {
+        "_id": "6504166ba47588ad6024a56d",
+        "additional": "1897-1982",
+        "firstName": "Vera",
+        "lastName": "Balser-Eberle",
+        "role": "Das Mädchen",
+        "fullName": "Vera Balser-Eberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Adlerschatten",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b050",
+        "additional": "1897-1974",
+        "firstName": "Felix",
+        "lastName": "Steinböck",
+        "role": "Stimme Aus der Gruft",
+        "fullName": "Felix Steinböck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Pankracy",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b237",
+        "additional": "1901-1970",
+        "firstName": "Heinz",
+        "lastName": "Woester",
+        "role": "Leonhard",
+        "fullName": "Heinz Woester"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Bianchetti",
+        "fullName": "Armand Ozory"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Der Neophyt",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Erzbischof",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Fürst",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad8f",
+        "additional": "1880-1954",
+        "firstName": "Albert",
+        "lastName": "Paulmann",
+        "role": "Graf",
+        "fullName": "Albert Paulmann"
+      },
+      {
+        "_id": "658f087c51cd38b410089d5b",
+        "firstName": "Fred",
+        "lastName": "Steinbacher",
+        "additional": "",
+        "role": "Baron",
+        "fullName": "Fred Steinbacher"
+      },
+      {
+        "_id": "6504166ba47588ad6024aff3",
+        "additional": "1899-1965",
+        "firstName": "Reinhold",
+        "lastName": "Siegert",
+        "role": "Führer der Abteilung",
+        "fullName": "Reinhold Siegert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bauer",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024b107",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Trentin",
+        "role": "Zofe",
+        "fullName": "Marie Trentin"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9e",
+        "additional": "",
+        "firstName": "Inge",
+        "lastName": "Leddihn",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Inge Leddihn"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9f6",
+        "additional": "",
+        "firstName": "Blanka",
+        "lastName": "Hohenthal",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Blanka Hohenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab35",
+        "additional": "1905-1963",
+        "firstName": "Helmuth",
+        "lastName": "Krauss",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Helmuth Krauss"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a989",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Haeusserman",
+        "role": "Stimmen der Bösen Geister",
+        "fullName": "Ernst Haeusserman"
+      },
+      {
+        "_id": "6504166ba47588ad6024aada",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Kleiser",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Rudolf Kleiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad67",
+        "additional": "",
+        "firstName": "Armand",
+        "lastName": "Ozory",
+        "role": "Stimmen Aus Dem Wald",
+        "fullName": "Armand Ozory"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b32e",
+        "additional": "",
+        "firstName": "Franz Theodor",
+        "lastName": "Csokor",
+        "fullName": "Franz Theodor Csokor",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aed1",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Salmhofer",
+        "fullName": "Franz Salmhofer",
+        "role": "Musik"
+      },
+      {
+        "_id": "6504166ba47588ad6024b16a",
+        "additional": "Regie, Bühne",
+        "firstName": "Herbert",
+        "lastName": "Waniek",
+        "fullName": "Herbert Waniek",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a555",
+        "additional": "",
+        "firstName": "Willi",
+        "lastName": "Bahner",
+        "fullName": "Willi Bahner",
+        "role": "Bühnenbild"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaa1",
+        "additional": "",
+        "firstName": "Jan Michael",
+        "lastName": "Kedziora",
+        "fullName": "Jan Michael Kedziora",
+        "role": "Kostümbildner"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b79c",
+        "additional": "",
+        "firstName": "Zygmunt Graf",
+        "lastName": "Krasinski",
+        "fullName": "Zygmunt Graf Krasinski"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1936/1936-09-09.jpg"
+    ],
+    "comment": ""
+  }
+]

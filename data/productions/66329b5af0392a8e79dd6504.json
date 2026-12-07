@@ -1,0 +1,931 @@
+[
+  {
+    "_id": "65c619b3d3ced60fbe197576",
+    "uid": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "o. Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "10",
+    "date": "1844-06-08T12:00:00.000Z",
+    "season": "1843/1844",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a648",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Brede",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Auguste Brede"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae66",
+        "additional": "1820-1896",
+        "firstName": "Heinrich",
+        "lastName": "Richter",
+        "role": "Eduard Garnier",
+        "fullName": "Heinrich Richter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Renata",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Christophe",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51f",
+        "additional": "1797-1866, geb. Butenop",
+        "firstName": "Emilie",
+        "lastName": "Anschütz",
+        "role": "Babette",
+        "fullName": "Emilie Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Bernard",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b238",
+        "additional": "1790-1869",
+        "firstName": "Ludwig",
+        "lastName": "Wothe",
+        "role": "Goupil",
+        "fullName": "Ludwig Wothe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "Jaqueline",
+        "fullName": "Fanny Matras"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0213.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-06-08.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-06-08_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6626ca178325f47547f41271",
+    "uid": "238f2e3a-2213-46b9-a05b-b0085d075476",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "o. Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1844-06-09T10:55:00.000Z",
+    "season": "1843/1844",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a648",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Brede",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Auguste Brede"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae66",
+        "additional": "1820-1896",
+        "firstName": "Heinrich",
+        "lastName": "Richter",
+        "role": "Eduard Garnier",
+        "fullName": "Heinrich Richter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Renata",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Christophe",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51f",
+        "additional": "1797-1866, geb. Butenop",
+        "firstName": "Emilie",
+        "lastName": "Anschütz",
+        "role": "Babette",
+        "fullName": "Emilie Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Bernard",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b238",
+        "additional": "1790-1869",
+        "firstName": "Ludwig",
+        "lastName": "Wothe",
+        "role": "Goupil",
+        "fullName": "Ludwig Wothe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "Jaqueline",
+        "fullName": "Fanny Matras"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-06-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6626cb908325f47547f69c01",
+    "uid": "1e242c74-4130-4c95-9bfb-be2333bee74e",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "o. Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1844-06-12T10:55:00.000Z",
+    "season": "1843/1844",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a648",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Brede",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Auguste Brede"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae66",
+        "additional": "1820-1896",
+        "firstName": "Heinrich",
+        "lastName": "Richter",
+        "role": "Eduard Garnier",
+        "fullName": "Heinrich Richter"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Renata",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aaeb",
+        "additional": "verehel. Fichtner, 1809-1889",
+        "firstName": "Elisabeth (Betty)",
+        "lastName": "Koberwein",
+        "role": "Christophe",
+        "fullName": "Elisabeth (Betty) Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51f",
+        "additional": "1797-1866, geb. Butenop",
+        "firstName": "Emilie",
+        "lastName": "Anschütz",
+        "role": "Babette",
+        "fullName": "Emilie Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Bernard",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024b238",
+        "additional": "1790-1869",
+        "firstName": "Ludwig",
+        "lastName": "Wothe",
+        "role": "Goupil",
+        "fullName": "Ludwig Wothe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac64",
+        "additional": "1828-1878",
+        "firstName": "Fanny",
+        "lastName": "Matras",
+        "role": "Jaqueline",
+        "fullName": "Fanny Matras"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-06-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66329b5af0392a8e79dd6504",
+    "uid": "d9e2ef82-d329-4d79-b8c4-e85fc89a548c",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "o. Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-08-13T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Eduard Garnier",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Renata",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "66329a7bfddd7a426c9194c6",
+        "firstName": "Frau",
+        "lastName": "Moltke",
+        "additional": "vom herzoglichen Hoftheater zu Coburg",
+        "role": "Christophe",
+        "fullName": "Frau Moltke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51f",
+        "additional": "1797-1866, geb. Butenop",
+        "firstName": "Emilie",
+        "lastName": "Anschütz",
+        "role": "Babette",
+        "fullName": "Emilie Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bernard",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Goupil",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Jaqueline",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-08-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66335dc0f0392a8e79ec932e",
+    "uid": "03c86bdc-fc46-457c-a2ef-433ecb9eb25e",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "oder Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-08-30T11:07:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Eduard Garnier, ihr Neffe",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Renata, eine junge Waise",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Christoph, ihr Bruder",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Babette, Kammermädchen der Baronin",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bernard, Kammerdiener Eduards",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Goupil, Gastwirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Jaqueline, Auswärterin",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-08-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66375df7f0392a8e793cab0d",
+    "uid": "24cc688f-648f-4561-ad52-0b415ff1910d",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "oder Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1853-05-12T10:55:00.000Z",
+    "season": "1852/1853",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Eduard Garnier, ihr Neffe",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Renata, eine junge Waise",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b126",
+        "additional": "",
+        "firstName": "Karoline",
+        "lastName": "Vanini",
+        "role": "Christoph, ihr Bruder",
+        "fullName": "Karoline Vanini"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Babette, Kammermädchen der Baronin",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bernard, Kammerdiener Eduards",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Goupil, Gastwirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Jaqueline, Auswärterin",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1853/1853-05-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663e6941e027ead1c1854c80",
+    "uid": "fc2ad889-d9d8-4aec-8b34-5a4c9242b1c2",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "oder Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-04-12T11:07:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Eduard Garnier, ihr Neffe",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Renata, eine junge Waise",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Christoph, ihr Bruder",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Babette, Kammermädchen der Baronin",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bernard, Kammerdiener Eduards",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Goupil, Gastwirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acca",
+        "additional": "1838-1843",
+        "firstName": "Emilie",
+        "lastName": "Mittell",
+        "role": "Jaqueline, Auswärterin",
+        "fullName": "Emilie Mittell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-04-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664886dde027ead1c152e458",
+    "uid": "084310fd-749c-4f66-8088-b5c6fb2f6b5e",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "oder Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-12-09T11:07:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Eduard Garnier, ihr Neffe",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Renata, eine junge Waise",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Christoph, ihr Bruder",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae26",
+        "additional": "1780-1845",
+        "firstName": "Katharina",
+        "lastName": "Reichel",
+        "role": "Babette, Kammermädchen der Baronin",
+        "fullName": "Katharina Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bernard, Kammerdiener Eduards",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Goupil, Gastwirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Jaqueline, Auswärterin",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-12-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66488931e027ead1c1531b18",
+    "uid": "b455d6b6-c3b6-496e-8045-1f4f93889b72",
+    "productionId": "c3512ead-663e-4d0b-91d1-4d7f91e9a0ca",
+    "title": "Christophe und Renata",
+    "subtitle": "oder Die Verwaisten",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-12-20T11:07:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Baronin von Tourjagu",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Eduard Garnier, ihr Neffe",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Renata, eine junge Waise",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Christoph, ihr Bruder",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae26",
+        "additional": "1780-1845",
+        "firstName": "Katharina",
+        "lastName": "Reichel",
+        "role": "Babette, Kammermädchen der Baronin",
+        "fullName": "Katharina Reichel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bernard, Kammerdiener Eduards",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Goupil, Gastwirt",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Jaqueline, Auswärterin",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b637",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Blum",
+        "fullName": "Karl Blum",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b296",
+        "additional": "Pseud. für Laurencin, Auguste François Zephyrin dit Chapelle",
+        "firstName": "",
+        "lastName": "Auvray",
+        "fullName": " Auvray"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-12-20.jpeg"
+    ],
+    "comment": ""
+  }
+]

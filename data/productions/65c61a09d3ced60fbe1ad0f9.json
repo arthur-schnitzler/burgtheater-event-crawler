@@ -1,0 +1,549 @@
+[
+  {
+    "_id": "65c61a09d3ced60fbe1ad0f9",
+    "uid": "77a4bc78-c55a-43eb-b5bf-d4e878b12983",
+    "productionId": "77a4bc78-c55a-43eb-b5bf-d4e878b12983",
+    "title": "Ottfried",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "3",
+    "date": "1856-10-04T12:00:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Wallmuth",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Sidonie",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aee3",
+        "additional": "",
+        "firstName": "Lina",
+        "lastName": "Schäfer",
+        "role": "Agathe",
+        "fullName": "Lina Schäfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Harriet",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Schönburgk",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Brunneck",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Herr von Walden",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Herr von Rostofsky",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Eberlein",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Gottfried",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b200",
+        "additional": "geb. Pistor",
+        "firstName": "Betty",
+        "lastName": "Wintersteiner",
+        "role": "Hedwig",
+        "fullName": "Betty Wintersteiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Gertrud",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Diezmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Schulze",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Krügere",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Müller",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Krause",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ae8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Hensel",
+        "role": "Gäste",
+        "fullName": "Eduard Hensel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Gäste",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b71e",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Gutzkow",
+        "fullName": "Karl Gutzkow"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0263.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-10-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664073dae027ead1c1ae0bab",
+    "uid": "8bb6ae5c-1c9e-4909-a19e-7ad82c5e7adc",
+    "productionId": "77a4bc78-c55a-43eb-b5bf-d4e878b12983",
+    "title": "Ottfried",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-10-05T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Wallmuth",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Sidonie",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aee3",
+        "additional": "",
+        "firstName": "Lina",
+        "lastName": "Schäfer",
+        "role": "Agathe",
+        "fullName": "Lina Schäfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Harriet",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Schönburgk",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Brunneck",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Herr von Walden",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Herr von Rostofsky",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Eberlein",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Gottfried",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b200",
+        "additional": "geb. Pistor",
+        "firstName": "Betty",
+        "lastName": "Wintersteiner",
+        "role": "Hedwig",
+        "fullName": "Betty Wintersteiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Gertrud",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Diezmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Schulze",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Krügere",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Müller",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Krause",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ae8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Hensel",
+        "role": "Gäste",
+        "fullName": "Eduard Hensel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Gäste",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b71e",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Gutzkow",
+        "fullName": "Karl Gutzkow"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-10-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640797ce027ead1c1ae7e4c",
+    "uid": "6d266ebd-64c9-4227-a4aa-f6aefb2cae77",
+    "productionId": "77a4bc78-c55a-43eb-b5bf-d4e878b12983",
+    "title": "Ottfried",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-10-10T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Wallmuth",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Sidonie",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aee3",
+        "additional": "",
+        "firstName": "Lina",
+        "lastName": "Schäfer",
+        "role": "Agathe",
+        "fullName": "Lina Schäfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad96",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Paulmann",
+        "role": "Harriet",
+        "fullName": "Therese Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Graf von Schönburgk",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Baron Brunneck",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Herr von Walden",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Herr von Rostofsky",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Eberlein",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Gottfried",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b200",
+        "additional": "geb. Pistor",
+        "firstName": "Betty",
+        "lastName": "Wintersteiner",
+        "role": "Hedwig",
+        "fullName": "Betty Wintersteiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Gertrud",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Diezmann",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Schulze",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Krügere",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Müller",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Krause",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ae8",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Hensel",
+        "role": "Gäste",
+        "fullName": "Eduard Hensel"
+      },
+      {
+        "_id": "6504166ba47588ad6024b271",
+        "additional": "",
+        "firstName": "Karl Mathias",
+        "lastName": "Zwerenz",
+        "role": "Gäste",
+        "fullName": "Karl Mathias Zwerenz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b71e",
+        "additional": "",
+        "firstName": "Karl",
+        "lastName": "Gutzkow",
+        "fullName": "Karl Gutzkow"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-10-10.jpeg"
+    ],
+    "comment": ""
+  }
+]

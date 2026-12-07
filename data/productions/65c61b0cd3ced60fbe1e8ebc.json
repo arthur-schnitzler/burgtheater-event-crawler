@@ -1,0 +1,827 @@
+[
+  {
+    "_id": "65c61b0cd3ced60fbe1e8ebc",
+    "uid": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1905-09-19T12:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0411.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754307cd334071f7bdcbf0",
+    "uid": "c320d414-4338-4841-b1eb-c3002e8687fc",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-20T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675436fcd334071f7bdd60a",
+    "uid": "d540890b-cf77-4219-82a4-0fd7a6216e95",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-22T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754422cd334071f7bde720",
+    "uid": "6384d269-cffe-4cb8-a85c-f94fe68ae0d2",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-25T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-25.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675448acd334071f7bdf187",
+    "uid": "32575450-3ae5-4242-9350-80fb04495318",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-09-28T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-09-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6675452dcd334071f7be0143",
+    "uid": "9e79d591-8cd4-47dd-a226-4e93ea1db38c",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-10-01T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-10-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754633cd334071f7be1a85",
+    "uid": "78e6341f-3b98-4c57-905d-a224b51cc46d",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-10-10T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-10-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66754848cd334071f7be54b2",
+    "uid": "c3daf6d1-75bc-4b1f-bd33-a8cf3f43e5b0",
+    "productionId": "87ea28c3-6b36-41c4-aac7-240e8d74c131",
+    "title": "Der Schleier des Glücks",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-10-31T11:00:00.000Z",
+    "season": "1905/1906",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Mandarin Tschang-J",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20c",
+        "additional": "1870-1938",
+        "firstName": "Lotte",
+        "lastName": "Witt",
+        "role": "Seine Frau",
+        "fullName": "Lotte Witt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebb",
+        "additional": "",
+        "firstName": "Marianne",
+        "lastName": "Rub",
+        "role": "Sein Sohn",
+        "fullName": "Marianne Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Li-Kiang",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Tu-Fu",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59a",
+        "additional": "1844-1925",
+        "firstName": "Karl",
+        "lastName": "Baumgartner",
+        "role": "Li-Lao",
+        "fullName": "Karl Baumgartner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Tschao",
+        "fullName": "Otto Tressler"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6567c099008065850213e12b",
+        "firstName": "Theodor",
+        "lastName": "Wolff(-Jakoby)",
+        "additional": "",
+        "fullName": "Theodor Wolff(-Jakoby)",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b66e",
+        "additional": "",
+        "firstName": "Georges",
+        "lastName": "Clemenceau",
+        "fullName": "Georges Clemenceau"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-10-31.jpg"
+    ],
+    "comment": ""
+  }
+]

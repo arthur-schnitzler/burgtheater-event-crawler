@@ -1,0 +1,864 @@
+[
+  {
+    "_id": "65c61a0bd3ced60fbe1ad8c5",
+    "uid": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Erstaufführung",
+    "count": "10",
+    "date": "1857-01-03T12:00:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Waller, Besitzer einer Maschinenfabrik",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes, seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner, sein Hausfreund",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0ba",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Taglioni",
+        "role": "Käthchen, seine Frau",
+        "fullName": "Auguste Taglioni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie, Wallers Schwester",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Alfred Webster, Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Kammermädchen bei Waller",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0264.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640cd52e027ead1c1b526d9",
+    "uid": "67321b9e-9419-4725-8c70-b3c98d2a5561",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-04T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Waller",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0ba",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Taglioni",
+        "role": "Käthchen",
+        "fullName": "Auguste Taglioni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Kammermädchen",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640cdbae027ead1c1b52fc3",
+    "uid": "5a139875-619f-4108-9cf4-5c1f3c82ce7f",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-07T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Waller",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0ba",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Taglioni",
+        "role": "Käthchen",
+        "fullName": "Auguste Taglioni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Kammermädchen",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640ce1ee027ead1c1b53862",
+    "uid": "88b853ef-3480-4c85-b390-8569514d73ce",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-10T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Waller",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0ba",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Taglioni",
+        "role": "Käthchen",
+        "fullName": "Auguste Taglioni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Kammermädchen",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66412411e027ead1c1bc0cf5",
+    "uid": "dad1f15d-1f17-4ce6-8a46-3a8f048b4301",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-16T11:07:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Waller, Besitzer einer Maschinenfabrik",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes, seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner, sein Hausfreund",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0ba",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Taglioni",
+        "role": "Käthchen, seine Frau",
+        "fullName": "Auguste Taglioni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie, Wallers Schwester",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Alfred Webster, Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Kammermädchen bei Waller",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66412bf5e027ead1c1bcb383",
+    "uid": "f03ea537-6123-4740-b048-a0046ee9a83d",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-01-23T11:07:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Waller, Besitzer einer Maschinenfabrik",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes, seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner, sein Hausfreund",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0ba",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Taglioni",
+        "role": "Käthchen, seine Frau",
+        "fullName": "Auguste Taglioni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie, Wallers Schwester",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Alfred Webster, Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Kammermädchen bei Waller",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-01-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641b0f7e027ead1c1c6fd1f",
+    "uid": "0b971dd4-90db-4f2f-8cf9-56052a2f99ef",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-02-16T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Waller, Besitzer einer Maschinenfabrik",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes, seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner, sein Hausfreund",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0ba",
+        "additional": "",
+        "firstName": "Auguste",
+        "lastName": "Taglioni",
+        "role": "Käthchen, seine Frau",
+        "fullName": "Auguste Taglioni"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie, Wallers Schwester",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Alfred Webster, Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Kammermädchen bei Waller",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-02-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6642f9e9e027ead1c1e0ff8a",
+    "uid": "ee897c02-eead-46a0-b43f-a94268efa582",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-12-11T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Waller, Besitzer einer Maschinenfabrik",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes, seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner, sein Hausfreund",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Käthchen, seine Frau",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie, Wallers Schwester",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Alfred Webster, Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Kammermädchen bei Waller",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-12-11.jpeg"
+    ],
+    "comment": "Ort der Handlung: Wallers Wohnung"
+  },
+  {
+    "_id": "664310dae027ead1c1e2d604",
+    "uid": "37903121-1ba6-4cb1-9818-e32db7ad30d2",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-12-27T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Waller, Besitzer einer Maschinenfabrik",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes, seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner, sein Hausfreund",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Käthchen, seine Frau",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie, Wallers Schwester",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Alfred Webster, Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Kammermädchen bei Waller",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-12-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66445eb4e027ead1c1fd632b",
+    "uid": "c7b72801-8e37-486c-91a6-0df1df326842",
+    "productionId": "4cdb4f15-864b-4860-9fdc-ea11f49e87aa",
+    "title": "Der letzte Trumpf",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-10-04T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Waller, Besitzer einer Maschinenfabrik",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Agnes, seine Frau",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Doktor Brunner, sein Hausfreund",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8d1",
+        "additional": "",
+        "firstName": "Therese",
+        "lastName": "Grafenberg",
+        "role": "Käthchen, seine Frau",
+        "fullName": "Therese Grafenberg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Julie, Wallers Schwester",
+        "fullName": "Hermine Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Alfred Webster, Mechanikus",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Ein Kammermädchen bei Waller",
+        "fullName": "Betty Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5db",
+        "additional": "Pseud. f. Alexander Viktor Zechmeister",
+        "firstName": "Alexander",
+        "lastName": "Wilhelmi",
+        "fullName": "Alexander Wilhelmi"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-10-04.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-10-04_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

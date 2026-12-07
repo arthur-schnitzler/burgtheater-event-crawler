@@ -1,0 +1,621 @@
+[
+  {
+    "_id": "65c61b48d3ced60fbe1f6430",
+    "uid": "4b69d70d-b7dc-44f2-ab87-099779f40d8a",
+    "productionId": "4b69d70d-b7dc-44f2-ab87-099779f40d8a",
+    "title": "Die Ahnfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "6",
+    "date": "1915-05-13T12:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Borotin",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bertha",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Jaromir",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Boleslav",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Günther",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hauptmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Soldat",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ahnfrau",
+        "fullName": "Angela Helm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0446.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-05-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d0a61cd334071f75f25ed",
+    "uid": "2afbe333-1d4f-41b4-917d-d38879b14849",
+    "productionId": "4b69d70d-b7dc-44f2-ab87-099779f40d8a",
+    "title": "Die Ahnfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-05-22T11:00:00.000Z",
+    "season": "1914/1915",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Borotin",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bertha",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Jaromir",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Boleslav",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Günther",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hauptmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Soldat",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ahnfrau",
+        "fullName": "Angela Helm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-05-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d3260cd334071f762b597",
+    "uid": "be8cf77e-18b0-4175-95c9-1afc3dfe4fb0",
+    "productionId": "4b69d70d-b7dc-44f2-ab87-099779f40d8a",
+    "title": "Die Ahnfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1915-11-01T11:00:00.000Z",
+    "season": "1915/1916",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024adc3",
+        "additional": "1859-1916",
+        "firstName": "Ernst",
+        "lastName": "Pittschau",
+        "role": "Graf Zdenko von Borotin",
+        "fullName": "Ernst Pittschau"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bertha, seine Tochter",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Jaromir",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Boleslav",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Günther, Kastellan",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Ein Hauptmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Ein Soldat",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Die Ahnfrau des Hauses Borotin",
+        "fullName": "Angela Helm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1915/1915-11-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d8d44cd334071f76b2922",
+    "uid": "2ea77bef-aebe-4e69-8931-3355fcc33a2f",
+    "productionId": "4b69d70d-b7dc-44f2-ab87-099779f40d8a",
+    "title": "Die Ahnfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1917-01-31T11:00:00.000Z",
+    "season": "1916/1917",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Borotin",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bertha",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Jaromir",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Boleslav",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Günther",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hauptmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Soldat",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ahnfrau",
+        "fullName": "Angela Helm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1917/1917-01-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667d0b0ccd334071f75f3400",
+    "uid": "26ea6e1c-68c2-4b89-aba1-faaafd9219fc",
+    "productionId": "4b69d70d-b7dc-44f2-ab87-099779f40d8a",
+    "title": "Die Ahnfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1918-11-01T11:00:00.000Z",
+    "season": "1918/1919",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Borotin",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bertha",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Jaromir",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Boleslav",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Günther",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hauptmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Soldat",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ahnfrau",
+        "fullName": "Angela Helm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1918/1918-11-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667ed37ccd334071f785c3c7",
+    "uid": "e5fe8be4-5d38-4d25-9e6e-4a76aef1b6a9",
+    "productionId": "4b69d70d-b7dc-44f2-ab87-099779f40d8a",
+    "title": "Die Ahnfrau",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1919-11-06T11:00:00.000Z",
+    "season": "1919/1920",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Borotin",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Bertha",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a87e",
+        "additional": "1877-1955",
+        "firstName": "Alfred",
+        "lastName": "Gerasch",
+        "role": "Jaromir",
+        "fullName": "Alfred Gerasch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9c9",
+        "additional": "1877-1966",
+        "firstName": "Hofrat Franz",
+        "lastName": "Herterich",
+        "role": "Boleslav",
+        "fullName": "Hofrat Franz Herterich"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Günther",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Hauptmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Soldat",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a99a",
+        "additional": "1911-1923",
+        "firstName": "Angela",
+        "lastName": "Helm",
+        "role": "Ahnfrau",
+        "fullName": "Angela Helm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1919/1919-11-06.jpg"
+    ],
+    "comment": ""
+  }
+]

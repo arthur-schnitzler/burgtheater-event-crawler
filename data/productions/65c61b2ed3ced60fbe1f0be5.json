@@ -1,0 +1,893 @@
+[
+  {
+    "_id": "65c61b2ed3ced60fbe1f0be5",
+    "uid": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "productionId": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "title": "Ein Lustspiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "7",
+    "date": "1911-01-21T12:00:00.000Z",
+    "season": "1910/1911",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Franziska Hainwald, eine junge reiche Witwe",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Ernestine, ihre Freundin",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Brömser, Gerichtsrat außer Diensten",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Karl Fichtenau, sein Neffe",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Bergheim, Musikdirektor",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Doktor West, Advokat",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Frau Waltrop, Hausbesitzerin",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agnes, ihre Nichte",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b166",
+        "additional": "",
+        "firstName": "Erich",
+        "lastName": "Walter",
+        "role": "Tümpel, Aufwärter",
+        "fullName": "Erich Walter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Luchs, Diener bei Frau Hainwald",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad21",
+        "additional": "",
+        "firstName": "Emma von",
+        "lastName": "Nollendorf",
+        "role": "Dienstmädchen",
+        "fullName": "Emma von Nollendorf"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0432.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-01-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6679d94ecd334071f71c62f6",
+    "uid": "7b609020-33ce-4fd0-ad8a-d6f4de93b57c",
+    "productionId": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "title": "Ein Lustspiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1911-01-26T11:00:00.000Z",
+    "season": "1910/1911",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Franziska Hainwald",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Ernestine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Brömser",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Fichtenau",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Bergheim",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Dr. West",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Frau Waltrop",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agnes",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b166",
+        "additional": "",
+        "firstName": "Erich",
+        "lastName": "Walter",
+        "role": "Tümpel",
+        "fullName": "Erich Walter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Luchs",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad21",
+        "additional": "",
+        "firstName": "Emma von",
+        "lastName": "Nollendorf",
+        "role": "Dienstmädchen",
+        "fullName": "Emma von Nollendorf"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-01-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667a8cc1cd334071f72a8cc2",
+    "uid": "3af2a0e2-103e-4dae-8270-2d486a27cd5e",
+    "productionId": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "title": "Ein Lustspiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1911-02-19T11:00:00.000Z",
+    "season": "1910/1911",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Franziska Hainwald",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Ernestine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Brömser",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Fichtenau",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Bergheim",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Dr. West",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Frau Waltrop",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agnes",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b166",
+        "additional": "",
+        "firstName": "Erich",
+        "lastName": "Walter",
+        "role": "Tümpel",
+        "fullName": "Erich Walter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Luchs",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad21",
+        "additional": "",
+        "firstName": "Emma von",
+        "lastName": "Nollendorf",
+        "role": "Dienstmädchen",
+        "fullName": "Emma von Nollendorf"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-02-19.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-02-19_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667a7147cd334071f7281913",
+    "uid": "e0f91b06-d090-462d-ad3e-e698a8998d1c",
+    "productionId": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "title": "Ein Lustspiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1911-05-22T11:00:00.000Z",
+    "season": "1910/1911",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Franziska Hainwald",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Ernestine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Brömser",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Fichtenau",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Bergheim",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Dr. West",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Frau Waltrop",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agnes",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024b166",
+        "additional": "",
+        "firstName": "Erich",
+        "lastName": "Walter",
+        "role": "Tümpel",
+        "fullName": "Erich Walter"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Luchs",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad21",
+        "additional": "",
+        "firstName": "Emma von",
+        "lastName": "Nollendorf",
+        "role": "Dienstmädchen",
+        "fullName": "Emma von Nollendorf"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-05-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667a7792cd334071f728a9cd",
+    "uid": "06698528-8d6b-434b-8156-6eb019112b3d",
+    "productionId": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "title": "Ein Lustspiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1911-09-07T11:00:00.000Z",
+    "season": "1911/1912",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Franziska Hainwald",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Ernestine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Brömser",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Fichtenau",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Bergheim",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Dr. West",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Frau Waltrop",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agnes",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Tümpel",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Luchs",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad21",
+        "additional": "",
+        "firstName": "Emma von",
+        "lastName": "Nollendorf",
+        "role": "Dienstmädchen",
+        "fullName": "Emma von Nollendorf"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-09-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667ab6d3cd334071f72e60c3",
+    "uid": "9e251175-c95d-49f3-8968-b3861c62d0a4",
+    "productionId": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "title": "Ein Lustspiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1911-12-22T11:00:00.000Z",
+    "season": "1911/1912",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Franziska Hainwald",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Ernestine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Brömser",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Fichtenau",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Bergheim",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Dr. West",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Frau Waltrop",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agnes",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Tümpel",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Luchs",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad21",
+        "additional": "",
+        "firstName": "Emma von",
+        "lastName": "Nollendorf",
+        "role": "Dienstmädchen",
+        "fullName": "Emma von Nollendorf"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1911/1911-12-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667a755dcd334071f7287715",
+    "uid": "c6a10d23-8cb9-4d79-8601-6703b0ea8c60",
+    "productionId": "937d18bc-276e-4bd4-ad0f-fb87822f797a",
+    "title": "Ein Lustspiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1912-02-20T11:00:00.000Z",
+    "season": "1911/1912",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ad6c",
+        "additional": "1910-1923",
+        "firstName": "Susanne",
+        "lastName": "Osten",
+        "role": "Franziska Hainwald",
+        "fullName": "Susanne Osten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Ernestine",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Brömser",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Fichtenau",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Bergheim",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a81e",
+        "additional": "1876-1942",
+        "firstName": "Eugen",
+        "lastName": "Frank",
+        "role": "Dr. West",
+        "fullName": "Eugen Frank"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Frau Waltrop",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Agnes",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Tümpel",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Luchs",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad21",
+        "additional": "",
+        "firstName": "Emma von",
+        "lastName": "Nollendorf",
+        "role": "Dienstmädchen",
+        "fullName": "Emma von Nollendorf"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1912/1912-02-20.jpg"
+    ],
+    "comment": ""
+  }
+]

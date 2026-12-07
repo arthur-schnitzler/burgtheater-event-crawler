@@ -1,0 +1,73 @@
+[
+  {
+    "_id": "65c61acbd3ced60fbe1d9b6b",
+    "uid": "20f4b232-bc99-4532-aa3d-c9a8e6fa18ba",
+    "productionId": "20f4b232-bc99-4532-aa3d-c9a8e6fa18ba",
+    "title": "Der Präsident",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "1",
+    "date": "1893-02-09T12:00:00.000Z",
+    "season": "1892/1893",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Elmhorn",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aee0",
+        "additional": "1862-1948",
+        "firstName": "Wilhelmine",
+        "lastName": "Sandrock",
+        "role": "Seine Frau",
+        "fullName": "Wilhelmine Sandrock"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Walter",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Weber",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a863",
+        "additional": "1863-1900",
+        "firstName": "Carl",
+        "lastName": "Fuchs",
+        "role": "David",
+        "fullName": "Carl Fuchs"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "65667c110080658502fba5d0",
+        "firstName": "Wilhelm",
+        "lastName": "Kläger",
+        "additional": "",
+        "fullName": "Wilhelm Kläger"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0373.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-02-09.jpg"
+    ],
+    "comment": ""
+  }
+]

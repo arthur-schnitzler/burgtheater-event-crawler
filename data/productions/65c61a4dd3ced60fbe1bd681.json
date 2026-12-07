@@ -1,0 +1,1334 @@
+[
+  {
+    "_id": "65c61a4dd3ced60fbe1bd681",
+    "uid": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "15",
+    "date": "1868-11-13T12:00:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lucie",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener Bei Didier",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0297.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-11-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f2498e027ead1c1dcc7fd",
+    "uid": "c599c20b-ee83-46a8-a818-ad6d0001efaf",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-11-14T11:07:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lucie",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener Bei Didier",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-11-14.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f250be027ead1c1dcd26a",
+    "uid": "6c0632fa-be8f-42e8-84b0-02dbe0e11d9f",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-11-16T11:07:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lucie",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener Bei Didier",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-11-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f42b7e027ead1c1df5cfa",
+    "uid": "434b17b2-4804-4f8a-b973-2538d0b1a3b2",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-11-19T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lucie",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener Bei Didier",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-11-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f4fdee027ead1c1e0748b",
+    "uid": "0603bc74-355e-4fb2-a6af-0b22f8809fb9",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-12-02T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "655c21f60080658502c8967e",
+        "firstName": "Louisabeth",
+        "lastName": "Röckel",
+        "additional": "verehel. Mathes; 1841-1913",
+        "role": "Lucie",
+        "fullName": "Louisabeth Röckel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a666",
+        "additional": "1809-1873",
+        "firstName": "Josef",
+        "lastName": "Buel",
+        "role": "Diener Bei Didier",
+        "fullName": "Josef Buel"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-12-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664f3594e027ead1c1de3a98",
+    "uid": "9479d678-0843-4a62-bfc2-29dfbe265942",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1869-07-19T10:55:00.000Z",
+    "season": "1868/1869",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac60",
+        "additional": "geb. Röckel",
+        "firstName": "Louisabeth",
+        "lastName": "Mathes",
+        "role": "Lucie",
+        "fullName": "Louisabeth Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-07-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664fb79ae027ead1c1e93e44",
+    "uid": "2262b2d8-5617-4c56-8690-c6e75acd6b65",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1869-12-06T10:55:00.000Z",
+    "season": "1869/1870",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac60",
+        "additional": "geb. Röckel",
+        "firstName": "Louisabeth",
+        "lastName": "Mathes",
+        "role": "Lucie",
+        "fullName": "Louisabeth Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-12-06.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1869/1869-12-06_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6651c1fd4e11902147e53048",
+    "uid": "8002cc53-9bd0-40fe-a923-07a785e1012b",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1870-11-28T10:55:00.000Z",
+    "season": "1870/1871",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac60",
+        "additional": "geb. Röckel",
+        "firstName": "Louisabeth",
+        "lastName": "Mathes",
+        "role": "Lucie",
+        "fullName": "Louisabeth Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1870/1870-11-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6651e85a4e11902147e858ac",
+    "uid": "12d09586-380c-4b0b-9dcd-f6f5d011fa6b",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1871-03-09T10:55:00.000Z",
+    "season": "1870/1871",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac60",
+        "additional": "geb. Röckel",
+        "firstName": "Louisabeth",
+        "lastName": "Mathes",
+        "role": "Lucie",
+        "fullName": "Louisabeth Mathes"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1871/1871-03-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665232d84e11902147ee8623",
+    "uid": "f7fae9bb-6e1a-441e-bfba-638e90cf04bd",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1871-09-20T10:55:00.000Z",
+    "season": "1871/1872",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Lucie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a869",
+        "additional": "1844-1917",
+        "firstName": "Cäsar",
+        "lastName": "Galster",
+        "role": "Henri",
+        "fullName": "Cäsar Galster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1871/1871-09-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66538a684e1190214709443e",
+    "uid": "50a5cea2-5b49-4214-b220-fedde49e087f",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1873-05-08T10:55:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b15",
+        "additional": "1848-1920",
+        "firstName": "Antonie",
+        "lastName": "Janisch",
+        "role": "Lucie",
+        "fullName": "Antonie Janisch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a869",
+        "additional": "1844-1917",
+        "firstName": "Cäsar",
+        "lastName": "Galster",
+        "role": "Henri",
+        "fullName": "Cäsar Galster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1873/1873-05-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6654defc4e11902147251656",
+    "uid": "051987ca-9afa-4d16-b934-051af386bd82",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1874-08-27T10:55:00.000Z",
+    "season": "1873/1874",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a675",
+        "additional": "auch Jeanne",
+        "firstName": "Johanna",
+        "lastName": "Buska",
+        "role": "Lucie",
+        "fullName": "Johanna Buska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Maurin",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1874/1874-08-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655c2b54e119021473742a0",
+    "uid": "683c2c46-e344-40d0-a6f0-e8480e54078c",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1875-06-03T10:55:00.000Z",
+    "season": "1874/1875",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a675",
+        "additional": "auch Jeanne",
+        "firstName": "Johanna",
+        "lastName": "Buska",
+        "role": "Lucie",
+        "fullName": "Johanna Buska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Henri",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac02",
+        "additional": "1793-1816",
+        "firstName": "August",
+        "lastName": "Lippert",
+        "role": "Maurin",
+        "fullName": "August Lippert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1875/1875-06-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655ce774e119021473845e9",
+    "uid": "0e6f0e14-02f5-4253-bea5-aff3f6336de2",
+    "productionId": "3c174d12-6d45-4529-960e-5ec37dd3bb18",
+    "title": "Didier",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1875-08-27T10:55:00.000Z",
+    "season": "1874/1875",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Didier",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Raimond",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a675",
+        "additional": "auch Jeanne",
+        "firstName": "Johanna",
+        "lastName": "Buska",
+        "role": "Lucie",
+        "fullName": "Johanna Buska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Henri",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac02",
+        "additional": "1793-1816",
+        "firstName": "August",
+        "lastName": "Lippert",
+        "role": "Maurin",
+        "fullName": "August Lippert"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener Bei Raimond",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Diener Bei Didier",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b82c",
+        "additional": "Pseud. f. Elisabeth Branitz",
+        "firstName": "Betty",
+        "lastName": "Paoli",
+        "fullName": "Betty Paoli",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2ce",
+        "additional": "",
+        "firstName": "Pierre",
+        "lastName": "Berton",
+        "fullName": "Pierre Berton"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1875/1875-08-27.jpeg"
+    ],
+    "comment": ""
+  }
+]

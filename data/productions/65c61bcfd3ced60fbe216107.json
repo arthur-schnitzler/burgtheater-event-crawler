@@ -1,0 +1,955 @@
+[
+  {
+    "_id": "65c61bcfd3ced60fbe216107",
+    "uid": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "10",
+    "date": "1930-02-02T12:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Anselm",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0528.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-02-02.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-02-02_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66950a5d6af2b0e29f74f912",
+    "uid": "7b9cc769-3904-4006-86d9-21fb088bd239",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-02-05T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Anselm",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-02-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66950ca26af2b0e29f752ce0",
+    "uid": "ed5e2aeb-7a53-48d6-9598-43554400cad5",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-02-09T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Anselm",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-02-09.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-02-09_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66950dc16af2b0e29f754571",
+    "uid": "b6ab25eb-d026-458f-87e2-468438e26983",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-02-12T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Anselm",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-02-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66950ddb6af2b0e29f754782",
+    "uid": "8e533c4a-d221-4196-ad52-0486cba13168",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-02-13T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Anselm",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-02-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6695204f6af2b0e29f76e027",
+    "uid": "38145583-1fd8-47a9-85d5-9f3944c31595",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-03-06T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Anselm",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-03-06.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669587a66af2b0e29f7f9263",
+    "uid": "96ffcefd-d592-499e-93ba-e89d536cda50",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-05-05T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Anselm",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-05-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66958bfd6af2b0e29f7fe8d1",
+    "uid": "7303727e-27c4-4f35-afd3-bd357e7e5be3",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-05-12T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Anselm",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-05-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66958d3c6af2b0e29f80012a",
+    "uid": "0b5c4b06-59f5-4306-8c36-98ca5d76d8f4",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-05-13T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Anselm",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-05-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66958f046af2b0e29f802501",
+    "uid": "f97d6e56-89b5-41a1-8051-99ed54876436",
+    "productionId": "b8088953-0e5c-42d9-af8e-f56fe9b3be9d",
+    "title": "Paracelsus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1930-05-19T11:00:00.000Z",
+    "season": "1929/1930",
+    "cast": [
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Cyprian",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Justina",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Cäcilia",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Doktor Copus",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "651691d696c724dc0090cc1b",
+        "firstName": "Philipp von",
+        "lastName": "Zeska",
+        "additional": "1920-",
+        "role": "Anselm",
+        "fullName": "Philipp von Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Paracelsus",
+        "fullName": "Raoul Aslan"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024a89c",
+        "additional": "1878-1974",
+        "firstName": "Prof. Remigius",
+        "lastName": "Geyling",
+        "fullName": "Prof. Remigius Geyling",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b892",
+        "additional": "",
+        "firstName": "Arthur",
+        "lastName": "Schnitzler",
+        "fullName": "Arthur Schnitzler"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1930/1930-05-19.jpg"
+    ],
+    "comment": ""
+  }
+]

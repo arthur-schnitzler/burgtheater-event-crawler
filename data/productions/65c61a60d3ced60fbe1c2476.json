@@ -1,0 +1,111 @@
+[
+  {
+    "_id": "65c61a60d3ced60fbe1c2476",
+    "uid": "52ecd544-ad27-491b-9ed8-ec98dc0438a4",
+    "productionId": "52ecd544-ad27-491b-9ed8-ec98dc0438a4",
+    "title": "Die Troglodyten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "2",
+    "date": "1873-03-19T12:00:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Otto von Saarstein",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Baronin",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Gottlieb, Kutscher",
+        "fullName": "Hermann Schöne"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b40b",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Hold",
+        "fullName": "Josef Hold"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0308.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1873/1873-03-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66536cb74e1190214706db7c",
+    "uid": "bfcc308d-f64e-45b4-a837-79cbb77a57d9",
+    "productionId": "52ecd544-ad27-491b-9ed8-ec98dc0438a4",
+    "title": "Die Troglodyten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1873-03-20T10:55:00.000Z",
+    "season": "1872/1873",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Otto von Saarstein",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Baronin",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Gottlieb, Kutscher",
+        "fullName": "Hermann Schöne"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b40b",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Hold",
+        "fullName": "Josef Hold"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1873/1873-03-20.jpeg"
+    ],
+    "comment": ""
+  }
+]

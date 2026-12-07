@@ -1,0 +1,943 @@
+[
+  {
+    "_id": "65c61a1cd3ced60fbe1b1e27",
+    "uid": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "10",
+    "date": "1860-05-04T12:00:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0273.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66461fdce027ead1c12132e6",
+    "uid": "baaf67f5-cf16-4f8f-9722-9837ae78c12d",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-05-05T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66462239e027ead1c12168e1",
+    "uid": "43dcd413-7eba-405d-91a5-9226e5bcf6ca",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-05-08T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66462392e027ead1c1218933",
+    "uid": "35b24ab5-85b2-4da5-bcaf-8b1475e98e60",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-05-11T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66462729e027ead1c121dc36",
+    "uid": "e1f9ae16-ce81-4618-ba2e-c758ea97ee72",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-05-18T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66462a46e027ead1c12225c8",
+    "uid": "082b02c2-48dd-46b1-b029-41de1fea4c63",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-05-25T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66462b7be027ead1c122424d",
+    "uid": "fb787380-be58-4199-ab60-5de4d7ab1d8b",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-05-30T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-05-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66463f47e027ead1c123e242",
+    "uid": "4bd62fac-3048-4c63-9a03-17fc14976cb5",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-06-04T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-06-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664646cee027ead1c1248ddc",
+    "uid": "5daaee73-c04c-45c5-b651-0537c0ad385c",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-06-19T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Frau Raben",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-06-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6648858de027ead1c152c47a",
+    "uid": "d418f4ff-a199-48cd-b2d0-681c324690ad",
+    "productionId": "106337aa-3b5d-44fe-b011-044ced76ce50",
+    "title": "Die Stiefmutter",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-12-05T11:07:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Herr von Sternfels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Leonore",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Karl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Marie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Oswald",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Berger",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1c2",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Wetzel-Negro",
+        "role": "Frau Raben",
+        "fullName": "Ernestine Wetzel-Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Johann",
+        "fullName": "Johann Baptist Verstl"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-12-05.jpeg"
+    ],
+    "comment": ""
+  }
+]

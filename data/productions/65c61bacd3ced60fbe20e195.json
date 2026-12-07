@@ -1,0 +1,4561 @@
+[
+  {
+    "_id": "65c61bacd3ced60fbe20e195",
+    "uid": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "22",
+    "date": "1927-02-03T12:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0511.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e3f5a6af2b0e29fea0275",
+    "uid": "f8aa0427-5144-4021-ab36-9ae2062b1548",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-02-05T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Königin",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e3fff6af2b0e29fea106e",
+    "uid": "b633589f-1405-4c8c-83a7-40cbc7ff8026",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-02-06T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Königin",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-06.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-06_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e433f6af2b0e29fea5568",
+    "uid": "af615cad-dc70-4333-b243-d853df7bd7f9",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-02-13T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-13.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-13_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e445c6af2b0e29fea6d4c",
+    "uid": "9d30efa7-5d19-49f8-9058-d6c520ad19ef",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-02-16T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e45916af2b0e29fea886e",
+    "uid": "df089700-3585-4b3f-9a60-b36d7341458f",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-02-19T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e47e16af2b0e29feab85a",
+    "uid": "fda223ec-15d9-4d41-9975-92561af005ff",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-02-24T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e49c36af2b0e29feadf18",
+    "uid": "3c167b90-7d2e-47a7-9f0e-af4147f67e92",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-02-27T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-27.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-02-27_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e4cfb6af2b0e29feb21b9",
+    "uid": "3208d6ec-51ad-41cc-b8be-5d783331a1f5",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-03-05T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-03-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e51186af2b0e29feb78d5",
+    "uid": "e69e96ca-0414-4708-8ea1-0914619a55b8",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-03-12T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-03-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e546b6af2b0e29febcad5",
+    "uid": "a7b2b2a1-f645-474a-bc6a-45523eefd4fe",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-03-18T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Richard",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Reisse",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Königin",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-03-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e5a226af2b0e29fec48dd",
+    "uid": "04ae1890-b8c3-4ec0-8af2-85947289cfa4",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-03-20T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-03-20.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-03-20_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e5c116af2b0e29fec7351",
+    "uid": "9d531d09-e4ab-4463-ba62-6238fba3bb8f",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-03-26T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Königin",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-03-26.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e60836af2b0e29fecdbe1",
+    "uid": "1cf47b3a-01dc-47e8-80da-9140e1f996a3",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-04-01T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Graf Murrey",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-04-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e62516af2b0e29fed04fa",
+    "uid": "9e911b60-0481-450b-8d81-8a411c74b838",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-04-04T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Graf Murrey",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Der Zweite Mann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Reisse",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-04-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e62826af2b0e29fed0997",
+    "uid": "038ec287-1e24-4d44-be91-22b947d80edc",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-04-05T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Fereol",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Graf Murrey",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeab",
+        "additional": "1924-1927",
+        "firstName": "Franz",
+        "lastName": "Rubesch",
+        "role": "Luzac",
+        "fullName": "Franz Rubesch"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Königin",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-04-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e65076af2b0e29fed4827",
+    "uid": "8954d4e1-23e0-4e66-b077-247f443d901d",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-04-12T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Fereol",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Graf Murrey",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeab",
+        "additional": "1924-1927",
+        "firstName": "Franz",
+        "lastName": "Rubesch",
+        "role": "Luzac",
+        "fullName": "Franz Rubesch"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Siblet",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Der Zweite Mann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Reisse",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-04-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668e81a46af2b0e29fefc4f1",
+    "uid": "4a1f5b8d-962a-46cb-9100-89dc4f90a30a",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-05-12T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Graf Murrey",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024aeab",
+        "additional": "1924-1927",
+        "firstName": "Franz",
+        "lastName": "Rubesch",
+        "role": "Luzac",
+        "fullName": "Franz Rubesch"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13e",
+        "additional": "1904-1972",
+        "firstName": "Eduard",
+        "lastName": "Volters",
+        "role": "Der Zweite Mann",
+        "fullName": "Eduard Volters"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Reisse",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab22",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Korten",
+        "role": "Madeleine",
+        "fullName": "Maria Korten"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-05-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668f8bf96af2b0e29f04ca19",
+    "uid": "9e41d1ce-575b-4f4c-bd9d-3e42ad89e8f3",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-05-20T11:00:00.000Z",
+    "season": "1926/1927",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "658220e851cd38b410e34a7f",
+        "firstName": "Hanns",
+        "lastName": "König",
+        "additional": "1924-1927",
+        "role": "Luzac",
+        "fullName": "Hanns König"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Reisse",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-05-20.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "668fb7926af2b0e29f08adf1",
+    "uid": "87c0c0f9-c542-4419-a0cd-1ae9414cd68c",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1927-10-10T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Fereol",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Luzac",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Siblet",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fiorigny",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Reisse",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa88",
+        "additional": "1885-1971",
+        "firstName": "Lilly",
+        "lastName": "Karoly",
+        "role": "Eine Frau",
+        "fullName": "Lilly Karoly"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1927/1927-10-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6691645b6af2b0e29f2bb009",
+    "uid": "dd8afc12-b8b4-4b45-9e13-43e056e779d8",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-02-05T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Luzac",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Richard",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Siblet",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Der Zweite Mann",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Kanzleichef",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Reisse",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1eb",
+        "additional": "1882-1958",
+        "firstName": "Gisela",
+        "lastName": "Wilke",
+        "role": "Jeanne",
+        "fullName": "Gisela Wilke"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-05.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-05_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669146fb6af2b0e29f2927d0",
+    "uid": "796d361a-2aca-4af6-962b-183c296d874d",
+    "productionId": "f89c2b7d-77f5-4cc5-a7f6-dd37079591cd",
+    "title": "Der Diktator",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1928-02-16T11:00:00.000Z",
+    "season": "1927/1928",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Denis",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a510",
+        "additional": "1888-1968",
+        "firstName": "Ludwig",
+        "lastName": "Andersen",
+        "role": "Fereol",
+        "fullName": "Ludwig Andersen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Der König",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a710",
+        "additional": "1858-1929",
+        "firstName": "Max",
+        "lastName": "Devrient",
+        "role": "Graf Murrey",
+        "fullName": "Max Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Mottele",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Bischof",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Luzac",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a778",
+        "additional": "1919-1938, 1945-1981",
+        "firstName": "Karl",
+        "lastName": "Eidlitz",
+        "role": "Richard",
+        "fullName": "Karl Eidlitz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Siblet",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa16",
+        "additional": "1887-1945",
+        "firstName": "Walter",
+        "lastName": "Huber",
+        "role": "Fiorigny",
+        "fullName": "Walter Huber"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Der Erste Mann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Der Zweite Mann",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Der Kammerherr",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kanzleichef",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Reisse",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024b211",
+        "additional": "1881-1972",
+        "firstName": "Else",
+        "lastName": "Wohlgemuth",
+        "role": "Königin",
+        "fullName": "Else Wohlgemuth"
+      },
+      {
+        "_id": "656cd92a00806585023581ab",
+        "firstName": "Auguste",
+        "lastName": "Pünkösdy",
+        "additional": "1890-1967",
+        "role": "Madeleine",
+        "fullName": "Auguste Pünkösdy"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Jeanne",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac90",
+        "additional": "1877-1958",
+        "firstName": "Maria",
+        "lastName": "Mayer",
+        "role": "Eine Frau",
+        "fullName": "Maria Mayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "fullName": "Albert Heine",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d0",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Feist",
+        "fullName": "Hans Feist",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae85",
+        "additional": "Bühne",
+        "firstName": "Alfred",
+        "lastName": "Roller",
+        "fullName": "Alfred Roller",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b867",
+        "additional": "",
+        "firstName": "Jules",
+        "lastName": "Romains",
+        "fullName": "Jules Romains"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1928/1928-02-16.jpg"
+    ],
+    "comment": ""
+  }
+]

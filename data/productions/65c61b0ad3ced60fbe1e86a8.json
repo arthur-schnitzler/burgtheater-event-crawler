@@ -1,0 +1,724 @@
+[
+  {
+    "_id": "65c61b0ad3ced60fbe1e86a8",
+    "uid": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "productionId": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "title": "Ein Hut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "7",
+    "date": "1905-02-10T12:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gonzalés",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Stefanie",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad3e",
+        "additional": "1881-1947",
+        "firstName": "Aurel",
+        "lastName": "Nowotny",
+        "role": "Rodricourt",
+        "fullName": "Aurel Nowotny"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Amadé",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Henriette",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Portier",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Uhrmacher",
+        "fullName": "Ferdinand Kracher"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3b4",
+        "additional": "",
+        "firstName": "Delphine de",
+        "lastName": "Girardin",
+        "fullName": "Delphine de Girardin"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0410.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-02-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66748184cd334071f7aec5b6",
+    "uid": "a33cf395-bdeb-4efa-82ea-bd545979d4b5",
+    "productionId": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "title": "Ein Hut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-02-16T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gonzalés",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Stefanie",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad3e",
+        "additional": "1881-1947",
+        "firstName": "Aurel",
+        "lastName": "Nowotny",
+        "role": "Rodricourt",
+        "fullName": "Aurel Nowotny"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Amadé",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Henriette",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Portier",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Uhrmacher",
+        "fullName": "Ferdinand Kracher"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3b4",
+        "additional": "",
+        "firstName": "Delphine de",
+        "lastName": "Girardin",
+        "fullName": "Delphine de Girardin"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-02-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667489accd334071f7af6c5f",
+    "uid": "15fe8cac-9e80-4df4-8fdc-f3c174446f2a",
+    "productionId": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "title": "Ein Hut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-03-01T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gonzalés",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Stefanie",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad3e",
+        "additional": "1881-1947",
+        "firstName": "Aurel",
+        "lastName": "Nowotny",
+        "role": "Rodricourt",
+        "fullName": "Aurel Nowotny"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Amadé",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Henriette",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Portier",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Uhrmacher",
+        "fullName": "Ferdinand Kracher"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3b4",
+        "additional": "",
+        "firstName": "Delphine de",
+        "lastName": "Girardin",
+        "fullName": "Delphine de Girardin"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-03-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66749553cd334071f7b05c32",
+    "uid": "ff0dda64-6e5c-4a3f-978a-f014a84da613",
+    "productionId": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "title": "Ein Hut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-03-19T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gonzalés",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Stefanie",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad3e",
+        "additional": "1881-1947",
+        "firstName": "Aurel",
+        "lastName": "Nowotny",
+        "role": "Rodricourt",
+        "fullName": "Aurel Nowotny"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Amadé",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Henriette",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024aebc",
+        "additional": "1856-1942",
+        "firstName": "Otto",
+        "lastName": "Rub",
+        "role": "Portier",
+        "fullName": "Otto Rub"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Uhrmacher",
+        "fullName": "Ferdinand Kracher"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3b4",
+        "additional": "",
+        "firstName": "Delphine de",
+        "lastName": "Girardin",
+        "fullName": "Delphine de Girardin"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-03-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667437efcd334071f7a880db",
+    "uid": "b0d7a22a-0858-42d6-9406-7e04823b4060",
+    "productionId": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "title": "Ein Hut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-04-04T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gonzalés",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Stefanie, dessen Gattin",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad3e",
+        "additional": "1881-1947",
+        "firstName": "Aurel",
+        "lastName": "Nowotny",
+        "role": "Rodricourt, dessen Vetter",
+        "fullName": "Aurel Nowotny"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Amadé, Bedienter bei Gonzalés",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Henriette, Kammermädchen bei Gonzalés",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Portier",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Uhrmacher",
+        "fullName": "Ferdinand Kracher"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3b4",
+        "additional": "",
+        "firstName": "Delphine de",
+        "lastName": "Girardin",
+        "fullName": "Delphine de Girardin"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-04-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66743adacd334071f7a8c3a0",
+    "uid": "0b2a9ab5-79a3-4de2-a1cd-f20fa2c283db",
+    "productionId": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "title": "Ein Hut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-04-13T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gonzalés",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Stefanie, dessen Gattin",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad3e",
+        "additional": "1881-1947",
+        "firstName": "Aurel",
+        "lastName": "Nowotny",
+        "role": "Rodricourt, dessen Vetter",
+        "fullName": "Aurel Nowotny"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Amadé, Bedienter bei Gonzalés",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Henriette, Kammermädchen bei Gonzalés",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Portier",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Uhrmacher",
+        "fullName": "Ferdinand Kracher"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3b4",
+        "additional": "",
+        "firstName": "Delphine de",
+        "lastName": "Girardin",
+        "fullName": "Delphine de Girardin"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-04-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6674a033cd334071f7b14186",
+    "uid": "db2ae2e2-d3a1-4f63-85e0-28d1b1cd5d4f",
+    "productionId": "4323c33b-04ca-4ce2-8dd4-6df3590fa52e",
+    "title": "Ein Hut",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1905-05-12T11:00:00.000Z",
+    "season": "1904/1905",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gonzalés",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Stefanie",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad3e",
+        "additional": "1881-1947",
+        "firstName": "Aurel",
+        "lastName": "Nowotny",
+        "role": "Rodricourt",
+        "fullName": "Aurel Nowotny"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Amadé",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024af99",
+        "additional": "1900-1929",
+        "firstName": "Antonie",
+        "lastName": "Schulz",
+        "role": "Henriette",
+        "fullName": "Antonie Schulz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Portier",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Uhrmacher",
+        "fullName": "Ferdinand Kracher"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b3be",
+        "additional": "",
+        "firstName": "Moritz Anton",
+        "lastName": "Grandjean",
+        "fullName": "Moritz Anton Grandjean",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "fullName": "Hugo Thimig",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3b4",
+        "additional": "",
+        "firstName": "Delphine de",
+        "lastName": "Girardin",
+        "fullName": "Delphine de Girardin"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1905/1905-05-12.jpg"
+    ],
+    "comment": ""
+  }
+]

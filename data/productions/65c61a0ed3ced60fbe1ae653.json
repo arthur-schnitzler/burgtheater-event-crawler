@@ -1,0 +1,892 @@
+[
+  {
+    "_id": "65c61a0ed3ced60fbe1ae653",
+    "uid": "1b863729-c91c-432e-9064-aac32057a57e",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "8",
+    "date": "1857-12-29T12:00:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau von Ivry",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Rosa",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0266.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-12-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664310fde027ead1c1e2d97e",
+    "uid": "66277c3e-83a2-4390-993f-ec95e443a58e",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-12-30T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau von Ivry",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Rosa",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-12-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66431257e027ead1c1e2f875",
+    "uid": "e78c0b6e-22fb-4e44-aa63-b79e35da3425",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-01-05T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau von Ivry",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Rosa",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-01-05.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-01-05_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664312dae027ead1c1e304d8",
+    "uid": "125be8c7-7423-4b0d-9a50-3f39ce25767f",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-01-08T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau von Ivry",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Rosa",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-01-08.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66434196e027ead1c1e6f215",
+    "uid": "dc3fd55a-c484-40d5-bf48-a425dcb87b8f",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-05-19T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau von Ivry",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc7",
+        "additional": "1836-1859",
+        "firstName": "Betty",
+        "lastName": "Mittell",
+        "role": "Rosa",
+        "fullName": "Betty Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-05-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664640dce027ead1c12404f4",
+    "uid": "8aaf92aa-3750-4ae2-9e37-4c15de0757a1",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-01-24T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Frau von Ivry",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Rosa",
+        "fullName": "Laura Sandoz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-01-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6646422de027ead1c12422c0",
+    "uid": "1bf1a736-78f3-4867-bf39-869c87b8925d",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-01-27T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Frau von Ivry",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Rosa",
+        "fullName": "Laura Sandoz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-01-27.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6646459ae027ead1c124717d",
+    "uid": "f136185e-7e89-43ca-8eaf-1f9227610b0c",
+    "productionId": "1b863729-c91c-432e-9064-aac32057a57e",
+    "title": "Aufforderung zum Tanze",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1860-02-04T10:55:00.000Z",
+    "season": "1859/1860",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Reinhold von Aubry",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Advokat",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Frau von Ivry",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8cf",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Gossmann (Goßmann)",
+        "role": "Mathilde",
+        "fullName": "Friederike Gossmann (Goßmann)"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Rosa",
+        "fullName": "Laura Sandoz"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Franz",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Jean",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Uhrmacher",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Klavierstimmer",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b550",
+        "additional": "",
+        "firstName": "C.",
+        "lastName": "Schlivian",
+        "fullName": "C. Schlivian",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6a1",
+        "additional": "",
+        "firstName": "Alexandre Vater",
+        "lastName": "Dumas",
+        "fullName": "Alexandre Vater Dumas"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1860/1860-02-04.jpeg"
+    ],
+    "comment": ""
+  }
+]

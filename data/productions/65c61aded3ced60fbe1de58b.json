@@ -1,0 +1,575 @@
+[
+  {
+    "_id": "65c61aded3ced60fbe1de58b",
+    "uid": "8c0539dd-43d3-406b-89b1-863ad02add2b",
+    "productionId": "8c0539dd-43d3-406b-89b1-863ad02add2b",
+    "title": "Die Romantischen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1896-12-07T12:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Bergamin",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Percinet",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Pasquinot",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Sylvette",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Straforel",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Blaise",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Notar",
+        "fullName": "Eugen Witte"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b529",
+        "additional": "",
+        "firstName": "Edmond",
+        "lastName": "Rostand",
+        "fullName": "Edmond Rostand"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0384.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-12-07.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666dc9a0cd334071f7250d37",
+    "uid": "5681013b-9fd9-45e4-8f08-692452600350",
+    "productionId": "8c0539dd-43d3-406b-89b1-863ad02add2b",
+    "title": "Die Romantischen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-12-08T11:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Bergamin",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Percinet",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Pasquinot",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Sylvette",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Straforel",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Blaise",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Notar",
+        "fullName": "Eugen Witte"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b529",
+        "additional": "",
+        "firstName": "Edmond",
+        "lastName": "Rostand",
+        "fullName": "Edmond Rostand"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-12-08.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-12-08_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666dc7c6cd334071f724e634",
+    "uid": "bc847c89-65fe-4f5e-8375-612fc380c367",
+    "productionId": "8c0539dd-43d3-406b-89b1-863ad02add2b",
+    "title": "Die Romantischen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-12-10T11:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Bergamin",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Percinet",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Pasquinot",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Sylvette",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Straforel",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Blaise",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Notar",
+        "fullName": "Eugen Witte"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b529",
+        "additional": "",
+        "firstName": "Edmond",
+        "lastName": "Rostand",
+        "fullName": "Edmond Rostand"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-12-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666dca6ccd334071f7251ea0",
+    "uid": "186e743c-c30b-425e-9355-21e5fe2d5db9",
+    "productionId": "8c0539dd-43d3-406b-89b1-863ad02add2b",
+    "title": "Die Romantischen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-12-13T11:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Bergamin",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Percinet",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Pasquinot",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Sylvette",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Straforel",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Blaise",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Notar",
+        "fullName": "Eugen Witte"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b529",
+        "additional": "",
+        "firstName": "Edmond",
+        "lastName": "Rostand",
+        "fullName": "Edmond Rostand"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-12-13.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-12-13_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666dcc8ccd334071f7254dca",
+    "uid": "8e10afc0-44ec-4c90-8b68-0b5e2e79550f",
+    "productionId": "8c0539dd-43d3-406b-89b1-863ad02add2b",
+    "title": "Die Romantischen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-12-31T11:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Bergamin",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Percinet",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Pasquinot",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Sylvette",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Straforel",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Blaise",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Notar",
+        "fullName": "Eugen Witte"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b529",
+        "additional": "",
+        "firstName": "Edmond",
+        "lastName": "Rostand",
+        "fullName": "Edmond Rostand"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-12-31.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666dd12fcd334071f725b445",
+    "uid": "4e63ee48-34b4-49fa-8862-a63559eedce5",
+    "productionId": "8c0539dd-43d3-406b-89b1-863ad02add2b",
+    "title": "Die Romantischen",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1897-01-21T11:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Bergamin",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Percinet",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Pasquinot",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Sylvette",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Straforel",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Blaise",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024affd",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Slanar",
+        "role": "Notar",
+        "fullName": "Gustav Slanar"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b6f5",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Fulda",
+        "fullName": "Ludwig Fulda",
+        "role": "Deutsch"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b529",
+        "additional": "",
+        "firstName": "Edmond",
+        "lastName": "Rostand",
+        "fullName": "Edmond Rostand"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1897/1897-01-21.jpg"
+    ],
+    "comment": ""
+  }
+]

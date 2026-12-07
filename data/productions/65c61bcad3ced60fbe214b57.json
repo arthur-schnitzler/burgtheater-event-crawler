@@ -1,0 +1,930 @@
+[
+  {
+    "_id": "65c61bcad3ced60fbe214b57",
+    "uid": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1929-05-08T12:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0525.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000124.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693a7656af2b0e29f585f7b",
+    "uid": "eabad21e-71f8-4d1b-9987-5770ceda9730",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-09T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine, seine Frau",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva, seine Frau",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde, ihre Nichte",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Onkel Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Ein Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Das Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000125.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693a77e6af2b0e29f5861a0",
+    "uid": "ca5e6eca-bd79-4aeb-8523-576ab673855d",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-11T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000127.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693a8196af2b0e29f5870c0",
+    "uid": "a6687f93-51d2-4324-86a8-c18dbb76cdbc",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-12T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000128.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693a8106af2b0e29f586ff7",
+    "uid": "3dd073ca-6565-4e10-8420-b39ab269ab93",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-15T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000130.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693a8406af2b0e29f587431",
+    "uid": "c4fe34bd-ee69-457e-8b1a-f2e9cee0d300",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-16T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine, seine Frau",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva, seine Frau",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde, ihre Nichte",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Onkel Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Ein Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Das Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000131.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693a8aa6af2b0e29f587daf",
+    "uid": "453b8cdb-2acc-4744-838c-3194dc614d16",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-19T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine, seine Frau",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva, seine Frau",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde, ihre Nichte",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Onkel Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Ein Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Das Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000133.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693aa1d6af2b0e29f58a068",
+    "uid": "b8ec7f24-6c9c-41d8-bc6b-9138c45df3d2",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-05-31T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine, seine Frau",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva, seine Frau",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde, ihre Nichte",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Onkel Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Ein Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Das Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000142.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6693aa786af2b0e29f58aa5e",
+    "uid": "caae0dc5-08ba-4cbb-a4da-997e264ee48a",
+    "productionId": "5b6c824f-7ea2-4601-b1d4-a26b38fa4f60",
+    "title": "Der Faun",
+    "subtitle": "",
+    "location": "Akademietheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1929-06-02T11:00:00.000Z",
+    "season": "1928/1929",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Edgar",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Helmine, seine Frau",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "65821eed51cd38b410e34940",
+        "firstName": "Alfred",
+        "lastName": "Lohner",
+        "additional": "1924-1933; 1947-1948 a. G.",
+        "role": "Hans",
+        "fullName": "Alfred Lohner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Eva, seine Frau",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a846",
+        "additional": "1929-1930",
+        "firstName": "Camilla",
+        "lastName": "Freissler",
+        "role": "Luzinde, ihre Nichte",
+        "fullName": "Camilla Freissler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Onkel Erdulin",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Ein Brigant",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "65114f857e379d5809c0101c",
+        "additional": "1928-1930",
+        "firstName": "Else",
+        "lastName": "Böhm",
+        "role": "Das Mädchen",
+        "fullName": "Else Böhm"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a63e",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Brahm",
+        "fullName": "Hans Brahm",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b29f",
+        "additional": "",
+        "firstName": "Hermann",
+        "lastName": "Bahr",
+        "fullName": "Hermann Bahr"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/akt_1929/00000144.jpg"
+    ],
+    "comment": ""
+  }
+]

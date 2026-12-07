@@ -1,0 +1,49 @@
+[
+  {
+    "_id": "65c61a0ad3ced60fbe1ad365",
+    "uid": "a9e25561-9d46-42fa-9a36-aad08e0dec3c",
+    "productionId": "a9e25561-9d46-42fa-9a36-aad08e0dec3c",
+    "title": "Vor dem Balle",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "1",
+    "date": "1856-10-28T12:00:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a896",
+        "additional": "",
+        "firstName": "Ottilie",
+        "lastName": "Genée",
+        "role": "Fräulein von Walden",
+        "fullName": "Ottilie Genée"
+      },
+      {
+        "_id": "6504166ba47588ad6024a777",
+        "additional": "1849-1859",
+        "firstName": "Hermine",
+        "lastName": "Eidlitz",
+        "role": "Charlotte",
+        "fullName": "Hermine Eidlitz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6552c8f60080658502b9cf73",
+        "firstName": "Carl August",
+        "lastName": "Görner",
+        "additional": "",
+        "fullName": "Carl August Görner"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0263.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-10-28.jpeg"
+    ],
+    "comment": ""
+  }
+]

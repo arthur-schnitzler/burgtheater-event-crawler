@@ -1,0 +1,998 @@
+[
+  {
+    "_id": "65c61af9d3ced60fbe1e4978",
+    "uid": "f97b58cb-c3f7-449d-b1d3-84d5256d15ca",
+    "productionId": "f97b58cb-c3f7-449d-b1d3-84d5256d15ca",
+    "title": "Maß für Maß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1902-03-13T12:00:00.000Z",
+    "season": "1901/1902",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Vincentio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa70",
+        "additional": "1858-1910",
+        "firstName": "Josef",
+        "lastName": "Kainz",
+        "role": "Angelo",
+        "fullName": "Josef Kainz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Escalus",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Claudio",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Isabella",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Lucio",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Fabio",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Varrus",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Marianne",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Thomas",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Richter",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b26",
+        "additional": "1856-1912",
+        "firstName": "Konrad",
+        "lastName": "Löwe",
+        "role": "Kerkermeister",
+        "fullName": "Konrad Löwe"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Elbogen",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Pompejus",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Schaum",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Grauslich",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024af21",
+        "additional": "1865-1905",
+        "firstName": "Erich",
+        "lastName": "Schmidt",
+        "role": "Bernardin",
+        "fullName": "Erich Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Bote",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "fullName": "Josef Altmann",
+        "role": "Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0400.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1902/1902-03-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667305ddcd334071f78f9245",
+    "uid": "c7ae4106-11b5-4fa1-8e5a-14bb035b4882",
+    "productionId": "f97b58cb-c3f7-449d-b1d3-84d5256d15ca",
+    "title": "Maß für Maß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1902-03-14T11:00:00.000Z",
+    "season": "1901/1902",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Vincentio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa70",
+        "additional": "1858-1910",
+        "firstName": "Josef",
+        "lastName": "Kainz",
+        "role": "Angelo",
+        "fullName": "Josef Kainz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Escalus",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Claudio",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Isabella",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Lucio",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Fabio",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Varrus",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Marianne",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Thomas",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Richter",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b26",
+        "additional": "1856-1912",
+        "firstName": "Konrad",
+        "lastName": "Löwe",
+        "role": "Kerkermeister",
+        "fullName": "Konrad Löwe"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Elbogen",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Pompejus",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Schaum",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Grauslich",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024af21",
+        "additional": "1865-1905",
+        "firstName": "Erich",
+        "lastName": "Schmidt",
+        "role": "Bernardin",
+        "fullName": "Erich Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Bote",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "fullName": "Josef Altmann",
+        "role": "Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1902/1902-03-14.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66730828cd334071f78fc2f9",
+    "uid": "d9b336ef-e88d-4e8b-a996-f19dd327722d",
+    "productionId": "f97b58cb-c3f7-449d-b1d3-84d5256d15ca",
+    "title": "Maß für Maß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1902-03-19T11:00:00.000Z",
+    "season": "1901/1902",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Vincentio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa70",
+        "additional": "1858-1910",
+        "firstName": "Josef",
+        "lastName": "Kainz",
+        "role": "Angelo",
+        "fullName": "Josef Kainz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Escalus",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Claudio",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Isabella",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Lucio",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Fabio",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Varrus",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Marianne",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Thomas",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Richter",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b26",
+        "additional": "1856-1912",
+        "firstName": "Konrad",
+        "lastName": "Löwe",
+        "role": "Kerkermeister",
+        "fullName": "Konrad Löwe"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Elbogen",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Pompejus",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Schaum",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Grauslich",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024af21",
+        "additional": "1865-1905",
+        "firstName": "Erich",
+        "lastName": "Schmidt",
+        "role": "Bernardin",
+        "fullName": "Erich Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Bote",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "fullName": "Josef Altmann",
+        "role": "Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1902/1902-03-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667309f3cd334071f78feaa0",
+    "uid": "bb73087f-4bcd-4f49-8399-50bad44f2da3",
+    "productionId": "f97b58cb-c3f7-449d-b1d3-84d5256d15ca",
+    "title": "Maß für Maß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1902-05-04T11:00:00.000Z",
+    "season": "1901/1902",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Vincentio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa70",
+        "additional": "1858-1910",
+        "firstName": "Josef",
+        "lastName": "Kainz",
+        "role": "Angelo",
+        "fullName": "Josef Kainz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Escalus",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Claudio",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Isabella",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Lucio",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Fabio",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Varrus",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Marianne",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Thomas",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Richter",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b26",
+        "additional": "1856-1912",
+        "firstName": "Konrad",
+        "lastName": "Löwe",
+        "role": "Kerkermeister",
+        "fullName": "Konrad Löwe"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Elbogen",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Pompejus",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Schaum",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Grauslich",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024af21",
+        "additional": "1865-1905",
+        "firstName": "Erich",
+        "lastName": "Schmidt",
+        "role": "Bernardin",
+        "fullName": "Erich Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Bote",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "fullName": "Josef Altmann",
+        "role": "Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1902/1902-05-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66730c7acd334071f7902382",
+    "uid": "fa0c7528-6bdf-4551-8917-34b9514a937b",
+    "productionId": "f97b58cb-c3f7-449d-b1d3-84d5256d15ca",
+    "title": "Maß für Maß",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1902-05-15T11:00:00.000Z",
+    "season": "1901/1902",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Vincentio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa70",
+        "additional": "1858-1910",
+        "firstName": "Josef",
+        "lastName": "Kainz",
+        "role": "Angelo",
+        "fullName": "Josef Kainz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e2",
+        "additional": "1870-1928",
+        "firstName": "Ferdinand",
+        "lastName": "Gregori",
+        "role": "Escalus",
+        "fullName": "Ferdinand Gregori"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Claudio",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Isabella",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Lucio",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024adf6",
+        "additional": "1857-1917",
+        "firstName": "Heinrich",
+        "lastName": "Prechtler",
+        "role": "Fabio",
+        "fullName": "Heinrich Prechtler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b041",
+        "additional": "1843-1913",
+        "firstName": "Philipp",
+        "lastName": "Stätter",
+        "role": "Varrus",
+        "fullName": "Philipp Stätter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Marianne",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Thomas",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Richter",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b26",
+        "additional": "1856-1912",
+        "firstName": "Konrad",
+        "lastName": "Löwe",
+        "role": "Kerkermeister",
+        "fullName": "Konrad Löwe"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Elbogen",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Pompejus",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Schaum",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Grauslich",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024af21",
+        "additional": "1865-1905",
+        "firstName": "Erich",
+        "lastName": "Schmidt",
+        "role": "Bernardin",
+        "fullName": "Erich Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Bote",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a2",
+        "additional": "1870-1924",
+        "firstName": "Alexander",
+        "lastName": "Elmhorst",
+        "role": "Diener",
+        "fullName": "Alexander Elmhorst"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "fullName": "Josef Altmann",
+        "role": "Bearbeitung"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "fullName": "Friedrich Krastel",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b572",
+        "additional": "",
+        "firstName": "William",
+        "lastName": "Shakespeare",
+        "fullName": "William Shakespeare"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1902/1902-05-15.jpg"
+    ],
+    "comment": ""
+  }
+]

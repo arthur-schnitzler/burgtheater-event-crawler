@@ -1,0 +1,5469 @@
+[
+  {
+    "_id": "65c61956d3ced60fbe180f6b",
+    "uid": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "47",
+    "date": "1831-08-30T12:00:00.000Z",
+    "season": "1830/1831",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0169.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-08-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6612c143f2bc424b42f49d34",
+    "uid": "a6a720e5-807c-431b-af84-32d1b004272c",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1831-08-31T10:44:00.000Z",
+    "season": "1830/1831",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-08-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6612c18df2bc424b42f50c49",
+    "uid": "04a68ea4-b2a6-4818-87a1-eb76f71977f3",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1831-09-02T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-09-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6612c24bf2bc424b42f62203",
+    "uid": "823337bb-4c38-408a-bc00-36f32021af52",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1831-09-06T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-09-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6612c32df2bc424b42f7712f",
+    "uid": "71a58d45-4cd0-4074-aa17-bdb1fc6a34e9",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1831-09-11T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-09-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6612c91df2bc424b42001b84",
+    "uid": "e0c6627b-6713-4870-ad82-752eefef4af3",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1831-10-10T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-10-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6613037cf2bc424b42556c11",
+    "uid": "61181dd6-29c4-4833-8d7c-9f8b02bc3416",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1831-12-20T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1831/1831-12-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6613a998f2bc424b42887eaa",
+    "uid": "e3628032-f137-49d9-90be-29be25dd4742",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1832-01-19T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1832/1832-01-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6613ad90f2bc424b42908334",
+    "uid": "23376623-af4f-45ed-bdf5-bd3027970977",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1832-02-02T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1832/1832-02-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661437cbf2bc424b42af51e0",
+    "uid": "85cb5133-51de-4786-a953-895d2b8d824d",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1832-06-23T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1832/1832-06-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661441fdf2bc424b42c6338a",
+    "uid": "1df57344-4503-431b-9f30-951c9d5007ac",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1832-08-15T10:55:00.000Z",
+    "season": "1831/1832",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1832/1832-08-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6614facef2bc424b42411096",
+    "uid": "5de7efbd-658a-46df-89a4-9892a9d2a25c",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1832-10-06T10:55:00.000Z",
+    "season": "1832/1833",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1832/1832-10-06.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66157f27f2bc424b4240f49b",
+    "uid": "c37fcdf4-8f26-4384-bb65-30d47860f624",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1833-02-18T10:55:00.000Z",
+    "season": "1832/1833",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller, Banquier",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie, seine Nichte",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron Fels, Jägerhauptmann",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl, Schauspieler",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Referendar von Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter bei Müller",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1833/1833-02-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661687b1f2bc424b42f455a3",
+    "uid": "bcde68bc-ee25-42f5-afcd-3b159807c9cb",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1833-05-30T10:55:00.000Z",
+    "season": "1832/1833",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller, Banquier",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie, seine Nichte",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron Fels, Jägerhauptmann",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl, Schauspieler",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Referendar von Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter bei Müller",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1833/1833-05-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6616ce84f2bc424b426b7883",
+    "uid": "0ed9da21-cc47-4814-9d3f-bfb09f9f32cf",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1833-08-17T11:07:00.000Z",
+    "season": "1832/1833",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller, Banquier",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie, seine Nichte",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron Fels, Jägerhauptmann",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl, Schauspieler",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Referendar von Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Ein Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter bei Müller",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1833/1833-08-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6616ca79f2bc424b4264e009",
+    "uid": "8c66b21e-16ed-4d86-a4fa-dd08cbc0d591",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1834-02-05T10:55:00.000Z",
+    "season": "1833/1834",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1834/1834-02-05.jpeg"
+    ],
+    "comment": "Die Handlung geht vor in der Residenz, Angangs in einem Gasthause, dann in der Behnung des Banquiers Müller"
+  },
+  {
+    "_id": "66181beef2bc424b42ac3eb1",
+    "uid": "fc071426-e6e6-4b55-9755-175d5c82343c",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1834-04-26T10:55:00.000Z",
+    "season": "1833/1834",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron Fels",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1834/1834-04-26.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661831a5f2bc424b42cfe10d",
+    "uid": "931ff87b-5342-4fb0-867f-99c8e9d84250",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1834-06-17T10:55:00.000Z",
+    "season": "1833/1834",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1834/1834-06-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66183972f2bc424b42dc75e1",
+    "uid": "66385e0e-6da3-47e2-bcbd-03331fd83911",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1834-08-16T10:55:00.000Z",
+    "season": "1833/1834",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1834/1834-08-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661a65e6f2bc424b426f1758",
+    "uid": "c292558b-3b09-47ba-a1bb-3b8760828006",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1835-02-03T10:55:00.000Z",
+    "season": "1834/1835",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1835/1835-02-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661c1d35f2bc424b4231c337",
+    "uid": "af2eada3-19b6-4afc-9285-f2622765a97a",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1836-02-18T10:55:00.000Z",
+    "season": "1835/1836",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1836/1836-02-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661cea56f31ebf17070cca3f",
+    "uid": "6b822538-9b78-4764-a425-0e69dafb7bf9",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1836-06-20T11:07:00.000Z",
+    "season": "1835/1836",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1836/1836-06-20.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661d394af31ebf1707cb201e",
+    "uid": "abbad5c1-c322-4aa3-bf13-74d2ee6ed11a",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1836-11-19T10:55:00.000Z",
+    "season": "1836/1837",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1836/1836-11-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661e7497f31ebf17072ca4dd",
+    "uid": "5e05e07b-f305-46cd-9aca-403e3ba30473",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1837-05-29T10:55:00.000Z",
+    "season": "1836/1837",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b31c",
+        "additional": "1769-1837",
+        "firstName": "Carl Ludwig",
+        "lastName": "Costenoble",
+        "role": "Müller",
+        "fullName": "Carl Ludwig Costenoble"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1837/1837-05-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661f7600f31ebf170704d374",
+    "uid": "2c4fe410-18a7-4ede-aeaf-f3a4c6b17cb5",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-01-02T10:55:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "66104b4321b0fcd2e693943c",
+        "firstName": "Herr",
+        "lastName": "Marr",
+        "additional": "aus Braunschweig",
+        "role": "Müller",
+        "fullName": "Herr Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Baron",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Bedienter",
+        "fullName": "Eduard Werner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-01-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fb514f31ebf17079c7f43",
+    "uid": "1a489098-de72-4a73-85b5-08649603779d",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-03-24T10:55:00.000Z",
+    "season": "1837/1838",
+    "cast": [
+      {
+        "_id": "661faa3921b0fcd2e6ae0e02",
+        "firstName": "Herr",
+        "lastName": "Döring",
+        "additional": "vom Stadttheater in Hamburg",
+        "role": "Müller",
+        "fullName": "Herr Döring"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-03-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661fe0a4f31ebf17070793c9",
+    "uid": "d9a3c833-64b2-4157-b83a-0da8fed5334a",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-09-05T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-09-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "661ff3cff31ebf17073150ba",
+    "uid": "d6ee223f-0b81-492f-b17e-ec7a8d9d5c81",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1838-11-09T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1838/1838-11-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66202d1bf31ebf1707a106a0",
+    "uid": "a49d0062-7926-42cc-a9a5-c51cd7a7e5d0",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-02-04T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-02-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6620f83df31ebf1707201f3c",
+    "uid": "54cdc962-573f-4e7f-acb8-0e9939d87a3f",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-05-17T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-05-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66213768f31ebf1707baae45",
+    "uid": "74f24edd-10a9-4843-8a0c-5ee1e5c1b317",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-08-07T10:55:00.000Z",
+    "season": "1838/1839",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-08-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66213fd0f31ebf1707cc0b43",
+    "uid": "93f16fe5-902d-4bbc-bf6e-4b407f4df21a",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1839-09-18T11:07:00.000Z",
+    "season": "1839/1840",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1839/1839-09-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6621819cf31ebf17074c1094",
+    "uid": "6a021c90-1201-4c5f-9149-4441152c8562",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1840-03-09T10:55:00.000Z",
+    "season": "1839/1840",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7f0",
+        "additional": "1809-1889",
+        "firstName": "Elisabeth",
+        "lastName": "Fichtner (geb. Koberwein)",
+        "role": "Adelaide",
+        "fullName": "Elisabeth Fichtner (geb. Koberwein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9aad",
+        "additional": "1806-1891",
+        "firstName": "Caroline",
+        "lastName": "Müller",
+        "role": "Rosalie",
+        "fullName": "Caroline Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel/wtz_1840/1840-03-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66237984f1e2834d55a868e8",
+    "uid": "847cff26-1623-4f1a-bf70-fcdc1a0d3e22",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1841-04-17T10:55:00.000Z",
+    "season": "1840/1841",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-04-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66242e0a8325f475475ac84e",
+    "uid": "3a0104fa-4a0b-4ddc-864f-c28d1d80539a",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1841-08-23T10:55:00.000Z",
+    "season": "1840/1841",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-08-23.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6624e3ba8325f475477e197c",
+    "uid": "db525c0c-6671-4ea1-b3ba-3fa75ba0bd1b",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Schönbrunner Schlosstheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1841-10-09T10:55:00.000Z",
+    "season": "1841/1842",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab82",
+        "additional": "1781-1859",
+        "firstName": "Julius",
+        "lastName": "La Roche",
+        "role": "Notar",
+        "fullName": "Julius La Roche"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-10-09.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-10-09_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6624f7078325f475479f0a2d",
+    "uid": "14e5da0c-7c4f-4f57-9506-f81133afe0ef",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1841-11-18T10:55:00.000Z",
+    "season": "1841/1842",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1841/1841-11-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6625792f8325f4754775bcbe",
+    "uid": "6685b315-6c50-4f97-88ef-177b52d85185",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1842-11-30T10:55:00.000Z",
+    "season": "1842/1843",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1842/1842-11-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662633c38325f47547c35d07",
+    "uid": "f42dc988-647a-4150-aa52-4d1dfb653ece",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1843-05-19T10:55:00.000Z",
+    "season": "1842/1843",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1843/1843-05-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66264ed78325f47547fb275a",
+    "uid": "bb57ab8b-7cf9-43cd-aa06-259090a6fe0f",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1843-08-03T10:55:00.000Z",
+    "season": "1842/1843",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ac5e",
+        "additional": "1797-1871",
+        "firstName": "Heinrich",
+        "lastName": "Marr",
+        "role": "Müller",
+        "fullName": "Heinrich Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a814",
+        "additional": "1809-1882",
+        "firstName": "Antonie",
+        "lastName": "Fournier-Kronser",
+        "role": "Rosalie",
+        "fullName": "Antonie Fournier-Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1843/1843-08-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6627932d8325f475478c2a90",
+    "uid": "0e9c75e7-3d7d-4b7c-894a-2a8d93f6e1ab",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1844-11-06T10:55:00.000Z",
+    "season": "1844/1845",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58f",
+        "additional": "",
+        "firstName": "Carl Friedrich",
+        "lastName": "Baudius",
+        "role": "Müller",
+        "fullName": "Carl Friedrich Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Rosalie",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron Fels",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1844/1844-11-06.jpeg"
+    ],
+    "comment": "Die Handlung geht in der Residenz vor, anfangs in einem Gasthofe, dann in der Wohnung des Banquiers Müller."
+  },
+  {
+    "_id": "662a0b028325f4754762109c",
+    "uid": "b35638f6-c5b8-4902-8825-fc252b54d0af",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hofburgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1846-09-04T10:55:00.000Z",
+    "season": "1846/1847",
+    "cast": [
+      {
+        "_id": "6629878b46b3b9baafc172ee",
+        "firstName": "Herr",
+        "lastName": "Lutzberger",
+        "additional": "a. G.",
+        "role": "Müller",
+        "fullName": "Herr Lutzberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Adelaide",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Rosalie",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron Fels",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1846/1846-09-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662e4ce38325f4754777cdab",
+    "uid": "3aaf42b2-eaa1-4cfb-8516-65a9c0cc366a",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-06-28T10:55:00.000Z",
+    "season": "1848/1849",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Adelaide",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Rosalie",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Baron Fels",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-06-28.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662e9d698325f47547f59cb1",
+    "uid": "cc5b1d98-af76-442c-a2a2-2354d5775dfe",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-09-17T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Rosalie",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Baron Fels",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-09-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "662f99a1fa3118b0942380db",
+    "uid": "58112a74-4da8-4c0e-a596-42e57271d7de",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1849-12-10T11:07:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Rosalie",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Baron Fels",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1849/1849-12-10.jpeg"
+    ],
+    "comment": "Den 5. d. Mts. gerith in diesem Theater eine Brieftasche mit Geld und mit chirurgischen Instrumenten in Verlust. – Der Uiberbringer erhält an der Theaterkasse eine angemessene Belohnung. "
+  },
+  {
+    "_id": "662fda9ffa3118b09428cdfe",
+    "uid": "65020acc-b423-432c-b14d-55e543d33c24",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1850-04-22T10:55:00.000Z",
+    "season": "1849/1850",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a523",
+        "additional": "",
+        "firstName": "Rosa",
+        "lastName": "Anschütz",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Rosa Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Rosalie",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a72a",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Devrient",
+        "role": "Baron Fels",
+        "fullName": "Friedrich Devrient"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9a7",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Hennig",
+        "role": "Kellner",
+        "fullName": "Julius Hennig"
+      },
+      {
+        "_id": "6504166ba47588ad6024acc9",
+        "additional": "1800-1873",
+        "firstName": "Carl Ferdinand",
+        "lastName": "Mittell",
+        "role": "Bedienter",
+        "fullName": "Carl Ferdinand Mittell"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1850/1850-04-22.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66326a3bebcc6a947c9dfa3a",
+    "uid": "5464c997-a745-4b1e-b492-890c1275d26d",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof- und Nationaltheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1852-03-10T10:55:00.000Z",
+    "season": "1851/1852",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af6b",
+        "additional": "",
+        "firstName": "Elise",
+        "lastName": "Schönhoff",
+        "role": "Adelaide",
+        "fullName": "Elise Schönhoff"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1e8",
+        "additional": "1788-1852",
+        "firstName": "Friedrich",
+        "lastName": "Wilhelmi",
+        "role": "Scharf",
+        "fullName": "Friedrich Wilhelmi"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d6",
+        "additional": "1820-1878",
+        "firstName": "Mathilde",
+        "lastName": "Wildauer",
+        "role": "Rosalie",
+        "fullName": "Mathilde Wildauer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Baron",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Wahl",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a714",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Deuster",
+        "role": "Kellner",
+        "fullName": "Herr Deuster"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Bedienter",
+        "fullName": "Matthias Jehly"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1852/1852-03-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66466318e027ead1c126f013",
+    "uid": "2498d850-cb1d-49e1-b3dc-4d92c8d44831",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-06-11T10:55:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Adelaide",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Scharf",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Rosalie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Baron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Wahl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Kellner",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Notar",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-06-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666b3965cd334071f7f1ece1",
+    "uid": "3f34193c-fa1c-4c5f-b6d5-878d76881a2c",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1859-06-18T11:07:00.000Z",
+    "season": "1858/1859",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae08",
+        "additional": "1843-",
+        "firstName": "Rosa",
+        "lastName": "Pressburg (Preßburg)",
+        "role": "Adelaide",
+        "fullName": "Rosa Pressburg (Preßburg)"
+      },
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Scharf",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Rosalie",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Baron",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Wahl",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7eb",
+        "additional": "1805-1873",
+        "firstName": "Carl Albrecht",
+        "lastName": "Fichtner",
+        "role": "Bergheim",
+        "fullName": "Carl Albrecht Fichtner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Kellner",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Notar",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-06-18.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1859/1859-06-18_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cb48ce027ead1c1a96b43",
+    "uid": "ab08c5c3-2296-432e-bc50-cc0d267ef050",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-01-30T11:07:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Müller, Bankier",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Rosalie, seine Nichte",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Baron Fels, Hauptmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Wahl, Schauspieler",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Referendar von Bergheim",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Ein Kellner",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener bei Müller",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Ein Notar",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-01-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664d2ee8e027ead1c1b39834",
+    "uid": "99a9b54f-e4bc-4f71-b0a9-582fc5b2ed7f",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1867-05-20T11:07:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "664d2cc82ab4d9095fc3cb17",
+        "firstName": "Herr",
+        "lastName": "Martinius",
+        "additional": "Gast",
+        "role": "Müller, Bankier",
+        "fullName": "Herr Martinius"
+      },
+      {
+        "_id": "6504166ba47588ad6024af80",
+        "additional": "",
+        "firstName": "Laura",
+        "lastName": "Schuberth",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Laura Schuberth"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Rosalie, seine Nichte",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Baron Fels, Hauptmann",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Wahl, Schauspieler",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Referendar von Bergheim",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Ein Kellner",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener bei Müller",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Ein Notar",
+        "fullName": "Franz Hanker"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1867/1867-05-20.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1867/1867-05-20_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665743344e1190214756094d",
+    "uid": "08c26da0-234e-493b-9d88-4a67878e292b",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-01-13T11:07:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae68",
+        "additional": "1826-1881",
+        "firstName": "Theodor",
+        "lastName": "Reusche",
+        "role": "Müller, Bankier",
+        "fullName": "Theodor Reusche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Adelaide, seine Tochter",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kriminalrat Scharf",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosalie, seine Nichte",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Baron Fels, Hauptmann",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Wahl, Schauspieler",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Referendar von Bergheim",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Ein Kellner",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener bei Müller",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Ein Notar",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-01-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66573da74e11902147559076",
+    "uid": "31f61c4e-8148-4a02-a75e-7d7687c1f14d",
+    "productionId": "bd11a9ce-85aa-47b7-8cd1-390023c52ccf",
+    "title": "Das Liebesprotokoll",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-01-24T10:55:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae68",
+        "additional": "1826-1881",
+        "firstName": "Theodor",
+        "lastName": "Reusche",
+        "role": "Müller",
+        "fullName": "Theodor Reusche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Adelaide",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Scharf",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosalie",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Baron",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd3",
+        "additional": "",
+        "firstName": "Friedrich",
+        "lastName": "Mitterwurzer",
+        "role": "Wahl",
+        "fullName": "Friedrich Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Bergheim",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Kellner",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Diener",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Notar",
+        "fullName": "Josef Kaiser"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b610",
+        "additional": "",
+        "firstName": "Eduard von",
+        "lastName": "Bauernfeld",
+        "fullName": "Eduard von Bauernfeld"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-01-24.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-01-24_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

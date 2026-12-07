@@ -1,0 +1,823 @@
+[
+  {
+    "_id": "65c61be9d3ced60fbe21cc7f",
+    "uid": "d92e885c-07b9-4ac3-a144-20b658304f44",
+    "productionId": "d92e885c-07b9-4ac3-a144-20b658304f44",
+    "title": "Ein Volksfeind",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "4",
+    "date": "1932-03-31T12:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Doktor Thomas Stockmann",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Frau Stockmann",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Petra",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae5c",
+        "additional": "1930-1932",
+        "firstName": "Raoul",
+        "lastName": "Retzer",
+        "role": "Ejlif",
+        "fullName": "Raoul Retzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa58",
+        "additional": "1946-1976",
+        "firstName": "Albert (Berti)",
+        "lastName": "Jezel (Jetzel)",
+        "role": "Morten",
+        "fullName": "Albert (Berti) Jezel (Jetzel)"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Peter Stockmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Morten Kiil",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hovstad",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Billing",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Horster",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Aslaksen",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bürger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Bürger",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Bürger",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Erster Mann",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Zweiter Mann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024af14",
+        "additional": "1919-1932",
+        "firstName": "Rudolf",
+        "lastName": "Schenk",
+        "role": "Dritter Mann",
+        "fullName": "Rudolf Schenk"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Arbeiter",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Arbeiter",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Ein Betrunkener",
+        "fullName": "Richard Eybner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024af44",
+        "additional": "",
+        "firstName": "Dr. Iwan",
+        "lastName": "Schmith",
+        "fullName": "Dr. Iwan Schmith",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0544.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-03-31.jpg"
+    ],
+    "comment": "Deutsch nach der großen Gesamtausgabe."
+  },
+  {
+    "_id": "6698e6b76af2b0e29fc57c2d",
+    "uid": "a1fcaed3-f1ce-4113-a998-a86851ecdca0",
+    "productionId": "d92e885c-07b9-4ac3-a144-20b658304f44",
+    "title": "Ein Volksfeind",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-04-04T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Doktor Thomas Stockmann",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Frau Stockmann",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Petra",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae5c",
+        "additional": "1930-1932",
+        "firstName": "Raoul",
+        "lastName": "Retzer",
+        "role": "Ejlif",
+        "fullName": "Raoul Retzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa58",
+        "additional": "1946-1976",
+        "firstName": "Albert (Berti)",
+        "lastName": "Jezel (Jetzel)",
+        "role": "Morten",
+        "fullName": "Albert (Berti) Jezel (Jetzel)"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Peter Stockmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Morten Kiil",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hovstad",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Billing",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Horster",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Aslaksen",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bürger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Bürger",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Bürger",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Erster Mann",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Zweiter Mann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024af14",
+        "additional": "1919-1932",
+        "firstName": "Rudolf",
+        "lastName": "Schenk",
+        "role": "Dritter Mann",
+        "fullName": "Rudolf Schenk"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Arbeiter",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Arbeiter",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Ein Betrunkener",
+        "fullName": "Richard Eybner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024af44",
+        "additional": "",
+        "firstName": "Dr. Iwan",
+        "lastName": "Schmith",
+        "fullName": "Dr. Iwan Schmith",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-04-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6698f4cc6af2b0e29fc6b0c5",
+    "uid": "30b4f3f0-3e34-4f65-9819-fa604532ffd0",
+    "productionId": "d92e885c-07b9-4ac3-a144-20b658304f44",
+    "title": "Ein Volksfeind",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-04-05T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Doktor Thomas Stockmann",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Frau Stockmann",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Petra",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae5c",
+        "additional": "1930-1932",
+        "firstName": "Raoul",
+        "lastName": "Retzer",
+        "role": "Ejlif",
+        "fullName": "Raoul Retzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa58",
+        "additional": "1946-1976",
+        "firstName": "Albert (Berti)",
+        "lastName": "Jezel (Jetzel)",
+        "role": "Morten",
+        "fullName": "Albert (Berti) Jezel (Jetzel)"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Peter Stockmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Morten Kiil",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hovstad",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Billing",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Horster",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Aslaksen",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bürger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Bürger",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Bürger",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Erster Mann",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024af14",
+        "additional": "1919-1932",
+        "firstName": "Rudolf",
+        "lastName": "Schenk",
+        "role": "Zweiter Mann",
+        "fullName": "Rudolf Schenk"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Arbeiter",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Arbeiter",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Ein Betrunkener",
+        "fullName": "Richard Eybner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024af44",
+        "additional": "",
+        "firstName": "Dr. Iwan",
+        "lastName": "Schmith",
+        "fullName": "Dr. Iwan Schmith",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-04-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6698f56e6af2b0e29fc6be2e",
+    "uid": "855cc22b-5d54-4411-9b0d-40297d744f93",
+    "productionId": "d92e885c-07b9-4ac3-a144-20b658304f44",
+    "title": "Ein Volksfeind",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1932-04-06T11:00:00.000Z",
+    "season": "1931/1932",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a583",
+        "additional": "",
+        "firstName": "Albert",
+        "lastName": "Bassermann",
+        "role": "Doktor Thomas Stockmann",
+        "fullName": "Albert Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a584",
+        "additional": "",
+        "firstName": "Else",
+        "lastName": "Bassermann",
+        "role": "Frau Stockmann",
+        "fullName": "Else Bassermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b14c",
+        "additional": "1904-1992",
+        "firstName": "Hilde",
+        "lastName": "Wagener",
+        "role": "Petra",
+        "fullName": "Hilde Wagener"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae5c",
+        "additional": "1930-1932",
+        "firstName": "Raoul",
+        "lastName": "Retzer",
+        "role": "Ejlif",
+        "fullName": "Raoul Retzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa58",
+        "additional": "1946-1976",
+        "firstName": "Albert (Berti)",
+        "lastName": "Jezel (Jetzel)",
+        "role": "Morten",
+        "fullName": "Albert (Berti) Jezel (Jetzel)"
+      },
+      {
+        "_id": "6504166ba47588ad6024afe7",
+        "additional": "1872-1953",
+        "firstName": "Hans",
+        "lastName": "Siebert",
+        "role": "Peter Stockmann",
+        "fullName": "Hans Siebert"
+      },
+      {
+        "_id": "6504166ba47588ad6024a520",
+        "additional": "1861-1941",
+        "firstName": "Ernst",
+        "lastName": "Arndt",
+        "role": "Morten Kiil",
+        "fullName": "Ernst Arndt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Hovstad",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Billing",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Horster",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Aslaksen",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Bürger",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b085",
+        "additional": "1868-1938",
+        "firstName": "Fritz",
+        "lastName": "Strassni",
+        "role": "Bürger",
+        "fullName": "Fritz Strassni"
+      },
+      {
+        "_id": "6504166ba47588ad6024afdc",
+        "additional": "1872-1946",
+        "firstName": "Armin",
+        "lastName": "Seydelmann",
+        "role": "Bürger",
+        "fullName": "Armin Seydelmann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Bürger",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Erster Mann",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Zweiter Mann",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024af14",
+        "additional": "1919-1932",
+        "firstName": "Rudolf",
+        "lastName": "Schenk",
+        "role": "Dritter Mann",
+        "fullName": "Rudolf Schenk"
+      },
+      {
+        "_id": "6504166ba47588ad6024afa4",
+        "additional": "1927-1932",
+        "firstName": "Friedrich",
+        "lastName": "Schütze",
+        "role": "Arbeiter",
+        "fullName": "Friedrich Schütze"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Arbeiter",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7b1",
+        "additional": "1931-1972, danach als Gast ",
+        "firstName": "Richard",
+        "lastName": "Eybner",
+        "role": "Ein Betrunkener",
+        "fullName": "Richard Eybner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024af44",
+        "additional": "",
+        "firstName": "Dr. Iwan",
+        "lastName": "Schmith",
+        "fullName": "Dr. Iwan Schmith",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b76f",
+        "additional": "",
+        "firstName": "Henrik",
+        "lastName": "Ibsen",
+        "fullName": "Henrik Ibsen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1932/1932-04-06.jpg"
+    ],
+    "comment": ""
+  }
+]

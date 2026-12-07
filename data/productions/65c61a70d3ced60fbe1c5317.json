@@ -1,0 +1,993 @@
+[
+  {
+    "_id": "65c61a70d3ced60fbe1c5317",
+    "uid": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "9",
+    "date": "1876-01-11T12:00:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0316.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-01-11.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655d3ec4e1190214738bc22",
+    "uid": "ba293ecc-2005-4e47-9377-17e8cfe2cff0",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-01-12T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-01-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655d5504e1190214738d990",
+    "uid": "9755beb6-a5b8-45ae-b50f-fa682edcb3a5",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-01-15T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-01-15.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655d7e94e1190214739130e",
+    "uid": "8f4ffd9f-ce78-4273-862e-bc4e45fc658f",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-01-18T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-01-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655dbde4e119021473967da",
+    "uid": "60b7b1ef-d9a4-4cee-9055-9e8936ee622f",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-01-25T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-01-25.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655e1384e1190214739dba8",
+    "uid": "d12c3248-1250-42ed-9288-517df3a523b1",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-02-03T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Kalkstein",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-02-03.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6655f6c44e119021473ba4f9",
+    "uid": "38c7ec11-c06c-49aa-a6fd-423b79c6045f",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-03-24T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-03-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6656096b4e119021473d52ec",
+    "uid": "14fa458f-a7bb-4d65-baca-2d2fc6245c92",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1876-04-29T10:55:00.000Z",
+    "season": "1875/1876",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Wagner",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1876/1876-04-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665743444e11902147560ac7",
+    "uid": "8629d653-f5f1-45c1-98ad-8b313141db95",
+    "productionId": "785403ba-85f3-4700-8efd-8bb065b1b53b",
+    "title": "Eine Jugendsünde",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1877-02-05T10:55:00.000Z",
+    "season": "1876/1877",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Wagner",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab6a",
+        "additional": "1818-1886",
+        "firstName": "Cesarine",
+        "lastName": "Kupfer-Gomansky",
+        "role": "Emma",
+        "fullName": "Cesarine Kupfer-Gomansky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d4",
+        "additional": "geb. Baudius, 1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Wilbrandt",
+        "role": "Eleonore",
+        "fullName": "Auguste Wilbrandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad02",
+        "additional": "1838-1916",
+        "firstName": "Ernestine",
+        "lastName": "Negro",
+        "role": "Frau Wasserberg",
+        "fullName": "Ernestine Negro"
+      },
+      {
+        "_id": "6504166ba47588ad6024acd4",
+        "additional": "1848-1909",
+        "firstName": "Wilhelmine",
+        "lastName": "Mitterwurzer",
+        "role": "Rosa",
+        "fullName": "Wilhelmine Mitterwurzer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Kalkstein",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Brandes",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1d9",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Wiene",
+        "role": "Eigner",
+        "fullName": "Carl Wiene"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Martin",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "Friedrich",
+        "fullName": "Friedrich Wilhelm Bayer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b379",
+        "additional": "",
+        "firstName": "Julius",
+        "lastName": "Findeisen",
+        "fullName": "Julius Findeisen"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1877/1877-02-05.jpeg"
+    ],
+    "comment": "Ort: Eine deutsche Großstadt. Zeit: Die Gegenwart."
+  }
+]

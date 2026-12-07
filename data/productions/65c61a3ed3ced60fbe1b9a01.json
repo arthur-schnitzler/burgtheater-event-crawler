@@ -1,0 +1,550 @@
+[
+  {
+    "_id": "65c61a3ed3ced60fbe1b9a01",
+    "uid": "fd329dfc-64df-4fd0-a9bc-319c69af0a56",
+    "productionId": "fd329dfc-64df-4fd0-a9bc-319c69af0a56",
+    "title": "In der Heimat",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "3",
+    "date": "1865-12-07T12:00:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Graf Konrad von Hohenfels",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Graf Adolf von Hohenfels",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Leblanc",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Charles",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Denise",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae0c",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Primas",
+        "role": "Amelie",
+        "fullName": "Charlotte Primas"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Fleure",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Veit Werninger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Gertrud",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Rosalie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Dorothea",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Bastian Leuthard",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Steffen Kirchberger",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Lisbeth Maierin",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Peter",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b1a",
+        "additional": "",
+        "firstName": "Anton",
+        "lastName": "Köhler",
+        "role": "Michel",
+        "fullName": "Anton Köhler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a530",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Ardt",
+        "role": "Kathrin",
+        "fullName": "Anna Ardt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Diener",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c6",
+        "additional": "",
+        "firstName": "Alois",
+        "lastName": "Berger",
+        "role": "Diener",
+        "fullName": "Alois Berger"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0288.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-12-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664ca469e027ead1c1a8089f",
+    "uid": "5f49307d-836b-441f-9df2-e9ee63fc0092",
+    "productionId": "fd329dfc-64df-4fd0-a9bc-319c69af0a56",
+    "title": "In der Heimat",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-12-08T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Graf Konrad von Hohenfels",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Graf Adolf von Hohenfels",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Leblanc",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Charles",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Denise",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae0c",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Primas",
+        "role": "Amelie",
+        "fullName": "Charlotte Primas"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Fleure",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Veit Werninger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Gertrud",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Rosalie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Dorothea",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Bastian Leuthard",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Steffen Kirchberger",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Lisbeth Maierin",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Peter",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b1a",
+        "additional": "",
+        "firstName": "Anton",
+        "lastName": "Köhler",
+        "role": "Michel",
+        "fullName": "Anton Köhler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a530",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Ardt",
+        "role": "Kathrin",
+        "fullName": "Anna Ardt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Diener",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c6",
+        "additional": "",
+        "firstName": "Alois",
+        "lastName": "Berger",
+        "role": "Diener",
+        "fullName": "Alois Berger"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-12-08.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-12-08_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664ca54be027ead1c1a81b1d",
+    "uid": "53bd6792-8202-482d-b620-629f3c7a5fe2",
+    "productionId": "fd329dfc-64df-4fd0-a9bc-319c69af0a56",
+    "title": "In der Heimat",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-12-11T11:07:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Graf Konrad von Hohenfels",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Graf Adolf von Hohenfels",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9b2",
+        "additional": "1800-1874",
+        "firstName": "Adolf",
+        "lastName": "Herzfeld",
+        "role": "Leblanc",
+        "fullName": "Adolf Herzfeld"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Charles",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58e",
+        "additional": "1843-1937",
+        "firstName": "Auguste",
+        "lastName": "Baudius",
+        "role": "Denise",
+        "fullName": "Auguste Baudius"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae0c",
+        "additional": "",
+        "firstName": "Charlotte",
+        "lastName": "Primas",
+        "role": "Amelie",
+        "fullName": "Charlotte Primas"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Fleure",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Veit Werninger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Gertrud",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a626",
+        "additional": "",
+        "firstName": "Friederike",
+        "lastName": "Bognár",
+        "role": "Rosalie",
+        "fullName": "Friederike Bognár"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Dorothea",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Bastian Leuthard",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Steffen Kirchberger",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Lisbeth Maierin",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Peter",
+        "fullName": "Matthias Jehly"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b1a",
+        "additional": "",
+        "firstName": "Anton",
+        "lastName": "Köhler",
+        "role": "Michel",
+        "fullName": "Anton Köhler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a530",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Ardt",
+        "role": "Kathrin",
+        "fullName": "Anna Ardt"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Diener",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5c6",
+        "additional": "",
+        "firstName": "Alois",
+        "lastName": "Berger",
+        "role": "Diener",
+        "fullName": "Alois Berger"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-12-11.jpeg"
+    ],
+    "comment": ""
+  }
+]

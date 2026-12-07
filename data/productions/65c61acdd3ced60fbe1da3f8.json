@@ -1,0 +1,1547 @@
+[
+  {
+    "_id": "65c61acdd3ced60fbe1da3f8",
+    "uid": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "14",
+    "date": "1893-05-10T12:00:00.000Z",
+    "season": "1892/1893",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a50e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Alsen",
+        "role": "Otto",
+        "fullName": "Harry Alsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0374.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-05-10.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66684d31cd334071f7b6a365",
+    "uid": "1aa6bf75-f520-4c08-ab72-0b88dd87e7df",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-05-11T11:00:00.000Z",
+    "season": "1892/1893",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a50e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Alsen",
+        "role": "Otto",
+        "fullName": "Harry Alsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-05-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66684dc4cd334071f7b6b0f2",
+    "uid": "4843d5e7-9e3f-40b2-b213-92d7d217418a",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-05-13T11:00:00.000Z",
+    "season": "1892/1893",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a50e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Alsen",
+        "role": "Otto",
+        "fullName": "Harry Alsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-05-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66684ea2cd334071f7b6c35f",
+    "uid": "bcfa784d-922f-4927-b920-7dc988e28adf",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-05-16T11:00:00.000Z",
+    "season": "1892/1893",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a50e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Alsen",
+        "role": "Otto",
+        "fullName": "Harry Alsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-05-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66685015cd334071f7b6e247",
+    "uid": "6acc1ff9-2852-47d5-966e-a72033a2bdc4",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-05-22T11:00:00.000Z",
+    "season": "1892/1893",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a50e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Alsen",
+        "role": "Otto",
+        "fullName": "Harry Alsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-05-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666952f1cd334071f7cab479",
+    "uid": "8a532b82-4bb8-4321-8f8e-67ebc1fcb687",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-07-11T11:00:00.000Z",
+    "season": "1892/1893",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024a50e",
+        "additional": "",
+        "firstName": "Harry",
+        "lastName": "Alsen",
+        "role": "Otto",
+        "fullName": "Harry Alsen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-07-11.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66695760cd334071f7cb22a1",
+    "uid": "8abe73a4-b191-4b78-83f9-ed15c1294a3d",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-09-22T11:00:00.000Z",
+    "season": "1893/1894",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-09-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666965afcd334071f7cc5eb0",
+    "uid": "b4b7dcc4-b19d-4fc4-887e-eb498510d0ed",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-10-15T11:00:00.000Z",
+    "season": "1893/1894",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-10-15.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-10-15_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66698244cd334071f7ceb8b1",
+    "uid": "c20dc599-bf31-4f93-86ac-b7491268d71d",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1893-12-31T11:00:00.000Z",
+    "season": "1893/1894",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab31",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Kramm",
+        "role": "Käthe",
+        "fullName": "Margarethe Kramm"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-12-31.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1893/1893-12-31_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6669c4a6cd334071f7d46890",
+    "uid": "e42361f6-be07-4190-ae0c-c2a56d0bebef",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1894-06-16T11:00:00.000Z",
+    "season": "1893/1894",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae41",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Reinhold",
+        "role": "Käthe",
+        "fullName": "Babette Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1894/1894-06-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6669cffecd334071f7d56087",
+    "uid": "48f0676c-4789-46c8-8818-5dd887ee3b6e",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1894-09-04T11:00:00.000Z",
+    "season": "1894/1895",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae41",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Reinhold",
+        "role": "Käthe",
+        "fullName": "Babette Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab5",
+        "additional": "1860-1899",
+        "firstName": "Hermann",
+        "lastName": "Müller",
+        "role": "Kutscher",
+        "fullName": "Hermann Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1894/1894-09-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666ad6cbcd334071f7e9f5ee",
+    "uid": "ce533753-c81d-4bf8-9798-ed27d7725afa",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1895-02-24T11:00:00.000Z",
+    "season": "1894/1895",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae41",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Reinhold",
+        "role": "Käthe",
+        "fullName": "Babette Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62c",
+        "additional": "1893-1926",
+        "firstName": "Anna",
+        "lastName": "Brantsch",
+        "role": "Therese",
+        "fullName": "Anna Brantsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Kutscher",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-02-24.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-02-24_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66699dddcd334071f7d10c18",
+    "uid": "6eb497b2-7bfe-4052-8c1e-1c309d36284e",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1895-04-16T11:00:00.000Z",
+    "season": "1894/1895",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae41",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Reinhold",
+        "role": "Käthe",
+        "fullName": "Babette Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Kutscher",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-04-16.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-04-16_00000002.jpg"
+    ],
+    "comment": "Wegen Unpässlichkeit der Frau Hohenfels statt \"Ein Sommernachtstraum\" jetzt \"Heiratsnest\".\nWegen Unpässlichkeit des Herrn Krastel statt \"Das Heiratsnest\" jetzt \"Die Kluge Käthe\" "
+  },
+  {
+    "_id": "666b00b6cd334071f7ed59e5",
+    "uid": "b62afcb1-9bb9-46c0-8e6a-3a3d55058437",
+    "productionId": "8c4bb294-e4d8-4ab5-9bce-03d902f4fbdd",
+    "title": "Die kluge Käthe",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1895-09-27T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Bornemann",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0e0",
+        "additional": "1854-1944",
+        "firstName": "Hugo",
+        "lastName": "Thimig",
+        "role": "Otto",
+        "fullName": "Hugo Thimig"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a724",
+        "additional": "1863-1940",
+        "firstName": "Babette",
+        "lastName": "Devrient-Reinhold",
+        "role": "Käthe",
+        "fullName": "Babette Devrient-Reinhold"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Doktor",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b163",
+        "additional": "1850-1919",
+        "firstName": "Fanny",
+        "lastName": "Walbeck",
+        "role": "Minna",
+        "fullName": "Fanny Walbeck"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62d",
+        "additional": "1884-1899",
+        "firstName": "Leopoldine",
+        "lastName": "Bransch",
+        "role": "Therese",
+        "fullName": "Leopoldine Bransch"
+      },
+      {
+        "_id": "6504166ba47588ad6024aca5",
+        "additional": "1891-1899",
+        "firstName": "Ottilie",
+        "lastName": "Metzl",
+        "role": "Kellnerbursche",
+        "fullName": "Ottilie Metzl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b00f",
+        "additional": "1852-1913, Hofschauspieler",
+        "firstName": "Rudolf",
+        "lastName": "Sommer",
+        "role": "Kutscher",
+        "fullName": "Rudolf Sommer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Dienstmann",
+        "fullName": "Josef Wiesner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b819",
+        "additional": "",
+        "firstName": "Hans",
+        "lastName": "Olden",
+        "fullName": "Hans Olden"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-09-27.jpg"
+    ],
+    "comment": ""
+  }
+]

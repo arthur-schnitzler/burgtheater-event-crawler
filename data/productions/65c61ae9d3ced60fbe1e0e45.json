@@ -1,0 +1,549 @@
+[
+  {
+    "_id": "65c61ae9d3ced60fbe1e0e45",
+    "uid": "621fc113-2cfd-4fa5-8ce0-7d8a75ca0370",
+    "productionId": "621fc113-2cfd-4fa5-8ce0-7d8a75ca0370",
+    "title": "Peter Kron",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "3",
+    "date": "1899-04-18T12:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Kron",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Mina",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Senta",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Richard",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Dr. Loewe",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Claus Smith",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Corbinian",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Willy",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Frl. Ganter",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Radlkofer",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Wühr",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Kreuzer",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024acba",
+        "additional": "",
+        "firstName": "Ljuba",
+        "lastName": "Mirovic",
+        "role": "Wally",
+        "fullName": "Ljuba Mirovic"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Kellner",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a863",
+        "additional": "1863-1900",
+        "firstName": "Carl",
+        "lastName": "Fuchs",
+        "role": "Studenten",
+        "fullName": "Carl Fuchs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a650",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Bruffel",
+        "role": "Studenten",
+        "fullName": "Rudolf Bruffel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a886",
+        "additional": "",
+        "firstName": "Johanna",
+        "lastName": "Gehrer",
+        "role": "Scheuerfrau",
+        "fullName": "Johanna Gehrer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Konzertdiener",
+        "fullName": "Hermann Moncza"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b528",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Rosmer",
+        "fullName": "Ernst Rosmer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0391.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-04-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666fecc0cd334071f74fca33",
+    "uid": "29c645bb-fe01-4f3d-b2cc-ab208fd4047a",
+    "productionId": "621fc113-2cfd-4fa5-8ce0-7d8a75ca0370",
+    "title": "Peter Kron",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1899-04-19T11:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Kron",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Mina",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Senta",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Richard",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Dr. Loewe",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Claus Smith",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Corbinian",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Willy",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Frl. Ganter",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Radlkofer",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Wühr",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Kreuzer",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024acba",
+        "additional": "",
+        "firstName": "Ljuba",
+        "lastName": "Mirovic",
+        "role": "Wally",
+        "fullName": "Ljuba Mirovic"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Kellner",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a863",
+        "additional": "1863-1900",
+        "firstName": "Carl",
+        "lastName": "Fuchs",
+        "role": "Studenten",
+        "fullName": "Carl Fuchs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a650",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Bruffel",
+        "role": "Studenten",
+        "fullName": "Rudolf Bruffel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a886",
+        "additional": "",
+        "firstName": "Johanna",
+        "lastName": "Gehrer",
+        "role": "Scheuerfrau",
+        "fullName": "Johanna Gehrer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Konzertdiener",
+        "fullName": "Hermann Moncza"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b528",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Rosmer",
+        "fullName": "Ernst Rosmer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-04-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666fee78cd334071f74ff3cb",
+    "uid": "77f7e0ea-9d85-4c2d-9795-5839c462ea3f",
+    "productionId": "621fc113-2cfd-4fa5-8ce0-7d8a75ca0370",
+    "title": "Peter Kron",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1899-04-21T11:00:00.000Z",
+    "season": "1898/1899",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Kron",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af47",
+        "additional": "1856-1915",
+        "firstName": "Ferdinande",
+        "lastName": "Schmittlein (Schmidtlein)",
+        "role": "Mina",
+        "fullName": "Ferdinande Schmittlein (Schmidtlein)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Senta",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a934",
+        "additional": "1898-1920",
+        "firstName": "Elsa",
+        "lastName": "Haeberle",
+        "role": "Richard",
+        "fullName": "Elsa Haeberle"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad97",
+        "additional": "Pseud. Petersen, Peter, 1876-1956",
+        "firstName": "Max",
+        "lastName": "Paulsen",
+        "role": "Dr. Loewe",
+        "fullName": "Max Paulsen"
+      },
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Claus Smith",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024b20f",
+        "additional": "1848-1907",
+        "firstName": "Eugen",
+        "lastName": "Witte",
+        "role": "Corbinian",
+        "fullName": "Eugen Witte"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Gisela",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024b250",
+        "additional": "1862-1938",
+        "firstName": "Karl",
+        "lastName": "Zeska",
+        "role": "Willy",
+        "fullName": "Karl Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Frl. Ganter",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Frau Radlkofer",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Wühr",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Kreuzer",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024acba",
+        "additional": "",
+        "firstName": "Ljuba",
+        "lastName": "Mirovic",
+        "role": "Wally",
+        "fullName": "Ljuba Mirovic"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Kellner",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a863",
+        "additional": "1863-1900",
+        "firstName": "Carl",
+        "lastName": "Fuchs",
+        "role": "Studenten",
+        "fullName": "Carl Fuchs"
+      },
+      {
+        "_id": "6504166ba47588ad6024a650",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Bruffel",
+        "role": "Studenten",
+        "fullName": "Rudolf Bruffel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a886",
+        "additional": "",
+        "firstName": "Johanna",
+        "lastName": "Gehrer",
+        "role": "Scheuerfrau",
+        "fullName": "Johanna Gehrer"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b30",
+        "additional": "1868-1927",
+        "firstName": "Hermann",
+        "lastName": "Moncza",
+        "role": "Konzertdiener",
+        "fullName": "Hermann Moncza"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b528",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Rosmer",
+        "fullName": "Ernst Rosmer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1899/1899-04-21.jpg"
+    ],
+    "comment": ""
+  }
+]

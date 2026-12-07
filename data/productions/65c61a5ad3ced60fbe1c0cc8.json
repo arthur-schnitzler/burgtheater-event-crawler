@@ -1,0 +1,597 @@
+[
+  {
+    "_id": "65c61a5ad3ced60fbe1c0cc8",
+    "uid": "427fbcef-fe1b-4eaa-9f70-09ab443564db",
+    "productionId": "427fbcef-fe1b-4eaa-9f70-09ab443564db",
+    "title": "Schwabenstreiche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "3",
+    "date": "1872-02-12T12:00:00.000Z",
+    "season": "1871/1872",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Georg Künkel",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b07e",
+        "additional": "1825-1892",
+        "firstName": "Marie",
+        "lastName": "Strassmann (Straßmann, auch Straßmann-Damböck))",
+        "role": "Seine Frau",
+        "fullName": "Marie Strassmann (Straßmann, auch Straßmann-Damböck))"
+      },
+      {
+        "_id": "6504166ba47588ad6024a902",
+        "additional": "",
+        "firstName": "Clara",
+        "lastName": "Guinand",
+        "role": "Martha",
+        "fullName": "Clara Guinand"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Ratsherr",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Hans",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada9",
+        "additional": "1837-1907",
+        "firstName": "Günther",
+        "lastName": "Pettera",
+        "role": "Ratsherr Jalk",
+        "fullName": "Günther Pettera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a849",
+        "additional": "1842-1908",
+        "firstName": "Leo",
+        "lastName": "Friedrich",
+        "role": "Ratsherr Jäckele",
+        "fullName": "Leo Friedrich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Ratsherr Katzenstein",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Salome",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Vroni",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Peter Krummhaar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a869",
+        "additional": "1844-1917",
+        "firstName": "Cäsar",
+        "lastName": "Galster",
+        "role": "Friedrich",
+        "fullName": "Cäsar Galster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tobias Heller",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Hofjunker",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Haslein",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Gundele",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe8",
+        "additional": "1870-1872",
+        "firstName": "Antonie",
+        "lastName": "Link",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Antonie Link"
+      },
+      {
+        "_id": "655e952d0080658502caf2af",
+        "firstName": "Marie",
+        "lastName": "Rinesch",
+        "additional": "",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Marie Rinesch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ratsdiener",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Offizier",
+        "fullName": "Matthias Jehly"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6fe",
+        "additional": "",
+        "firstName": "Theodor",
+        "lastName": "Gassmann",
+        "fullName": "Theodor Gassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0305.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1872/1872-02-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665340144e11902147034a29",
+    "uid": "c6bc051e-3dd1-42df-adbd-4af6a3b8347c",
+    "productionId": "427fbcef-fe1b-4eaa-9f70-09ab443564db",
+    "title": "Schwabenstreiche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1872-02-13T10:55:00.000Z",
+    "season": "1871/1872",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Georg Künkel",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b07e",
+        "additional": "1825-1892",
+        "firstName": "Marie",
+        "lastName": "Strassmann (Straßmann, auch Straßmann-Damböck))",
+        "role": "Seine Frau",
+        "fullName": "Marie Strassmann (Straßmann, auch Straßmann-Damböck))"
+      },
+      {
+        "_id": "6504166ba47588ad6024a902",
+        "additional": "",
+        "firstName": "Clara",
+        "lastName": "Guinand",
+        "role": "Martha",
+        "fullName": "Clara Guinand"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Ratsherr",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Hans",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada9",
+        "additional": "1837-1907",
+        "firstName": "Günther",
+        "lastName": "Pettera",
+        "role": "Ratsherr Jalk",
+        "fullName": "Günther Pettera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a849",
+        "additional": "1842-1908",
+        "firstName": "Leo",
+        "lastName": "Friedrich",
+        "role": "Ratsherr Jäckele",
+        "fullName": "Leo Friedrich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Ratsherr Katzenstein",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Salome",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Vroni",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Peter Krummhaar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a869",
+        "additional": "1844-1917",
+        "firstName": "Cäsar",
+        "lastName": "Galster",
+        "role": "Friedrich",
+        "fullName": "Cäsar Galster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tobias Heller",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Hofjunker",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Haslein",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Gundele",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe8",
+        "additional": "1870-1872",
+        "firstName": "Antonie",
+        "lastName": "Link",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Antonie Link"
+      },
+      {
+        "_id": "655e952d0080658502caf2af",
+        "firstName": "Marie",
+        "lastName": "Rinesch",
+        "additional": "",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Marie Rinesch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ratsdiener",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Offizier",
+        "fullName": "Matthias Jehly"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6fe",
+        "additional": "",
+        "firstName": "Theodor",
+        "lastName": "Gassmann",
+        "fullName": "Theodor Gassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1872/1872-02-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6653420b4e119021470374b7",
+    "uid": "268d6014-8ab4-42d5-b899-28dcbc166c57",
+    "productionId": "427fbcef-fe1b-4eaa-9f70-09ab443564db",
+    "title": "Schwabenstreiche",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1872-02-16T10:55:00.000Z",
+    "season": "1871/1872",
+    "cast": [
+      {
+        "_id": "6556711b0080658502bfb4cf",
+        "firstName": "Dr. August",
+        "lastName": "Förster",
+        "additional": "1828-1889",
+        "role": "Georg Künkel",
+        "fullName": "Dr. August Förster"
+      },
+      {
+        "_id": "6504166ba47588ad6024b07e",
+        "additional": "1825-1892",
+        "firstName": "Marie",
+        "lastName": "Strassmann (Straßmann, auch Straßmann-Damböck))",
+        "role": "Seine Frau",
+        "fullName": "Marie Strassmann (Straßmann, auch Straßmann-Damböck))"
+      },
+      {
+        "_id": "6504166ba47588ad6024a902",
+        "additional": "",
+        "firstName": "Clara",
+        "lastName": "Guinand",
+        "role": "Martha",
+        "fullName": "Clara Guinand"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Ratsherr",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Hans",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ada9",
+        "additional": "1837-1907",
+        "firstName": "Günther",
+        "lastName": "Pettera",
+        "role": "Ratsherr Jalk",
+        "fullName": "Günther Pettera"
+      },
+      {
+        "_id": "6504166ba47588ad6024a849",
+        "additional": "1842-1908",
+        "firstName": "Leo",
+        "lastName": "Friedrich",
+        "role": "Ratsherr Jäckele",
+        "fullName": "Leo Friedrich"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Ratsherr Katzenstein",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "6504166ba47588ad6024a931",
+        "additional": "1800-1884",
+        "firstName": "Amalie",
+        "lastName": "Haizinger-Neumann",
+        "role": "Salome",
+        "fullName": "Amalie Haizinger-Neumann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Vroni",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Peter Krummhaar",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a869",
+        "additional": "1844-1917",
+        "firstName": "Cäsar",
+        "lastName": "Galster",
+        "role": "Friedrich",
+        "fullName": "Cäsar Galster"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tobias Heller",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Hofjunker",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Haslein",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6d8",
+        "additional": "1843-1902, Pseud. Wallis, Alfred",
+        "firstName": "Emil",
+        "lastName": "Ferrari",
+        "role": "Gundele",
+        "fullName": "Emil Ferrari"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe8",
+        "additional": "1870-1872",
+        "firstName": "Antonie",
+        "lastName": "Link",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Antonie Link"
+      },
+      {
+        "_id": "655e952d0080658502caf2af",
+        "firstName": "Marie",
+        "lastName": "Rinesch",
+        "additional": "",
+        "role": "Drei Bürgerinnen",
+        "fullName": "Marie Rinesch"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Ratsdiener",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa43",
+        "additional": "1822-1892",
+        "firstName": "Matthias",
+        "lastName": "Jehly",
+        "role": "Offizier",
+        "fullName": "Matthias Jehly"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6fe",
+        "additional": "",
+        "firstName": "Theodor",
+        "lastName": "Gassmann",
+        "fullName": "Theodor Gassmann"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1872/1872-02-16.jpeg"
+    ],
+    "comment": ""
+  }
+]

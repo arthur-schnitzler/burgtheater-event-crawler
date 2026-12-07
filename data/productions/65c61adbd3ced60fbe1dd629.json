@@ -1,0 +1,831 @@
+[
+  {
+    "_id": "65c61adbd3ced60fbe1dd629",
+    "uid": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "productionId": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "title": "Der Sonnwendhof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Neueinstudierung",
+    "count": "8",
+    "date": "1895-05-23T12:00:00.000Z",
+    "season": "1894/1895",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Monica",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Valentin",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024affd",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Slanar",
+        "role": "Wolfgang",
+        "fullName": "Gustav Slanar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Crescenz",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Franzl",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76e",
+        "additional": "1892-1906",
+        "firstName": "Marie von",
+        "lastName": "Eckert (Ekert)",
+        "role": "Maria",
+        "fullName": "Marie von Eckert (Ekert)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Mathias",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Anna",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Pfarrer",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Kesselflicker",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a88f",
+        "additional": "",
+        "firstName": "Camilla",
+        "lastName": "Gerzhofer",
+        "role": "Kind",
+        "fullName": "Camilla Gerzhofer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0381.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-05-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666a92a5cd334071f7e466a8",
+    "uid": "5b77db9c-d898-4dd6-86f0-0bda03100b99",
+    "productionId": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "title": "Der Sonnwendhof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1895-05-28T11:00:00.000Z",
+    "season": "1894/1895",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Monica",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Valentin",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024affd",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Slanar",
+        "role": "Wolfgang",
+        "fullName": "Gustav Slanar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Crescenz",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Franzl",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76e",
+        "additional": "1892-1906",
+        "firstName": "Marie von",
+        "lastName": "Eckert (Ekert)",
+        "role": "Maria",
+        "fullName": "Marie von Eckert (Ekert)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Mathias",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Anna",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Pfarrer",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Kesselflicker",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a88f",
+        "additional": "",
+        "firstName": "Camilla",
+        "lastName": "Gerzhofer",
+        "role": "Kind",
+        "fullName": "Camilla Gerzhofer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-05-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666a9555cd334071f7e4a047",
+    "uid": "4628e88f-538e-4748-ac9b-f4b9aede51c7",
+    "productionId": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "title": "Der Sonnwendhof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1895-06-04T11:00:00.000Z",
+    "season": "1894/1895",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Monica",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Valentin",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024affd",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Slanar",
+        "role": "Wolfgang",
+        "fullName": "Gustav Slanar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Crescenz",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Franzl",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76e",
+        "additional": "1892-1906",
+        "firstName": "Marie von",
+        "lastName": "Eckert (Ekert)",
+        "role": "Maria",
+        "fullName": "Marie von Eckert (Ekert)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Mathias",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Anna",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Pfarrer",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024acef",
+        "additional": "1864-1936",
+        "firstName": "Josef",
+        "lastName": "Moser",
+        "role": "Kesselflicker",
+        "fullName": "Josef Moser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a88f",
+        "additional": "",
+        "firstName": "Camilla",
+        "lastName": "Gerzhofer",
+        "role": "Kind",
+        "fullName": "Camilla Gerzhofer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1895/1895-06-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666c187ecd334071f70337d4",
+    "uid": "cfd5168a-214e-4465-8e7d-b4a9089e340d",
+    "productionId": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "title": "Der Sonnwendhof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1896-05-01T11:00:00.000Z",
+    "season": "1895/1896",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Monica",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Valentin",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024affd",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Slanar",
+        "role": "Wolfgang",
+        "fullName": "Gustav Slanar"
+      },
+      {
+        "_id": "6504166ba47588ad6024a969",
+        "additional": "geb. Schneeberger, 1843-1898",
+        "firstName": "Helene",
+        "lastName": "Hartmann",
+        "role": "Crescenz",
+        "fullName": "Helene Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Franzl",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76e",
+        "additional": "1892-1906",
+        "firstName": "Marie von",
+        "lastName": "Eckert (Ekert)",
+        "role": "Maria",
+        "fullName": "Marie von Eckert (Ekert)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Mathias",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Anna",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Pfarrer",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Kesselflicker",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a88f",
+        "additional": "",
+        "firstName": "Camilla",
+        "lastName": "Gerzhofer",
+        "role": "Kind",
+        "fullName": "Camilla Gerzhofer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1896/1896-05-01.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666ed796cd334071f739bff2",
+    "uid": "90295f83-6e74-4bbc-a49d-f60113db5473",
+    "productionId": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "title": "Der Sonnwendhof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1897-03-28T11:00:00.000Z",
+    "season": "1896/1897",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Monica",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Valentin",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024affd",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Slanar",
+        "role": "Wolfgang",
+        "fullName": "Gustav Slanar"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Crescenz",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Franzl",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76e",
+        "additional": "1892-1906",
+        "firstName": "Marie von",
+        "lastName": "Eckert (Ekert)",
+        "role": "Maria",
+        "fullName": "Marie von Eckert (Ekert)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Mathias",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Anna",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Pfarrer",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Kesselflicker",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a88f",
+        "additional": "",
+        "firstName": "Camilla",
+        "lastName": "Gerzhofer",
+        "role": "Kind",
+        "fullName": "Camilla Gerzhofer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1897/1897-03-28.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1897/1897-03-28_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66700abecd334071f752773f",
+    "uid": "945b51ed-ad13-4a65-8c4b-d9c785fcea25",
+    "productionId": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "title": "Der Sonnwendhof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-01-23T11:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Monica",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Valentin",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a650",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Bruffel",
+        "role": "Wolfgang",
+        "fullName": "Rudolf Bruffel"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Crescenz",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Franzl",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76e",
+        "additional": "1892-1906",
+        "firstName": "Marie von",
+        "lastName": "Eckert (Ekert)",
+        "role": "Maria",
+        "fullName": "Marie von Eckert (Ekert)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Mathias",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Anna",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Pfarrer",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Kesselflicker",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a88f",
+        "additional": "",
+        "firstName": "Camilla",
+        "lastName": "Gerzhofer",
+        "role": "Kind",
+        "fullName": "Camilla Gerzhofer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-01-23.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-01-23_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "666f3a9fcd334071f741eaf2",
+    "uid": "5b4cbe9e-f509-48eb-ab65-8c31421cfd11",
+    "productionId": "8033dca8-b7a7-4cbc-ae75-020eacc1e8d8",
+    "title": "Der Sonnwendhof",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1898-03-19T11:00:00.000Z",
+    "season": "1897/1898",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abca",
+        "additional": "geb. Precheisen, 1853-1935",
+        "firstName": "Olga",
+        "lastName": "Lewinsky",
+        "role": "Monica",
+        "fullName": "Olga Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Valentin",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a650",
+        "additional": "",
+        "firstName": "Rudolf",
+        "lastName": "Bruffel",
+        "role": "Wolfgang",
+        "fullName": "Rudolf Bruffel"
+      },
+      {
+        "_id": "6504166ba47588ad6024af5f",
+        "additional": "1834-1905",
+        "firstName": "Amalie",
+        "lastName": "Schönchen",
+        "role": "Crescenz",
+        "fullName": "Amalie Schönchen"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa80",
+        "additional": "1876-1948",
+        "firstName": "Anna",
+        "lastName": "Kallina",
+        "role": "Franzl",
+        "fullName": "Anna Kallina"
+      },
+      {
+        "_id": "6504166ba47588ad6024a76e",
+        "additional": "1892-1906",
+        "firstName": "Marie von",
+        "lastName": "Eckert (Ekert)",
+        "role": "Maria",
+        "fullName": "Marie von Eckert (Ekert)"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Mathias",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024af7a",
+        "additional": "1855-1940",
+        "firstName": "Katharina",
+        "lastName": "Schratt",
+        "role": "Anna",
+        "fullName": "Katharina Schratt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Pfarrer",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Kesselflicker",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a88f",
+        "additional": "",
+        "firstName": "Camilla",
+        "lastName": "Gerzhofer",
+        "role": "Kind",
+        "fullName": "Camilla Gerzhofer"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1898/1898-03-19.jpg"
+    ],
+    "comment": ""
+  }
+]

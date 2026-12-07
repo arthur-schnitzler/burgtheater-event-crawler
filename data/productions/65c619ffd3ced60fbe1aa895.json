@@ -1,0 +1,754 @@
+[
+  {
+    "_id": "65c619ffd3ced60fbe1aa895",
+    "uid": "6bdc3116-74c4-4c02-8956-f55c3ce4d949",
+    "productionId": "6bdc3116-74c4-4c02-8956-f55c3ce4d949",
+    "title": "Das Konzert",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "4",
+    "date": "1855-01-09T12:00:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Schwarz",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96f",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Margarethe Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Becker",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Linsing",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Weiss",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau Birkenfeld",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Blau",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Otto Rosenau",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Gerstheim",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Frau Blandini",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Musiker",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Traube",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fuchs",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Kellner",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Dienstmädchen",
+        "fullName": "Laura Sandoz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0258.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-09.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b38bff0392a8e798bd6bd",
+    "uid": "8af6b15f-5370-4317-ac34-877ab50205b5",
+    "productionId": "6bdc3116-74c4-4c02-8956-f55c3ce4d949",
+    "title": "Das Konzert",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-01-10T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Schwarz",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96f",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Margarethe Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Becker",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Linsing",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Weiss",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau Birkenfeld",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Blau",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Otto Rosenau",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Gerstheim",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Frau Blandini",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Musiker",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Traube",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fuchs",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Kellner",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Dienstmädchen",
+        "fullName": "Laura Sandoz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b3b0bf0392a8e798c0686",
+    "uid": "b75a644a-2742-4f6e-8bba-e49bc3db7fea",
+    "productionId": "6bdc3116-74c4-4c02-8956-f55c3ce4d949",
+    "title": "Das Konzert",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-01-13T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Schwarz",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96f",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Margarethe Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Becker",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Linsing",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Weiss",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau Birkenfeld",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Blau",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Otto Rosenau",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Gerstheim",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Frau Blandini",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Musiker",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Traube",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fuchs",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Kellner",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Dienstmädchen",
+        "fullName": "Laura Sandoz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-13.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-13_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b4369f0392a8e798cb021",
+    "uid": "0a19f5fd-caee-44a7-b1a2-e2a6733d5c04",
+    "productionId": "6bdc3116-74c4-4c02-8956-f55c3ce4d949",
+    "title": "Das Konzert",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-01-17T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Schwarz",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96f",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Margarethe Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Becker",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Linsing",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Weiss",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau Birkenfeld",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Blau",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Otto Rosenau",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Gerstheim",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Frau Blandini",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Musiker",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Traube",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fuchs",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Kellner",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Dienstmädchen",
+        "fullName": "Laura Sandoz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663b518af0392a8e798dd0ee",
+    "uid": "6762db1b-7cea-4ad7-bf4e-b45ac0d407d3",
+    "productionId": "6bdc3116-74c4-4c02-8956-f55c3ce4d949",
+    "title": "Das Konzert",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1855-01-20T10:55:00.000Z",
+    "season": "1854/1855",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ab9f",
+        "additional": "1794-1884",
+        "firstName": "Carl",
+        "lastName": "La Roche",
+        "role": "Schwarz",
+        "fullName": "Carl La Roche"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96f",
+        "additional": "",
+        "firstName": "Margarethe",
+        "lastName": "Hartmann",
+        "role": "Emilie",
+        "fullName": "Margarethe Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Becker",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Linsing",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac22",
+        "additional": "",
+        "firstName": "Jakob",
+        "lastName": "Lussberger",
+        "role": "Weiss",
+        "fullName": "Jakob Lussberger"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab3",
+        "additional": "1834-1898",
+        "firstName": "Marie",
+        "lastName": "Kierschner",
+        "role": "Frau Birkenfeld",
+        "fullName": "Marie Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Blau",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Otto Rosenau",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Gerstheim",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad0f",
+        "additional": "1818-1905",
+        "firstName": "Louise",
+        "lastName": "Neumann",
+        "role": "Frau Blandini",
+        "fullName": "Louise Neumann"
+      },
+      {
+        "_id": "65528a230080658502b7cfd7",
+        "firstName": "Heinrich",
+        "lastName": "Jürgan",
+        "additional": "1829-1887",
+        "role": "Musiker",
+        "fullName": "Heinrich Jürgan"
+      },
+      {
+        "_id": "6504166ba47588ad6024af2a",
+        "additional": "1797-1866",
+        "firstName": "Josef",
+        "lastName": "Schmidt",
+        "role": "Traube",
+        "fullName": "Josef Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Fuchs",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Kellner",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6552c67f0080658502b9cdb6",
+        "firstName": "Laura",
+        "lastName": "Sandoz",
+        "additional": "",
+        "role": "Dienstmädchen",
+        "fullName": "Laura Sandoz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b2b4",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Benedix",
+        "fullName": "Roderich Benedix"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1855/1855-01-20.jpeg"
+    ],
+    "comment": ""
+  }
+]

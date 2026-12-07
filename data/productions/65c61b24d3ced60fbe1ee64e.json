@@ -1,0 +1,1033 @@
+[
+  {
+    "_id": "65c61b24d3ced60fbe1ee64e",
+    "uid": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "10",
+    "date": "1909-09-18T12:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0425.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-09-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66795c8dcd334071f711559b",
+    "uid": "73636be8-974b-4e57-9d8a-b2ac1aac8d47",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-09-19T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-09-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66795ce3cd334071f7115d58",
+    "uid": "2d62c2f5-1e56-4bdc-a4f4-17689c373522",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-09-21T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-09-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66795d6bcd334071f711698e",
+    "uid": "15b335cb-893f-4944-bec1-d2ec71cbfe6f",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-09-24T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-09-24.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66795edbcd334071f7118ba4",
+    "uid": "3a4dcb13-d1f7-474c-86db-ba23a1c44f7c",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-09-28T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-09-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6679613dcd334071f711c464",
+    "uid": "ff32af9d-9249-4c8a-ad07-f39cf6dfb5e7",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-10-05T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-10-05.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6679632acd334071f711f196",
+    "uid": "c89e3b41-b935-4649-b0d4-4b49e515b574",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-10-12T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-10-12.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667967f5cd334071f7125cae",
+    "uid": "e02b9e43-215a-4a3f-9cc7-06edf5581b8d",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-10-21T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-10-21.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66796bf0cd334071f712c0fd",
+    "uid": "84680a1a-ff14-4b76-b938-9daeedaced6d",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-11-03T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8af",
+        "additional": "1856-1920",
+        "firstName": "Oskar",
+        "lastName": "Gimnig",
+        "role": "Graf",
+        "fullName": "Oskar Gimnig"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-11-03.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "667971e2cd334071f71349ca",
+    "uid": "9f58fc4a-a1f9-450b-b0d8-826cd64a0dd9",
+    "productionId": "fbece96b-43ce-4641-8554-b3038f5b8ca8",
+    "title": "Hohes Spiel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1909-11-24T11:00:00.000Z",
+    "season": "1909/1910",
+    "cast": [
+      {
+        "_id": "6564c76a0080658502e1aca7",
+        "firstName": "Alexander",
+        "lastName": "Römpler",
+        "additional": "1860-1909",
+        "role": "Richter",
+        "fullName": "Alexander Römpler"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab08",
+        "additional": "",
+        "firstName": "Arnold",
+        "lastName": "Korff",
+        "role": "Gunnar, sein Sohn",
+        "fullName": "Arnold Korff"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac81",
+        "additional": "1880-1960",
+        "firstName": "Lotte",
+        "lastName": "Medelsky",
+        "role": "Signe, Gunnars Schwägerin",
+        "fullName": "Lotte Medelsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024b0f5",
+        "additional": "1871-1965",
+        "firstName": "Otto",
+        "lastName": "Tressler",
+        "role": "Ivar",
+        "fullName": "Otto Tressler"
+      },
+      {
+        "_id": "6567bf44008065850213a7b0",
+        "firstName": "Georg",
+        "lastName": "Muratori",
+        "additional": "1875-1921",
+        "role": "Apotheker",
+        "fullName": "Georg Muratori"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "role": "Graf",
+        "fullName": "Theodor Brandt"
+      },
+      {
+        "_id": "6504166ba47588ad6024abe4",
+        "additional": "auch Herdan",
+        "firstName": "Claire",
+        "lastName": "Liesenberg",
+        "role": "Hausmädchen",
+        "fullName": "Claire Liesenberg"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "6504166ba47588ad6024b88d",
+        "additional": "",
+        "firstName": "Emil",
+        "lastName": "Schering",
+        "fullName": "Emil Schering",
+        "role": "Deutsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a646",
+        "additional": "1855-1939",
+        "firstName": "Theodor",
+        "lastName": "Brandt",
+        "fullName": "Theodor Brandt",
+        "role": "Regie"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b69c",
+        "additional": "",
+        "firstName": "Ernst",
+        "lastName": "Didring",
+        "fullName": "Ernst Didring"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1909/1909-11-24.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "_id": "65c61abdd3ced60fbe1d642d",
+    "uid": "ed1d6f53-e696-44f7-9d56-0c1de64ed535",
+    "productionId": "ed1d6f53-e696-44f7-9d56-0c1de64ed535",
+    "title": "Hannibal",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "2",
+    "date": "1891-02-14T12:00:00.000Z",
+    "season": "1890/1891",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Hannibal",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Scipio",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a907",
+        "additional": "",
+        "firstName": "Moritz",
+        "lastName": "Gruder",
+        "role": "Mago",
+        "fullName": "Moritz Gruder"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0365.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1891/1891-02-14.jpg"
+    ],
+    "comment": "Zum 100. Geburtstag von Grillparzer. \nZwischen den beiden Stücken wurde Esther aufgeführt. "
+  },
+  {
+    "_id": "66674ec0cd334071f7a26c04",
+    "uid": "3da16cdd-3fd9-47ba-8f5a-563d5728ea08",
+    "productionId": "ed1d6f53-e696-44f7-9d56-0c1de64ed535",
+    "title": "Hannibal",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1891-02-19T10:55:00.000Z",
+    "season": "1890/1891",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Hannibal",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Scipio",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024a907",
+        "additional": "",
+        "firstName": "Moritz",
+        "lastName": "Gruder",
+        "role": "Mago",
+        "fullName": "Moritz Gruder"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b3c9",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Grillparzer",
+        "fullName": "Franz Grillparzer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1891/1891-02-19.jpg"
+    ],
+    "comment": ""
+  }
+]

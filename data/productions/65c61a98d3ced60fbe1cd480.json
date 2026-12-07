@@ -1,0 +1,597 @@
+[
+  {
+    "_id": "65c61a98d3ced60fbe1cd480",
+    "uid": "fd0f57b5-7884-499b-9619-5165fa35bdf1",
+    "productionId": "fd0f57b5-7884-499b-9619-5165fa35bdf1",
+    "title": "Der deutsche Michel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "3",
+    "date": "1883-12-15T12:00:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Michel Obentraut",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Konrad",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Philipp",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Graf Heyen",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Katharina",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Kathrein",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Christiane",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Quade",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Stichler",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Wolff",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4e4",
+        "additional": "1837-1889",
+        "firstName": "Louis",
+        "lastName": "Nötel",
+        "role": "Johann",
+        "fullName": "Louis Nötel"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Peter",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91d",
+        "additional": "",
+        "firstName": "Emma",
+        "lastName": "Hachmann",
+        "role": "Adolfine",
+        "fullName": "Emma Hachmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af1e",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Schlesinger",
+        "role": "Barbara",
+        "fullName": "Marie Schlesinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Marie",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Juliane",
+        "fullName": "Anna Bock"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Spitisi",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "Ratsbote",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Kurier",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Kantor",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Marktmeister",
+        "fullName": "Franz Fiala"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4e4",
+        "additional": "1837-1889",
+        "firstName": "Louis",
+        "lastName": "Nötel",
+        "fullName": "Louis Nötel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0337.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1883/1883-12-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665db3a94e11902147d7fba5",
+    "uid": "7b3b33b7-f9b5-4cbf-b96d-1d969b401255",
+    "productionId": "fd0f57b5-7884-499b-9619-5165fa35bdf1",
+    "title": "Der deutsche Michel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1883-12-16T10:55:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Michel Obentraut",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Konrad",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Philipp",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Graf Heyen",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Katharina",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Kathrein",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Christiane",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Quade",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Stichler",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Wolff",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4e4",
+        "additional": "1837-1889",
+        "firstName": "Louis",
+        "lastName": "Nötel",
+        "role": "Johann",
+        "fullName": "Louis Nötel"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Peter",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91d",
+        "additional": "",
+        "firstName": "Emma",
+        "lastName": "Hachmann",
+        "role": "Adolfine",
+        "fullName": "Emma Hachmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af1e",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Schlesinger",
+        "role": "Barbara",
+        "fullName": "Marie Schlesinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Marie",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Juliane",
+        "fullName": "Anna Bock"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Spitisi",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "Ratsbote",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Kurier",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Kantor",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Marktmeister",
+        "fullName": "Franz Fiala"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4e4",
+        "additional": "1837-1889",
+        "firstName": "Louis",
+        "lastName": "Nötel",
+        "fullName": "Louis Nötel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1883/1883-12-16.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "665db3d74e11902147d8007c",
+    "uid": "5175d23e-b07a-4e62-bcff-44f83cbd70e0",
+    "productionId": "fd0f57b5-7884-499b-9619-5165fa35bdf1",
+    "title": "Der deutsche Michel",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1883-12-18T10:55:00.000Z",
+    "season": "1883/1884",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a58d",
+        "additional": "1828-1917",
+        "firstName": "Bernhard",
+        "lastName": "Baumeister",
+        "role": "Michel Obentraut",
+        "fullName": "Bernhard Baumeister"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Konrad",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Philipp",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51c",
+        "additional": "1842-1910",
+        "firstName": "Carl",
+        "lastName": "Arnau",
+        "role": "Graf Heyen",
+        "fullName": "Carl Arnau"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Katharina",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9ee",
+        "additional": "1857-1920",
+        "firstName": "Stella",
+        "lastName": "Hohenfels",
+        "role": "Kathrein",
+        "fullName": "Stella Hohenfels"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Christiane",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a51b",
+        "additional": "1844-1910",
+        "firstName": "Josef",
+        "lastName": "Altmann",
+        "role": "Quade",
+        "fullName": "Josef Altmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Stichler",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab16",
+        "additional": "1846-1916",
+        "firstName": "Ferdinand",
+        "lastName": "Kracher",
+        "role": "Wolff",
+        "fullName": "Ferdinand Kracher"
+      },
+      {
+        "_id": "6504166ba47588ad6024b4e4",
+        "additional": "1837-1889",
+        "firstName": "Louis",
+        "lastName": "Nötel",
+        "role": "Johann",
+        "fullName": "Louis Nötel"
+      },
+      {
+        "_id": "6561eeb70080658502cf2eea",
+        "firstName": "Friedrich",
+        "lastName": "Rüden",
+        "additional": "1836-1900",
+        "role": "Peter",
+        "fullName": "Friedrich Rüden"
+      },
+      {
+        "_id": "6504166ba47588ad6024a91d",
+        "additional": "",
+        "firstName": "Emma",
+        "lastName": "Hachmann",
+        "role": "Adolfine",
+        "fullName": "Emma Hachmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024af1e",
+        "additional": "",
+        "firstName": "Marie",
+        "lastName": "Schlesinger",
+        "role": "Barbara",
+        "fullName": "Marie Schlesinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b153",
+        "additional": "Hofschauspielerin, verehel. Goschalla",
+        "firstName": "Rosa",
+        "lastName": "Wagner",
+        "role": "Marie",
+        "fullName": "Rosa Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a623",
+        "additional": "",
+        "firstName": "Anna",
+        "lastName": "Bock",
+        "role": "Juliane",
+        "fullName": "Anna Bock"
+      },
+      {
+        "_id": "6504166ba47588ad6024af60",
+        "additional": "1836-1902",
+        "firstName": "Hermann",
+        "lastName": "Schöne",
+        "role": "Spitisi",
+        "fullName": "Hermann Schöne"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9acd",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Dürer",
+        "role": "Ratsbote",
+        "fullName": "Eduard Dürer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ee",
+        "additional": "1878-1932",
+        "firstName": "Josef",
+        "lastName": "Wiesner",
+        "role": "Kurier",
+        "fullName": "Josef Wiesner"
+      },
+      {
+        "_id": "656505210080658502e54065",
+        "firstName": "Friedrich",
+        "lastName": "Färber",
+        "additional": "1884-1907",
+        "role": "Kantor",
+        "fullName": "Friedrich Färber"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7dd",
+        "additional": "1853-1907",
+        "firstName": "Franz",
+        "lastName": "Fiala",
+        "role": "Marktmeister",
+        "fullName": "Franz Fiala"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b4e4",
+        "additional": "1837-1889",
+        "firstName": "Louis",
+        "lastName": "Nötel",
+        "fullName": "Louis Nötel"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1883/1883-12-18.jpg"
+    ],
+    "comment": ""
+  }
+]

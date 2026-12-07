@@ -30,7 +30,9 @@ import requests
 from tqdm import tqdm
 
 IIIF = "https://iiif.onb.ac.at/images/ANNO/{id}/{page:08d}/info.json"
-ANNO = "https://anno.onb.ac.at/cgi-content/anno?aid={aid}&datum={datum}"
+ANNO = "https://anno.onb.ac.at/cgi-content/anno?aid={aid}&datum={datum}&seite={seite}"
+# Seitenzuordnung für mehrseitige wtz-Zettel (aus anno_wtz_pages.py)
+WTZ_PAGES = os.path.join("data", "anno_wtz_seiten.csv")
 CACHE = os.path.join("data", "anno_cache.json")
 OUT = os.path.join("data", "anno_theaterzettel.csv")
 
@@ -143,12 +145,18 @@ def main():
 
 
 def write_csv(cache):
+    page_of = {}
+    if os.path.exists(WTZ_PAGES):
+        with open(WTZ_PAGES, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                page_of[(r["anno_id"], r["haus"])] = int(r["seite"])
     rows = []
     for anno_id, pages in cache.items():
         if not pages:
             continue
         aid, datum = anno_id[:3], anno_id[3:]
         for house in HOUSES[aid]:
+            page = page_of.get((anno_id, house), 1)
             rows.append(
                 {
                     "datum": f"{datum[:4]}-{datum[4:6]}-{datum[6:]}",
@@ -156,15 +164,25 @@ def write_csv(cache):
                     "aid": aid,
                     "anno_id": anno_id,
                     "seiten": pages,
-                    "anno_url": ANNO.format(aid=aid, datum=datum),
-                    "iiif_image": IIIF.format(id=anno_id, page=1).removesuffix(
+                    "seite": page,
+                    "anno_url": ANNO.format(aid=aid, datum=datum, seite=page),
+                    "iiif_image": IIIF.format(id=anno_id, page=page).removesuffix(
                         "info.json"
                     )
                     + "full/full/0/default.jpg",
                 }
             )
     rows.sort(key=lambda r: (r["datum"], r["haus"]))
-    fields = ["datum", "haus", "aid", "anno_id", "seiten", "anno_url", "iiif_image"]
+    fields = [
+        "datum",
+        "haus",
+        "aid",
+        "anno_id",
+        "seiten",
+        "seite",
+        "anno_url",
+        "iiif_image",
+    ]
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()

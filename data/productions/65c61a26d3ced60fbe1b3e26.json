@@ -1,0 +1,855 @@
+[
+  {
+    "_id": "65c61a26d3ced60fbe1b3e26",
+    "uid": "db84ccee-642b-4c88-9803-266e502fb80b",
+    "productionId": "db84ccee-642b-4c88-9803-266e502fb80b",
+    "title": "Ein Ring",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "6",
+    "date": "1861-08-30T12:00:00.000Z",
+    "season": "1860/1861",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Du Plessis",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Amadée",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Marquise Mortémar",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Prinzessin Rose",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marquis Silly",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Vicomte Duras",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Page",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "François",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Mathieu",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Pelètier",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Aimée",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9e4",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Hirsch",
+        "role": "Micheaud",
+        "fullName": "Heinrich Hirsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Barbara",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0276.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-08-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664864e9e027ead1c14ff8c2",
+    "uid": "d3a21272-874f-445b-adf3-28a0f121b9b9",
+    "productionId": "db84ccee-642b-4c88-9803-266e502fb80b",
+    "title": "Ein Ring",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-08-31T10:55:00.000Z",
+    "season": "1860/1861",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Du Plessis",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Amadée",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Marquise Mortémar",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Prinzessin Rose",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marquis Silly",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Vicomte Duras",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Page",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "François",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Mathieu",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Pelètier",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Aimée",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9e4",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Hirsch",
+        "role": "Micheaud",
+        "fullName": "Heinrich Hirsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Barbara",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-08-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664866a7e027ead1c1501f4f",
+    "uid": "27bb4105-06cd-4be8-8348-00a29193ac64",
+    "productionId": "db84ccee-642b-4c88-9803-266e502fb80b",
+    "title": "Ein Ring",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-09-04T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Du Plessis",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Amadée",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Marquise Mortémar",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Prinzessin Rose",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marquis Silly",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Vicomte Duras",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Page",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "François",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Mathieu",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Pelètier",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Aimée",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9e4",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Hirsch",
+        "role": "Micheaud",
+        "fullName": "Heinrich Hirsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Barbara",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-09-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66486775e027ead1c15031e3",
+    "uid": "c9420ff7-b618-403f-8c00-edccad5c512f",
+    "productionId": "db84ccee-642b-4c88-9803-266e502fb80b",
+    "title": "Ein Ring",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-09-07T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Du Plessis",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Amadée",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Marquise Mortémar",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Prinzessin Rose",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marquis Silly",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Vicomte Duras",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Page",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "François",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Mathieu",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Pelètier",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Aimée",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9e4",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Hirsch",
+        "role": "Micheaud",
+        "fullName": "Heinrich Hirsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Barbara",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-09-07.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664868b4e027ead1c1504ede",
+    "uid": "985f2604-dbcf-4dce-aba0-2bcdd3397653",
+    "productionId": "db84ccee-642b-4c88-9803-266e502fb80b",
+    "title": "Ein Ring",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-09-12T10:55:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Du Plessis",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Amadée",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Marquise Mortémar",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Prinzessin Rose",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marquis Silly",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Vicomte Duras",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Page",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "François",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Mathieu",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Pelètier",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Aimée",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9e4",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Hirsch",
+        "role": "Micheaud",
+        "fullName": "Heinrich Hirsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Barbara",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-09-12.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66486b8de027ead1c15090d2",
+    "uid": "6fcbf64e-72f3-488b-8202-def5816095f5",
+    "productionId": "db84ccee-642b-4c88-9803-266e502fb80b",
+    "title": "Ein Ring",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1861-09-29T11:07:00.000Z",
+    "season": "1861/1862",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Ludwig XV.",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b8b0",
+        "additional": "1834-1909",
+        "firstName": "Adolf",
+        "lastName": "Sonnenthal",
+        "role": "Du Plessis",
+        "fullName": "Adolf Sonnenthal"
+      },
+      {
+        "_id": "6504166ba47588ad6024a62f",
+        "additional": "1833-1919",
+        "firstName": "Marie",
+        "lastName": "Bossler (Boßler)",
+        "role": "Amadée",
+        "fullName": "Marie Bossler (Boßler)"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab4a",
+        "additional": "geb. Fournier",
+        "firstName": "Antonie",
+        "lastName": "Kronser",
+        "role": "Marquise Mortémar",
+        "fullName": "Antonie Kronser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a519",
+        "additional": "1819-1895, geb. Anschütz",
+        "firstName": "Auguste",
+        "lastName": "Koberwein",
+        "role": "Prinzessin Rose",
+        "fullName": "Auguste Koberwein"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marquis Silly",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52c",
+        "additional": "1816-1891",
+        "firstName": "Friedrich Louis",
+        "lastName": "Arnsburg",
+        "role": "Vicomte Duras",
+        "fullName": "Friedrich Louis Arnsburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a96d",
+        "additional": "1845-1917",
+        "firstName": "Louise von",
+        "lastName": "Hauenthal",
+        "role": "Page",
+        "fullName": "Louise von Hauenthal"
+      },
+      {
+        "_id": "655672180080658502bfb4f4",
+        "firstName": "Friedrich Wilhelm",
+        "lastName": "Bayer",
+        "additional": "1833-1898",
+        "role": "François",
+        "fullName": "Friedrich Wilhelm Bayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Mathieu",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Pelètier",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab46",
+        "additional": "1837-1918",
+        "firstName": "Anna",
+        "lastName": "Kratz",
+        "role": "Aimée",
+        "fullName": "Anna Kratz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9e4",
+        "additional": "",
+        "firstName": "Heinrich",
+        "lastName": "Hirsch",
+        "role": "Micheaud",
+        "fullName": "Heinrich Hirsch"
+      },
+      {
+        "_id": "6504166ba47588ad6024a7a9",
+        "additional": "verehl. Ardt (Arth)",
+        "firstName": "Anna",
+        "lastName": "Erhart",
+        "role": "Barbara",
+        "fullName": "Anna Erhart"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b62f",
+        "additional": "pseudonym: Waldherr, Willibald",
+        "firstName": "Charlotte",
+        "lastName": "Birch-Pfeiffer",
+        "fullName": "Charlotte Birch-Pfeiffer"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1861/1861-09-29.jpeg"
+    ],
+    "comment": ""
+  }
+]

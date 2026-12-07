@@ -1,0 +1,1227 @@
+[
+  {
+    "_id": "65c61a3dd3ced60fbe1b9801",
+    "uid": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Erstaufführung",
+    "count": "13",
+    "date": "1865-11-17T12:00:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso, Graf von Campetri, von der Partei der Guelfen",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra, seine Tochter",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio Dalesmanini, sein Neffe",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello, Kastellan",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora, Pietras Amme",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred, natürlicher Sohn Ezzelins von Romano",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich, Neffe Ezzelins",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo Schio",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0288.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-11-17.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c9d58e027ead1c1a76bb4",
+    "uid": "3d412bdc-1f4f-4068-94b7-c8635ad9a439",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-11-18T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-11-18.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c9e4be027ead1c1a78184",
+    "uid": "3eef0326-24d6-4fd1-8950-2a067bb17aaf",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-11-21T11:07:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-11-21.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c9f10e027ead1c1a793a9",
+    "uid": "956eec8b-ab90-4f76-8662-6033d9792f75",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-11-24T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-11-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664ca207e027ead1c1a7d67d",
+    "uid": "cb032eed-a23f-4ea4-be6c-0c43faa375b7",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-12-02T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-12-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664ca2e9e027ead1c1a7e8ca",
+    "uid": "31f3996f-5adc-4e07-ad4a-285083f189f7",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-12-05T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso, Graf von Campetri, von der Partei der Guelfen",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra, seine Tochter",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio Dalesmanini, sein Neffe",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello, Kastellan",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora, Pietras Amme",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred, natürlicher Sohn Ezzelins von Romano",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich, Neffe Ezzelins",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo Schio",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-12-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664ca4eae027ead1c1a8138a",
+    "uid": "30cb9f95-d0b8-4753-9129-4f3cc00883fa",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1865-12-10T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso, Graf von Campetri, von der Partei der Guelfen",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra, seine Tochter",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio Dalesmanini, sein Neffe",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello, Kastellan",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora, Pietras Amme",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred, natürlicher Sohn Ezzelins von Romano",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich, Neffe Ezzelins",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo Schio",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1865/1865-12-10.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cb1b4e027ead1c1a9284f",
+    "uid": "6c8eb778-b40a-4f7e-b4a6-2b6457392e4b",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-01-19T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso, Graf von Campetri, von der Partei der Guelfen",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra, seine Tochter",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio Dalesmanini, sein Neffe",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello, Kastellan",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora, Pietras Amme",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred, natürlicher Sohn Ezzelins von Romano",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich, Neffe Ezzelins",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo Schio",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-01-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c5ed2e027ead1c1a201c1",
+    "uid": "7607bfec-9654-441c-a184-ce8a3a228adb",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-04-04T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-04-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664c69d2e027ead1c1a2f3af",
+    "uid": "94a8a76b-3bc2-4b78-9bbe-4988104709d9",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-05-05T10:55:00.000Z",
+    "season": "1865/1866",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-05-05.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664cde12e027ead1c1ace16f",
+    "uid": "47e3a0ed-9c73-4cfc-b751-ff52ef52c83c",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1866-10-16T10:55:00.000Z",
+    "season": "1866/1867",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1866/1866-10-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "664dba58e027ead1c1beb4a4",
+    "uid": "88147115-21c3-42a1-b17b-4c61ba636572",
+    "productionId": "aa5f5715-649d-4434-9272-be0f7e2be34a",
+    "title": "Pietra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1868-05-05T10:55:00.000Z",
+    "season": "1867/1868",
+    "cast": [
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Tiso",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024b230",
+        "additional": "1834-1897, verehel. Gräfin O'Sullivan de Gras",
+        "firstName": "Charlotte",
+        "lastName": "Wolter",
+        "role": "Pietra",
+        "fullName": "Charlotte Wolter"
+      },
+      {
+        "_id": "6504166ba47588ad6024a95e",
+        "additional": "1844-1911",
+        "firstName": "Ernst",
+        "lastName": "Hartmann",
+        "role": "Leonisio",
+        "fullName": "Ernst Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024abc9",
+        "additional": "1835-1907",
+        "firstName": "Josef",
+        "lastName": "Lewinsky",
+        "role": "Gorello",
+        "fullName": "Josef Lewinsky"
+      },
+      {
+        "_id": "6504166ba47588ad6024a995",
+        "additional": "geb. Enghaus (1815-1910)",
+        "firstName": "Christine",
+        "lastName": "Hebbel",
+        "role": "Nora",
+        "fullName": "Christine Hebbel"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab3d",
+        "additional": "1839-1908",
+        "firstName": "Friedrich",
+        "lastName": "Krastel",
+        "role": "Manfred",
+        "fullName": "Friedrich Krastel"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Alberich",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab2",
+        "additional": "1838-1931",
+        "firstName": "Franz",
+        "lastName": "Kierschner",
+        "role": "Matteo",
+        "fullName": "Franz Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Pier Da Egna",
+        "fullName": "Emil Franz"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b80b",
+        "additional": "",
+        "firstName": "Salomon Hermann von",
+        "lastName": "Mosenthal",
+        "fullName": "Salomon Hermann von Mosenthal"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1868/1868-05-05.jpeg"
+    ],
+    "comment": ""
+  }
+]

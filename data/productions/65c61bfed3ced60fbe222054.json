@@ -1,0 +1,5400 @@
+[
+  {
+    "_id": "65c61bfed3ced60fbe222054",
+    "uid": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": "Neuinszenierung",
+    "count": "23",
+    "date": "1933-11-23T12:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst a. d. Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, Seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0558.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-11-23.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f10486af2b0e29f421f01",
+    "uid": "6316e9d2-27c8-4cee-892e-c7fd76bf3e9d",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-11-26T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024a52b",
+        "additional": "",
+        "firstName": "Edeltraude",
+        "lastName": "Arnoscht",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Edeltraude Arnoscht"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-11-26.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-11-26_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f74b96af2b0e29f4a365a",
+    "uid": "3602caa4-6f67-4bf0-8516-79af6724ac57",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-11-28T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-11-28.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f4e086af2b0e29f46d77a",
+    "uid": "ba470476-71bd-444d-bc41-398475115660",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-11-30T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-11-30.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f75256af2b0e29f4a3f0e",
+    "uid": "8b6ba8c9-d6db-49b5-a630-1a637a1bfb6b",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-03T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-03.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-03_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f52a66af2b0e29f47416c",
+    "uid": "9fa8beed-44cf-4af2-b641-08a84a98fa04",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-04T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-04.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f53156af2b0e29f474c31",
+    "uid": "fc2c920a-61aa-41e3-a797-948a066921fd",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-06T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-06.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-06_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f54a86af2b0e29f4770e3",
+    "uid": "cb2398cc-900c-48ea-99da-0a4be0a78ca4",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-08T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-08.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f57286af2b0e29f47aa5e",
+    "uid": "1e152f34-96fe-4a94-bfe1-51673bfeb3cb",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-13T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-13.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f586c6af2b0e29f47c757",
+    "uid": "9e6d051a-ee86-456a-89a5-088f6915799f",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-15T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-15.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f596c6af2b0e29f47dcfe",
+    "uid": "779fbf80-47de-4305-a492-eb5592c65de0",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-18T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f5c706af2b0e29f482105",
+    "uid": "52588368-162b-4e11-ad9e-f64b32c18374",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-22T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-22.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f7df16af2b0e29f4b0252",
+    "uid": "8947de3b-003e-48b7-875c-22227d7ac1b8",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-25T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-25.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-25_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f7bfe6af2b0e29f4ad736",
+    "uid": "667aaaf3-0b1f-4332-84c7-5279e02f3e8b",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1933-12-31T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b21d",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Wittmayer",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Gustav Wittmayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-31.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1933/1933-12-31_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f92286af2b0e29f4cd7f1",
+    "uid": "e50f0fb0-3d16-45d6-8ab3-4dd291a4e82c",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-01-06T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Kellner",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-01-06.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-01-06_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f952e6af2b0e29f4d1a04",
+    "uid": "f2c8dc6c-0f8a-4d0c-8e49-870e9ac8a90a",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-01-14T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b21d",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Wittmayer",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Gustav Wittmayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Ein Kellner",
+        "fullName": "Rudolf Miesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-01-14.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-01-14_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f956e6af2b0e29f4d1fea",
+    "uid": "df7285e8-54a8-4a1b-af1a-aacbe092ee0d",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-01-21T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst a. d. Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6504166ba47588ad6024b21d",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Wittmayer",
+        "role": "Körner",
+        "fullName": "Gustav Wittmayer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a98a",
+        "additional": "1884-1947",
+        "firstName": "Reinhold",
+        "lastName": "Haeussermann",
+        "role": "Buchdrucker Henning",
+        "fullName": "Reinhold Haeussermann"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Schmock",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024a992",
+        "additional": "1867-1949",
+        "firstName": "Albert",
+        "lastName": "Heine",
+        "role": "Piepenbrink",
+        "fullName": "Albert Heine"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, Seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac5d",
+        "additional": "1876-1949",
+        "firstName": "Hans",
+        "lastName": "Marr",
+        "role": "Kleinmichel",
+        "fullName": "Hans Marr"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Fremde Tänzerin",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6683cdb56bf80e1c76d1ae18",
+        "firstName": "Rudolf",
+        "lastName": "Miesner",
+        "additional": "",
+        "role": "Kellner",
+        "fullName": "Rudolf Miesner"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-01-21.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-01-21_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f6bd86af2b0e29f49729f",
+    "uid": "2fece4ab-25ed-4816-8077-657c42b3ba3a",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-02-18T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Kellner",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-02-18.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f6cc76af2b0e29f49857c",
+    "uid": "a6ba5ebd-749f-4021-8a58-65d02732f616",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-02-19T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Kellner",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-02-19.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f6e756af2b0e29f49ab4b",
+    "uid": "02884af1-e3bd-4404-8683-75af0097daae",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-02-25T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b36",
+        "additional": "1888-1961",
+        "firstName": "Paul",
+        "lastName": "Pranger",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Pranger"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024b251",
+        "additional": "1896-1977",
+        "firstName": "Philipp",
+        "lastName": "Zeska",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Philipp Zeska"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Kellner",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-02-25.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-02-25_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f9b896af2b0e29f4da922",
+    "uid": "329d70d7-307a-4a62-8e39-e71f13adcd38",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-03-11T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Kellner",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-03-11.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-03-11_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669f9ceb6af2b0e29f4dc806",
+    "uid": "9cc63bec-28f3-4b12-ad3a-6a7f3503bccd",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-03-18T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024afcc",
+        "additional": "",
+        "firstName": "Alma",
+        "lastName": "Seidler",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Alma Seidler"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Kellner",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-03-18.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-03-18_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "669fb7f56af2b0e29f502339",
+    "uid": "df874d87-fe38-4f82-aa53-c39ca5bafc27",
+    "productionId": "59599e0d-51e0-49ef-90f2-5af2af1fd2f0",
+    "title": "Die Journalisten",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": null,
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1934-04-15T11:00:00.000Z",
+    "season": "1933/1934",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae23",
+        "additional": "1860-1936",
+        "firstName": "Georg",
+        "lastName": "Reimers",
+        "role": "Oberst außer Dienst Berg",
+        "fullName": "Georg Reimers"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa3d",
+        "additional": "",
+        "firstName": "Julia",
+        "lastName": "Janssen",
+        "role": "Ida, seine Tochter",
+        "fullName": "Julia Janssen"
+      },
+      {
+        "_id": "6504166ba47588ad6024a8e1",
+        "additional": "1901-1949",
+        "firstName": "Nora",
+        "lastName": "Gregor",
+        "role": "Adelheid Runeck",
+        "fullName": "Nora Gregor"
+      },
+      {
+        "_id": "6568ee8c0080658502207fed",
+        "firstName": "Franz",
+        "lastName": "Höbling",
+        "additional": "1886-1965",
+        "role": "Senden, Gutbesitzer",
+        "fullName": "Franz Höbling"
+      },
+      {
+        "_id": "6504166ba47588ad6024a543",
+        "additional": "1886-1958",
+        "firstName": "Raoul",
+        "lastName": "Aslan",
+        "role": "Professor Oldendorf, Redakteur der Zeitung \"Union\"",
+        "fullName": "Raoul Aslan"
+      },
+      {
+        "_id": "6504166ba47588ad6024a971",
+        "additional": "1889-1972",
+        "firstName": "Paul",
+        "lastName": "Hartmann",
+        "role": "Konrad Bolz, Redakteur der Zeitung \"Union\"",
+        "fullName": "Paul Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5e4",
+        "additional": "1897-1959",
+        "firstName": "Ulrich",
+        "lastName": "Bettac",
+        "role": "Bellmaus, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Ulrich Bettac"
+      },
+      {
+        "_id": "6504166ba47588ad6024a9cf",
+        "additional": "1893-1945",
+        "firstName": "Hans",
+        "lastName": "Hitzinger",
+        "role": "Kämpe, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Hans Hitzinger"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Körner, Mitarbeiter der Zeitung \"Union\"",
+        "fullName": "Karl Friedl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b180",
+        "additional": "1884-1963",
+        "firstName": "Hermann",
+        "lastName": "Wawra",
+        "role": "Buchdrucker Henning, Eigentümer der Zeitung \"Union\"",
+        "fullName": "Hermann Wawra"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9ab0",
+        "additional": "1866-1937",
+        "firstName": "Fritz",
+        "lastName": "Müller",
+        "role": "Müller, Faktotum der Zeitung \"Union\"",
+        "fullName": "Fritz Müller"
+      },
+      {
+        "_id": "6504166ba47588ad6024a990",
+        "additional": "1888-1954",
+        "firstName": "Wilhelm",
+        "lastName": "Heim",
+        "role": "Blumenberg, Redakteur der Zeitung \"Coriolan\"",
+        "fullName": "Wilhelm Heim"
+      },
+      {
+        "_id": "6504166ba47588ad6024a568",
+        "additional": "1898-1978",
+        "firstName": "Ewald",
+        "lastName": "Balser",
+        "role": "Schmock, Mitarbeiter der Zeitung \"Coriolan\"",
+        "fullName": "Ewald Balser"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac37",
+        "additional": "1881-1960",
+        "firstName": "Ferdinand",
+        "lastName": "Maierhofer",
+        "role": "Piepenbrink, Weinhändler und Wahlmann",
+        "fullName": "Ferdinand Maierhofer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a4ec",
+        "additional": "1874-1980",
+        "firstName": "Rosa",
+        "lastName": "Albach-Retty",
+        "role": "Lotte, seine Frau",
+        "fullName": "Rosa Albach-Retty"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab30",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Kramer",
+        "role": "Berta, ihre Tochter",
+        "fullName": "Maria Kramer"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa8a",
+        "additional": "1881-1959",
+        "firstName": "Julius",
+        "lastName": "Karsten",
+        "role": "Kleinmichel, Bürger und Wahlmann",
+        "fullName": "Julius Karsten"
+      },
+      {
+        "_id": "6504166ba47588ad6024a970",
+        "additional": "",
+        "firstName": "Otto",
+        "lastName": "Hartmann",
+        "role": "Fritz, sein Sohn",
+        "fullName": "Otto Hartmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024a63c",
+        "additional": "1899-1971",
+        "firstName": "Viktor",
+        "lastName": "Braun",
+        "role": "Justizrat Schwarz",
+        "fullName": "Viktor Braun"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac86",
+        "additional": "1913-1953",
+        "firstName": "Maria",
+        "lastName": "Mayen",
+        "role": "Eine fremde Tänzerin",
+        "fullName": "Maria Mayen"
+      },
+      {
+        "_id": "6504166ba47588ad6024af31",
+        "additional": "Autor, 1891-1963",
+        "firstName": "Wilhelm",
+        "lastName": "Schmidt",
+        "role": "Korb, Schreiber vom Gute Adelheids",
+        "fullName": "Wilhelm Schmidt"
+      },
+      {
+        "_id": "6504166ba47588ad6024a621",
+        "additional": "",
+        "firstName": "Fritz",
+        "lastName": "Blum",
+        "role": "Karl, Bedienter des Obersten",
+        "fullName": "Fritz Blum"
+      },
+      {
+        "_id": "6504166ba47588ad6024acad",
+        "additional": "1885-1954",
+        "firstName": "Maria",
+        "lastName": "Mell",
+        "role": "Eine Frau",
+        "fullName": "Maria Mell"
+      },
+      {
+        "_id": "6570bef400806585023dc09a",
+        "firstName": "Karl",
+        "lastName": "Friedl",
+        "additional": "1895-1970",
+        "role": "Ein Kellner",
+        "fullName": "Karl Friedl"
+      }
+    ],
+    "crew": [
+      {
+        "_id": "658dbef351cd38b410f55fdb",
+        "firstName": "Hermann",
+        "lastName": "Röbbeling",
+        "additional": "",
+        "fullName": "Hermann Röbbeling",
+        "role": "Regie"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad2a",
+        "additional": "Bühnenbildner",
+        "firstName": "Otto",
+        "lastName": "Niedermoser",
+        "fullName": "Otto Niedermoser",
+        "role": "Bühnenbild"
+      }
+    ],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b6e6",
+        "additional": "",
+        "firstName": "Gustav",
+        "lastName": "Freytag",
+        "fullName": "Gustav Freytag"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-04-15.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/bth_1934/1934-04-15_00000002.jpg"
+    ],
+    "comment": ""
+  }
+]

@@ -1,0 +1,1446 @@
+[
+  {
+    "_id": "65c61a0dd3ced60fbe1ae107",
+    "uid": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "productionId": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "title": "Brutus und sein Haus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Erstaufführung",
+    "count": "6",
+    "date": "1857-03-30T12:00:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Lucius Junius Brutus, Prätorkonsul in Rom",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Publius Valerius, Prätorkonsul in Rom",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Tiberius, Sohn des Brutus",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Titus, Sohn des Brutus",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Marcus Vitellius, Patrizier",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6ab",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Collin",
+        "role": "Manius Vitellius, Patrizier",
+        "fullName": "Ludwig Collin"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marcus Aquillius, Patrizier",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Lucius Aquillius, Patrizier",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Cornelius Mamertus, Patrizier",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Albinus Varejus, Patrizier",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Tullius Lucumo, Etrusker, von Tarquin gesendet",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Appius Clausus, Etrusker, von Tarquin gesendet",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "1. Senator",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "2. Senator",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Ein Centurio",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "1. Bürger",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "2 Bürger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "3. Bürger",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Ein Lictor",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Vindicius, ein Sklave",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Cornelia, Gattin des Brutus",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Lavinia Tarquinia, aus dem Geschlechte der vertriebenen Tarquinier, mit den Aquilliern verschwägert",
+        "fullName": "Zerline Gabillon"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5f6",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Anschütz",
+        "fullName": "Roderich Anschütz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0265.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-03-30.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641bf8ae027ead1c1c82c93",
+    "uid": "e1fc86d6-d61e-4340-b691-62986d357a3b",
+    "productionId": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "title": "Brutus und sein Haus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-03-31T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Brutus",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Valerius",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Tiberius",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Titus",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Marcus Vitellius",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6ab",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Collin",
+        "role": "Manius Vitellius",
+        "fullName": "Ludwig Collin"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marcus Aquillius",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Lucius Aquillius",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Mamertus",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Varejus",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Lucumo",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Clausus",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Senatoren",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Senatoren",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Centurio",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bürger",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bürger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bürger",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Lictor",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Sklave",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Cornelia",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Lavinia",
+        "fullName": "Zerline Gabillon"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5f6",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Anschütz",
+        "fullName": "Roderich Anschütz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-03-31.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641bff9e027ead1c1c835dc",
+    "uid": "2a4ca59c-b9ac-4b88-9aa6-6b84e95df346",
+    "productionId": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "title": "Brutus und sein Haus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-04-02T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Brutus",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Valerius",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Tiberius",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Titus",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Marcus Vitellius",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6ab",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Collin",
+        "role": "Manius Vitellius",
+        "fullName": "Ludwig Collin"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marcus Aquillius",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Lucius Aquillius",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Mamertus",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Varejus",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Lucumo",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Clausus",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Senatoren",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Senatoren",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Centurio",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bürger",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bürger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bürger",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Lictor",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Sklave",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Cornelia",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Lavinia",
+        "fullName": "Zerline Gabillon"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5f6",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Anschütz",
+        "fullName": "Roderich Anschütz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-04-02.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641c032e027ead1c1c83acb",
+    "uid": "4d306b36-8738-4b3f-818a-69281565297b",
+    "productionId": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "title": "Brutus und sein Haus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-04-13T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Brutus",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Valerius",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Tiberius",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Titus",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Marcus Vitellius",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6ab",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Collin",
+        "role": "Manius Vitellius",
+        "fullName": "Ludwig Collin"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marcus Aquillius",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Lucius Aquillius",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Mamertus",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Varejus",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Lucumo",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Clausus",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Senatoren",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Senatoren",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Centurio",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bürger",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bürger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bürger",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Lictor",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Sklave",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Cornelia",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Lavinia",
+        "fullName": "Zerline Gabillon"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5f6",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Anschütz",
+        "fullName": "Roderich Anschütz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-04-13.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641c136e027ead1c1c85098",
+    "uid": "dd02d43d-6ce7-443f-a35d-ef75f4c47bdd",
+    "productionId": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "title": "Brutus und sein Haus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-04-16T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Brutus",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac14",
+        "additional": "1803-1857",
+        "firstName": "Karl",
+        "lastName": "Lucas (auch Lukas)",
+        "role": "Valerius",
+        "fullName": "Karl Lucas (auch Lukas)"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Tiberius",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Titus",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Marcus Vitellius",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a6ab",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Collin",
+        "role": "Manius Vitellius",
+        "fullName": "Ludwig Collin"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marcus Aquillius",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Lucius Aquillius",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Mamertus",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Varejus",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Lucumo",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Clausus",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Senatoren",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Senatoren",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Centurio",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bürger",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bürger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bürger",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Lictor",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Sklave",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Cornelia",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Lavinia",
+        "fullName": "Zerline Gabillon"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5f6",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Anschütz",
+        "fullName": "Roderich Anschütz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-04-16.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6643328ae027ead1c1e5b638",
+    "uid": "5cf3a28d-ca71-4f9d-9e3e-9c578840f8ee",
+    "productionId": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "title": "Brutus und sein Haus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-03-23T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Brutus",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Valerius",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Tiberius",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Titus",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Marcus Vitellius",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Manius Vitellius",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marcus Aquillius",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Lucius Aquillius",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Mamertus",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Varejus",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Lucumo",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Clausus",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Senatoren",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Senatoren",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Centurio",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bürger",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bürger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bürger",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Lictor",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Sklave",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Cornelia",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Lavinia",
+        "fullName": "Zerline Gabillon"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5f6",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Anschütz",
+        "fullName": "Roderich Anschütz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-03-23.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-03-23_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "66433447e027ead1c1e5dbee",
+    "uid": "e53d3e02-fd67-4084-90ce-f0e2a3653795",
+    "productionId": "2448ce12-2976-4c19-92ed-a49db07f832e",
+    "title": "Brutus und sein Haus",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1858-04-07T10:55:00.000Z",
+    "season": "1857/1858",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024a521",
+        "additional": "1785-1865",
+        "firstName": "Heinrich",
+        "lastName": "Anschütz",
+        "role": "Brutus",
+        "fullName": "Heinrich Anschütz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Valerius",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Tiberius",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Titus",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024aa72",
+        "additional": "",
+        "firstName": "Josef",
+        "lastName": "Kaiser",
+        "role": "Marcus Vitellius",
+        "fullName": "Josef Kaiser"
+      },
+      {
+        "_id": "6504166ba47588ad6024a82f",
+        "additional": "",
+        "firstName": "August",
+        "lastName": "Fricke",
+        "role": "Manius Vitellius",
+        "fullName": "August Fricke"
+      },
+      {
+        "_id": "6504166ba47588ad6024aab1",
+        "additional": "1825-1879",
+        "firstName": "Eduard",
+        "lastName": "Kierschner",
+        "role": "Marcus Aquillius",
+        "fullName": "Eduard Kierschner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b15c",
+        "additional": "1818-1874",
+        "firstName": "Friedrich",
+        "lastName": "Wagner",
+        "role": "Lucius Aquillius",
+        "fullName": "Friedrich Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1ba",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Werner",
+        "role": "Mamertus",
+        "fullName": "Eduard Werner"
+      },
+      {
+        "_id": "6504166ba47588ad6024b1f5",
+        "additional": "",
+        "firstName": "Herr",
+        "lastName": "Willi",
+        "role": "Varejus",
+        "fullName": "Herr Willi"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Lucumo",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Clausus",
+        "fullName": "Josef Korner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a93c",
+        "additional": "",
+        "firstName": "Franz",
+        "lastName": "Hanker",
+        "role": "Senatoren",
+        "fullName": "Franz Hanker"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad90",
+        "additional": "1813-1874",
+        "firstName": "Julius",
+        "lastName": "Paulmann",
+        "role": "Senatoren",
+        "fullName": "Julius Paulmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024ad22",
+        "additional": "1802-1884",
+        "firstName": "Karl",
+        "lastName": "Nolte",
+        "role": "Centurio",
+        "fullName": "Karl Nolte"
+      },
+      {
+        "_id": "6504166ba47588ad6024ac98",
+        "additional": "1815-1888, Hofschauspieler",
+        "firstName": "Carl Wilhelm",
+        "lastName": "Meixner",
+        "role": "Bürger",
+        "fullName": "Carl Wilhelm Meixner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a5ab",
+        "additional": "1803-1866",
+        "firstName": "Friedrich",
+        "lastName": "Beckmann",
+        "role": "Bürger",
+        "fullName": "Friedrich Beckmann"
+      },
+      {
+        "_id": "6504166ba47588ad6024b13a",
+        "additional": "1807-1876",
+        "firstName": "Johann Baptist",
+        "lastName": "Verstl",
+        "role": "Bürger",
+        "fullName": "Johann Baptist Verstl"
+      },
+      {
+        "_id": "6504166ba47588ad6024b03d",
+        "additional": "",
+        "firstName": "Carl",
+        "lastName": "Stein",
+        "role": "Lictor",
+        "fullName": "Carl Stein"
+      },
+      {
+        "_id": "650c0541258213a8dc5f9b27",
+        "additional": "",
+        "firstName": "Ludwig",
+        "lastName": "Löwe",
+        "role": "Sklave",
+        "fullName": "Ludwig Löwe"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Cornelia",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Lavinia",
+        "fullName": "Zerline Gabillon"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b5f6",
+        "additional": "",
+        "firstName": "Roderich",
+        "lastName": "Anschütz",
+        "fullName": "Roderich Anschütz"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1858/1858-04-07.jpeg"
+    ],
+    "comment": ""
+  }
+]

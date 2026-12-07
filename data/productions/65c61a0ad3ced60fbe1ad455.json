@@ -1,0 +1,757 @@
+[
+  {
+    "_id": "65c61a0ad3ced60fbe1ad455",
+    "uid": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": "Premiere",
+    "count": "7",
+    "date": "1856-05-15T12:00:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Agamemnon",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Klytämnestra",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024afd9",
+        "additional": "1830-1897",
+        "firstName": "Marie",
+        "lastName": "Seebach",
+        "role": "Kassandra",
+        "fullName": "Marie Seebach"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/01-braunes-buch/0263.jpg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-05-15.jpeg"
+    ],
+    "comment": "handschriftlicher Vermerk auf dem Premierenzettel: Herr Josef Wagner war unpässlich. Für ihn sprang Karl Rettich ein."
+  },
+  {
+    "_id": "663f86c3e027ead1c19b6562",
+    "uid": "ea6b6e78-6bd2-4f10-8ff7-2683e43d8018",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-05-16T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024ae59",
+        "additional": "1805-1878",
+        "firstName": "Karl",
+        "lastName": "Rettich",
+        "role": "Agamemnon",
+        "fullName": "Karl Rettich"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Klytämnestra",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024afd9",
+        "additional": "1830-1897",
+        "firstName": "Marie",
+        "lastName": "Seebach",
+        "role": "Kassandra",
+        "fullName": "Marie Seebach"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-05-16.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-05-16_00000002.jpg"
+    ],
+    "comment": "Wegen Unpässlichkeit des Herrn Josef Wagner, hat Herr Rettich dessen Rolle übernommen."
+  },
+  {
+    "_id": "663f8a17e027ead1c19ba9a1",
+    "uid": "9165a53c-370d-43d0-8f0a-5a8485f367d3",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-05-19T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Agamemnon",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Klytämnestra",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024afd9",
+        "additional": "1830-1897",
+        "firstName": "Marie",
+        "lastName": "Seebach",
+        "role": "Kassandra",
+        "fullName": "Marie Seebach"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-05-19.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663f8c60e027ead1c19bd9c9",
+    "uid": "8963fbb0-68e0-4bc3-8add-2fb9469a0446",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-05-24T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Agamemnon",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Klytämnestra",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024afd9",
+        "additional": "1830-1897",
+        "firstName": "Marie",
+        "lastName": "Seebach",
+        "role": "Kassandra",
+        "fullName": "Marie Seebach"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-05-24.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "663f952be027ead1c19c8c3f",
+    "uid": "2df2a276-bae0-4e8f-ba13-aae20b61ffbf",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-05-29T10:55:00.000Z",
+    "season": "1855/1856",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Agamemnon",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Klytämnestra",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024afd9",
+        "additional": "1830-1897",
+        "firstName": "Marie",
+        "lastName": "Seebach",
+        "role": "Kassandra",
+        "fullName": "Marie Seebach"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-05-29.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640c0f5e027ead1c1b41e0c",
+    "uid": "abcca043-ded3-4272-a8f5-33c3c0b295c8",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-11-24T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Agamemnon",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Klytämnestra",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "663fbb882ab4d9095f3c9932",
+        "firstName": "Frln.",
+        "lastName": "Schäfer",
+        "additional": "vom Hoftheater zu Cassel",
+        "role": "Kassandra",
+        "fullName": "Frln. Schäfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-11-24.jpeg",
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-11-24_00000002.jpg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6640c582e027ead1c1b47e45",
+    "uid": "ff0e3991-1270-477b-8bf9-a1a53dd22b04",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1856-12-04T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Agamemnon",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ae58",
+        "additional": "1809-1866",
+        "firstName": "Julie",
+        "lastName": "Rettich (geb. Gley)",
+        "role": "Klytämnestra",
+        "fullName": "Julie Rettich (geb. Gley)"
+      },
+      {
+        "_id": "6552d5890080658502ba2a71",
+        "firstName": "Zerline",
+        "lastName": "Würzburg",
+        "additional": "verehel. Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Würzburg"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "663fbb882ab4d9095f3c9932",
+        "firstName": "Frln.",
+        "lastName": "Schäfer",
+        "additional": "vom Hoftheater zu Cassel",
+        "role": "Kassandra",
+        "fullName": "Frln. Schäfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1856/1856-12-04.jpeg"
+    ],
+    "comment": ""
+  },
+  {
+    "_id": "6641c1afe027ead1c1c85b13",
+    "uid": "bba7e856-8a67-4d73-9ce5-59cafdd06715",
+    "productionId": "b5b5e4e6-aebc-4c40-a85f-308a57e60cf3",
+    "title": "Klytämnestra",
+    "subtitle": "",
+    "location": "Burgtheater",
+    "location2": "k.k. Hof-Burgtheater",
+    "category": "Schauspiel",
+    "premiere": null,
+    "count": "",
+    "date": "1857-04-18T10:55:00.000Z",
+    "season": "1856/1857",
+    "cast": [
+      {
+        "_id": "6504166ba47588ad6024b147",
+        "additional": "1818-1870",
+        "firstName": "Josef",
+        "lastName": "Wagner",
+        "role": "Agamemnon",
+        "fullName": "Josef Wagner"
+      },
+      {
+        "_id": "6504166ba47588ad6024a59f",
+        "additional": "",
+        "firstName": "Maria",
+        "lastName": "Bayer-Bürk",
+        "role": "Klytämnestra",
+        "fullName": "Maria Bayer-Bürk"
+      },
+      {
+        "_id": "6504166ba47588ad6024b6f7",
+        "additional": "geb. Würzburg, 1835-1892",
+        "firstName": "Zerline",
+        "lastName": "Gabillon",
+        "role": "Orest",
+        "fullName": "Zerline Gabillon"
+      },
+      {
+        "_id": "6504166ba47588ad6024a86e",
+        "additional": "1825-1896",
+        "firstName": "Ludwig",
+        "lastName": "Gabillon",
+        "role": "Aegisth",
+        "fullName": "Ludwig Gabillon"
+      },
+      {
+        "_id": "663fbb882ab4d9095f3c9932",
+        "firstName": "Frln.",
+        "lastName": "Schäfer",
+        "additional": "vom Hoftheater zu Cassel",
+        "role": "Kassandra",
+        "fullName": "Frln. Schäfer"
+      },
+      {
+        "_id": "6504166ba47588ad6024a834",
+        "additional": "1808-1875",
+        "firstName": "Emil",
+        "lastName": "Franz",
+        "role": "Silas",
+        "fullName": "Emil Franz"
+      },
+      {
+        "_id": "6504166ba47588ad6024b244",
+        "additional": "1807-1861",
+        "firstName": "Anna",
+        "lastName": "Zeiner",
+        "role": "Ismene",
+        "fullName": "Anna Zeiner"
+      },
+      {
+        "_id": "6504166ba47588ad6024ab17",
+        "additional": "1796-1866",
+        "firstName": "Josef",
+        "lastName": "Korner",
+        "role": "Fremder",
+        "fullName": "Josef Korner"
+      }
+    ],
+    "crew": [],
+    "authors": [
+      {
+        "_id": "6504166ba47588ad6024b8ce",
+        "additional": "",
+        "firstName": "Eduard",
+        "lastName": "Tempeltey",
+        "fullName": "Eduard Tempeltey"
+      }
+    ],
+    "resources": [
+      "https://burgtheater-kulturerbe-dev.s3.eu-central-1.amazonaws.com/03-theaterzettel-fullhd/wtz_1857/1857-04-18.jpeg"
+    ],
+    "comment": ""
+  }
+]

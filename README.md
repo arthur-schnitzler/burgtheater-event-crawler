@@ -42,6 +42,21 @@ uv run oper/make_pmb_csv.py      # PMB import plan in oper/data/pmb/
 The site has no IDs for performances, `performance_id` is built from date and work. A work listed twice on the same day is a double entry and merged into one row, except for real afternoon and evening performances (`REAL_DOUBLE_PERFORMANCES`, second one with suffix `_2`); performances that did not take place (`REMOVED_PERFORMANCES`), works without performances and persons linked to nothing are left out. The venue is only given in free-text comments, an empty `venue_from_comment` means unknown.
 
 
+## Ibsen in Austria (IbsenStage)
+
+All Ibsen productions in Austria 1850–1938 from [IbsenStage](https://ibsenstage.hf.uio.no) (306 events) are in `ibsen/`.
+
+```bash
+uv run ibsen/ibsenstage.py   # search via the site's AJAX endpoint, event pages cached in ibsen/html/
+```
+
+* `data/events.csv`: one row per production with first and last date, number of performances (only where given in *Further Information*), work, venue, status, genre, language, source
+* `data/event_contributors.csv`: cast and crew with function and character
+* `data/search.json`: the raw search result
+
+The three IbsenStage venues for the Burgtheater (`Burgtheater`, `K. K. Hofburgtheater`, `K. K. Hof-Burgtheater`) are merged in `venue_merged` and linked in `pmb_place`: up to 1888-10-12 the old Burgtheater (`pmb185621`), after that the new one (`pmb14`). The Akademietheater stays a venue of its own.
+
+
 ## entrypoints
 
 ### list-view by year

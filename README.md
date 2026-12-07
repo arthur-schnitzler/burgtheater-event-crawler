@@ -56,6 +56,12 @@ uv run ibsen/ibsenstage.py   # search via the site's AJAX endpoint, event pages 
 
 The three IbsenStage venues for the Burgtheater (`Burgtheater`, `K. K. Hofburgtheater`, `K. K. Hof-Burgtheater`) are merged in `venue_merged` and linked in `pmb_place`: up to 1888-10-12 the old Burgtheater (`pmb185621`), after that the new one (`pmb14`). The Akademietheater stays a venue of its own.
 
+```bash
+uv run ibsen/abgleich_pmb.py   # needs listevent.xml and listbibl.xml from the PMB in the top folder
+```
+
+Compares IbsenStage with the PMB, output in `ibsen/data/pmb/`: `works.csv` (IbsenStage work → PMB work, empty = still to be created, plus other PMB entries of the same work), `dates.csv` (every known IbsenStage date – premiere, last date, reopenings, dates from *Further Information* – and whether the PMB has a performance of the work at that place on that day), `productions.csv` (PMB performances within the run of each production), `pmb_only.csv` (PMB performances without an IbsenStage date).
+
 
 ## entrypoints
 

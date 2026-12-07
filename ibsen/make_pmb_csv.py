@@ -40,6 +40,11 @@ XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 BASE = "https://ibsenstage.hf.uio.no/pages"
 SEP = " | "
 
+# IbsenStage-Events, die nicht importiert werden
+IGNORE_EVENTS = {
+    "100653",  # Gespenster 1918, Ort nur "Austria"
+}
+
 # IbsenStage-Person -> PMB, von Hand festgelegt
 PERSON_OVERRIDES = {
     "426902": "11798",  # Henrik Ibsen
@@ -82,7 +87,6 @@ VENUE_PLACES = {
     "17777": (None, "Saal des Café Central, Bregenz"),
     "18929": (None, "Schauspielhaus Graz (Landestheater am Franzensplatz)"),
     "18951": ("60854", "Wiener Bürgertheater"),
-    "19888": (None, "unbekannt (IbsenStage: Austria)"),
     "20773": ("185621", "Altes Burgtheater"),
     "20806": (None, "Exl-Bühne / Exl's Kammerspiele, Innsbruck"),
     "21438": ("288777", "Opernhaus Graz"),
@@ -212,6 +216,9 @@ def main():
         else pd.DataFrame(columns=["contributorid"])
     )
     dates = pd.read_csv(DATA / "pmb" / "dates.csv", dtype=str).fillna("")
+    events = events[~events.eventid.isin(IGNORE_EVENTS)]
+    ec = ec[~ec.eventid.isin(IGNORE_EVENTS)]
+    dates = dates[~dates.eventid.isin(IGNORE_EVENTS)]
 
     # Orte
     rows = []

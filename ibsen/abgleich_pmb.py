@@ -82,6 +82,15 @@ NACHTRAG_EVENTS = [
 ]
 PMB_TEI = "https://pmb.acdh.oeaw.ac.at/apis/tei/{kind}/{id}"
 
+# geprüfte Abweichungen: (IbsenStage-Event, Datum) -> Befund
+IBSENSTAGE_FEHLER = {
+    ("79543", "1923-06-24"): "IbsenStage falsch, letzte Vorstellung 14.6.1923",
+}
+# PMB-Aufführungen, die IbsenStage fehlen, aber geprüft und richtig sind
+PMB_GEPRUEFT = {
+    "pmb478720": "richtig, fehlt in IbsenStage (Gespenster, 7.6.1919)",
+}
+
 # IbsenStage-Venue -> PMB-Ort (nur Wien und die in der PMB vorkommenden Orte)
 VENUES = {
     "12456": "pmb520",  # Akademietheater
@@ -264,7 +273,10 @@ def main():
                 "pmb_event_place": best.place_name if best is not None else "",
                 "status": "in PMB"
                 if same_place
-                else ("gleicher Tag, anderer Ort" if hits else "fehlt in PMB"),
+                else IBSENSTAGE_FEHLER.get(
+                    (d.eventid, d.date),
+                    "gleicher Tag, anderer Ort" if hits else "fehlt in PMB",
+                ),
             }
         )
     dates = pd.DataFrame(res)
@@ -307,6 +319,7 @@ def main():
     write(pd.DataFrame(prods), "productions.csv")
 
     only = pmb[~pmb.pmb_event.isin(matched)].sort_values("date")
+    only["note"] = only.pmb_event.map(PMB_GEPRUEFT).fillna("")
     write(only, "pmb_only.csv")
 
     # Zusammenfassung

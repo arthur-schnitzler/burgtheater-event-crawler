@@ -62,6 +62,12 @@ uv run ibsen/abgleich_pmb.py   # needs listevent.xml and listbibl.xml from the P
 
 Compares IbsenStage with the PMB, output in `ibsen/data/pmb/`: `works.csv` (IbsenStage work → PMB work, empty = still to be created, plus other PMB entries of the same work), `dates.csv` (every known IbsenStage date – premiere, last date, reopenings, dates from *Further Information* – and whether the PMB has a performance of the work at that place on that day), `productions.csv` (PMB performances within the run of each production), `pmb_only.csv` (PMB performances without an IbsenStage date).
 
+```bash
+uv run ibsen/make_pmb_csv.py   # needs listperson.xml and listevent.xml in the top folder
+```
+
+Prepares the PMB import in `ibsen/data/pmb/import/`: `places.csv` (IbsenStage venue → PMB place, empty = to be created; mapping in `VENUE_PLACES`), `persons_uri.csv` (in the PMB, add the IbsenStage URI), `persons_check.csv` (candidates, decide by hand), `persons_new.csv` (to be created; `needed_for_new_events` marks persons of productions with dates missing in the PMB). IbsenStage has no life dates, so a name alone is matched only when exactly one candidate has a theatre occupation and life dates that fit; with several equal PMB entries the lowest number is taken (`matched_by` says how). Contributor pages are cached in `ibsen/html/contributors/` (not in git).
+
 
 ## entrypoints
 

@@ -8,6 +8,8 @@ Lädt alle Ibsen-Aufführungen in Österreich bis 1938 aus IbsenStage
 3. Ausgabe:
    - ibsen/data/events.csv             eine Zeile pro Produktion
    - ibsen/data/event_contributors.csv Besetzung und Mitwirkende
+   - ibsen/data/contributors.csv       Angaben der Personenseiten (Cache in
+                                       ibsen/html/contributors/)
 
 Die verschiedenen Einträge für das Burgtheater werden zusammengeführt und
 mit der PMB verknüpft: bis einschließlich 1888-10-12 das alte Burgtheater
@@ -79,6 +81,72 @@ def search():
     hits = result["hits"]
     assert len(hits) == result["hitscount"], "mehr als eine Ergebnisseite"
     return hits
+
+
+# Henrik Ibsen (pmb11798): die Seite ist zu groß, der Server bricht ab
+SKIP_CONTRIBUTORS = {"426902"}
+CONTRIBUTOR_SKIP_FIELDS = {"Events, Date", "Resources", "Add information"}
+
+
+def fetch_contributor(cid):
+    path = HTML_DIR / "contributors" / f"{cid}.html"
+    if path.exists():
+        return path.read_text(encoding="utf-8")
+    for attempt in range(3):
+        try:
+            r = requests.get(
+                f"{BASE}/pages/contributor/{cid}", headers=HEADERS, timeout=120
+            )
+            r.raise_for_status()
+            break
+        except requests.RequestException as err:
+            print(f"  Person {cid}: {err}")
+            time.sleep(5 * (attempt + 1))
+    else:
+        return None
+    path.write_text(r.text, encoding="utf-8")
+    time.sleep(0.5)
+    return r.text
+
+
+def parse_contributor(cid, html):
+    soup = BeautifulSoup(html, "html.parser")
+    row = {"contributorid": cid}
+    for th in soup.select("th.record-label"):
+        label = clean(th.get_text(" "))
+        td = th.find_next_sibling("td")
+        if td is None or label in CONTRIBUTOR_SKIP_FIELDS:
+            continue
+        if td.find("li"):
+            value = "; ".join(clean(li.get_text(" ")) for li in td.find_all("li"))
+        else:
+            value = clean(td.get_text(" "))
+        row[label] = value
+    return row
+
+
+def load_contributors(contributor_rows):
+    (HTML_DIR / "contributors").mkdir(exist_ok=True)
+    ids = sorted({c["contributorid"] for c in contributor_rows}, key=int)
+    rows, failed = [], []
+    for n, cid in enumerate(ids, 1):
+        if cid in SKIP_CONTRIBUTORS:
+            continue
+        html = fetch_contributor(cid)
+        if html is None:
+            failed.append(cid)
+            continue
+        rows.append(parse_contributor(cid, html))
+        if n % 100 == 0:
+            print(f"  Personen {n}/{len(ids)}")
+    fields = ["contributorid"]
+    for r in rows:
+        fields += [k for k in r if k not in fields]
+    with open(DATA_DIR / "contributors.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
+    print(f"{len(rows)} Personen, nicht geladen: {failed or 'keine'}")
 
 
 def fetch_event(eventid):
@@ -220,6 +288,7 @@ def main():
         w.writeheader()
         w.writerows(all_contributors)
     print(f"{len(events)} Events, {len(all_contributors)} Mitwirkende")
+    load_contributors(all_contributors)
 
 
 if __name__ == "__main__":

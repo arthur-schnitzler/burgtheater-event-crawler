@@ -66,7 +66,14 @@ Compares IbsenStage with the PMB, output in `ibsen/data/pmb/`: `works.csv` (Ibse
 uv run ibsen/make_pmb_csv.py   # needs listperson.xml and listevent.xml in the top folder
 ```
 
-Prepares the PMB import in `ibsen/data/pmb/import/`: `places.csv` (IbsenStage venue → PMB place, empty = to be created; mapping in `VENUE_PLACES`), `persons_uri.csv` (in the PMB, add the IbsenStage URI), `persons_check.csv` (candidates, decide by hand), `persons_new.csv` (to be created; `needed_for_new_events` marks persons of productions with dates missing in the PMB). IbsenStage has no life dates, so a name alone is matched only when exactly one candidate has a theatre occupation and life dates that fit; with several equal PMB entries the lowest number is taken (`matched_by` says how). Contributor pages are cached in `ibsen/html/contributors/` (not in git).
+Prepares the PMB import in `ibsen/data/pmb/import/` (needs `listperson.xml`, `listevent.xml`, `listorg.xml`):
+
+* `persons_uri.csv` (in the PMB, add the IbsenStage URI), `persons_check.csv` (candidates, decide by hand), `persons_new.csv` (to be created; `needed_for_new_events` marks persons of productions with dates missing in the PMB). IbsenStage has no life dates, so a name alone is matched only when exactly one candidate has a theatre occupation and life dates that fit; with several equal PMB entries the lowest number is taken (`matched_by` says how).
+* `places.csv` (IbsenStage venue → PMB place, mapping in `VENUE_PLACES` / `VENUE_BY_DATE`; `uri_unique` = 0 where one venue maps to several places), `works_uri.csv`, `orgs.csv` (IbsenStage companies with PMB candidates).
+* `events_uri.csv` (PMB events of an IbsenStage date: add the URI, event page + `#pmb<id>`), `events_new.csv` (every other IbsenStage date: premiere, last date, reopenings, dates from *Further Information*; URI event page + `#<date>`, `performance_id` `is<event>_<date>`). `guest_performance` marks guest ensembles, `guest_star` a guest actor in a house production; the organiser is the institution in `PLACE_ORGANISERS` or the one the PMB uses for that place.
+* `event_persons.csv`: the cast of a production linked to each of its dates (new and existing events) as „hat mitwirkend“ with function and character, without links the PMB already has; persons without PMB id are given by their IbsenStage id.
+
+Contributor pages are cached in `ibsen/html/contributors/` (not in git).
 
 
 ## entrypoints

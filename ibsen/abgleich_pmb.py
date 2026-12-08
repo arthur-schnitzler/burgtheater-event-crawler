@@ -101,7 +101,7 @@ VENUES = {
     "12456": "pmb520",  # Akademietheater
     "12472": "pmb118",  # Carl-Theater
     "13562": "pmb20",  # Deutsches Volkstheater
-    "13728": "pmb185928",  # Johann Strauss Theater
+    "13728": "pmb298",  # Johann Strauß-Theater
     "14137": "pmb34399",  # Neue Wiener Bühne
     "14031": "pmb77",  # Raimund-Theater
     "12211": "pmb37",  # Theater an der Wien

@@ -1,12 +1,26 @@
 #!/usr/bin/env python
 """
-Bereitet den PMB-Import der IbsenStage-Daten vor: zuerst Personen und Orte.
+Bereitet den PMB-Import der IbsenStage-Daten vor.
 
 Ausgabe in ibsen/data/pmb/import/:
   persons_uri.csv    schon in der PMB, nur die IbsenStage-URI ergänzen
   persons_check.csv  möglicherweise in der PMB, von Hand entscheiden
   persons_new.csv    neu anzulegen
-  places.csv         IbsenStage-Spielstätte -> PMB-Ort (leer = neu anzulegen)
+  places.csv         IbsenStage-Spielstätte -> PMB-Ort, mit URI
+  works_uri.csv      IbsenStage-Werk -> PMB-Werk, URI ergänzen
+  orgs.csv           IbsenStage-Organisationen (Ensembles) mit PMB-Kandidaten
+  events_uri.csv     schon in der PMB: IbsenStage-URI ergänzen
+  events_new.csv     neu anzulegende Aufführungen
+  event_persons.csv  Besetzung: Person -> Aufführung (neu oder vorhanden),
+                     ohne Verknüpfungen, die die PMB schon hat
+
+Eine IbsenStage-Produktion hat mehrere Termine (Premiere, Letztdatum, Daten aus
+dem Freitext); jeder Termin ist eine PMB-Aufführung. Die URI ist die Event-Seite
+plus '#pmb<id>' (schon in der PMB) oder '#<Datum>' (neu). Neue Aufführungen
+heißen performance_id 'is<event>_<Datum>'; Personen ohne PMB-Nummer werden über
+ihre IbsenStage-Nummer angegeben. Die Besetzung einer Produktion wird mit jedem
+ihrer Termine verknüpft. Veranstalter (org_pmb_id) ist die Institution, die die
+PMB bei Aufführungen an diesem Ort am häufigsten als 'veranstaltet von' führt.
 
 Personenabgleich, absteigend nach Sicherheit:
   event      die PMB-Person ist mit einer PMB-Aufführung derselben Produktion
@@ -16,14 +30,14 @@ Personenabgleich, absteigend nach Sicherheit:
   name       gleicher Nach- und Vorname, sonst nichts -> Prüfliste
 
 Braucht ibsen/data/ (ibsenstage.py, abgleich_pmb.py) und listperson.xml,
-listevent.xml im Hauptordner.
+listevent.xml, listorg.xml im Hauptordner.
 """
 
 import csv
 import re
 import sys
 import xml.etree.ElementTree as ET
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import pandas as pd
@@ -50,6 +64,23 @@ PERSON_OVERRIDES = {
     "426902": "11798",  # Henrik Ibsen
 }
 
+FUNCTIONS = {
+    "Actor": "Schauspieler", "Director": "Regisseur", "Designer": "Bühnenbildner",
+    "Costume Designer": "Kostümbildner", "Composer": "Komponist",
+    "Musical Director": "Musikalischer Leiter", "Conductor": "Dirigent",
+    "Translator": "Übersetzer", "Adapter": "Bearbeiter",
+}  # fmt: skip
+# nicht mit der Aufführung verknüpft (über das Werk)
+WORK_FUNCTIONS = {"Playwright", "Author"}
+# Gastspiel eines Ensembles (fremde Produktion) bzw. Gastrolle eines Stars in
+# einer Produktion des Hauses
+ENSEMBLE_GUEST = re.compile(
+    r"guest performance (?:by|of) (?:a |an |the )?(?:company|ensemble)|"
+    r"\btour\b|touring|tour production",
+    re.I,
+)
+STAR_GUEST = re.compile(r"guest perform|gastspiel", re.I)
+
 THEATER_OCCUPATIONS = re.compile(
     r"Schauspieler|Regisseur|Sänger|Theater|Bühne|Intendant|Direktor|Dramaturg|"
     r"Kostüm|Komponist|Kapellmeister|Dirigent|Tänzer|Übersetzer|Schriftsteller",
@@ -68,7 +99,7 @@ VENUE_PLACES = {
     "13112": ("630881", "Theater am Stadtpark Graz"),
     "13561": ("288828", "Landestheater Linz"),
     "13562": ("20", "Deutsches Volkstheater"),
-    "13728": ("298", "Johann Strauß-Theater (Dublette: pmb185928)"),
+    "13728": ("298", "Johann Strauß-Theater"),
     "13730": ("630883", "Redoutensäle Linz"),
     "13832": ("14", "Burgtheater"),
     "14031": ("77", "Raimund-Theater"),
@@ -103,6 +134,22 @@ VENUE_BY_DATE = {
     "12622": [("1910-09-21", "630889", "Stadttheater Klagenfurt, altes Haus"),
               ("9999", "630887", "Stadttheater Klagenfurt")],
 }  # fmt: skip
+
+
+# PMB-Ort -> Veranstalter-Institution, wo die PMB noch keine Aufführung dort
+# hat oder Gastensembles überwiegen; sonst wird sie aus listevent.xml bestimmt
+PLACE_ORGANISERS = {
+    "298": ("288854", "Johann-Strauß-Theater"),
+    "288828": ("288830", "Landestheater Linz"),
+    "630883": ("630885", "Kleine Bühne Linz"),
+    "630874": ("336028", "Schauspielhaus Graz"),
+    "630878": ("630877", "Tiroler Landestheater Innsbruck"),
+    "630887": ("630891", "Stadttheater Klagenfurt"),
+    "630889": ("630891", "Stadttheater Klagenfurt"),
+    "630916": ("630912", "Exl-Bühne"),
+    "633": ("37179", "Kammerspiele Wien"),
+    "280": ("339979", "Volksbühne (Wien)"),
+}
 
 
 def place_for(venueid, date):
@@ -156,18 +203,92 @@ def read_pmb_persons():
     return persons
 
 
-def read_pmb_event_persons(event_ids):
-    result = {}
+def read_pmb_events(event_ids):
+    """Personen und Namen der gesuchten PMB-Aufführungen; dazu je Ort die
+    Institution, die die PMB dort am häufigsten als Veranstalter führt."""
+    persons, names = {}, {}
+    organisers = defaultdict(Counter)
     for _, el in ET.iterparse(ROOT / "listevent.xml"):
         if el.tag != T + "event":
             continue
         eid = "pmb" + el.get(XML_ID).split("__")[1]
         if eid in event_ids:
-            result[eid] = {
+            persons[eid] = {
                 p.get("key")[3:] for p in el.iter(T + "persName") if p.get("key")
             }
+            names[eid] = (el.findtext(T + "eventName") or "").strip()
+        places = [p.get("key")[3:] for p in el.iter(T + "placeName") if p.get("key")]
+        for org in el.iter(T + "org"):
+            o = org.find(T + "orgName")
+            if org.get("role") == "veranstaltet von" and o is not None and places:
+                organisers[places[0]][(o.get("key")[3:], o.text)] += 1
         el.clear()
-    return result
+    return persons, names, organisers
+
+
+def organiser_for(place_name, counter):
+    """Die häufigste Veranstalter-Institution am Ort, deren Name zum Ort passt
+    (Gastensembles scheiden so aus); sonst keine."""
+    words = set(name_tokens(place_name)) - {"theater", "wien", "wiener", "stadt"}
+    for (key, name), _ in counter.most_common():
+        if words & set(name_tokens(name or "")):
+            return key, name
+    return "", ""
+
+
+def read_pmb_orgs():
+    orgs = {}
+    for _, el in ET.iterparse(ROOT / "listorg.xml"):
+        if el.tag == T + "org" and el.get(XML_ID):
+            orgs[el.get(XML_ID).split("__")[1]] = [
+                (n.text or "").strip() for n in el.findall(T + "orgName")
+            ]
+            el.clear()
+    return orgs
+
+
+ORG_GENERIC = {
+    "theater", "theatre", "teatro", "buhne", "buhnen", "ensemble", "compagnia",
+    "company", "gastspiel", "das", "die", "der", "und", "mit", "aus", "unter",
+    "leitung", "des", "direktors", "stadtische", "vereinigte", "deutsches", "neues",
+    "tournee", "internationale", "di", "citta", "drammatica", "verein",
+}  # fmt: skip
+
+
+def match_orgs(event_orgs, pmb_orgs):
+    """Kandidaten: gleicher Name (auch zusammengeschrieben), sonst gemeinsame
+    unterscheidende Wörter (z. B. 'Duse', 'Lessing')."""
+    rows = []
+    norm = {k: [name_tokens(n) for n in v if n] for k, v in pmb_orgs.items()}
+    joined = {k: {"".join(t) for t in v} for k, v in norm.items()}
+    for (oid, name), g in event_orgs.groupby(["organisationid", "organisation"]):
+        key = name_tokens(name)
+        exact = sorted(
+            (k for k in norm if key in norm[k] or "".join(key) in joined[k]), key=int
+        )
+        words = {t for t in key if len(t) > 3 and t not in ORG_GENERIC}
+        scored = []
+        for k, v in norm.items():
+            if k in exact or not words:
+                continue
+            flat = set().union(*map(set, v)) if v else set()
+            flat |= {w for j in joined[k] for w in words if w in j}
+            hit = len(words & flat)
+            if hit:
+                scored.append((-hit, int(k)))
+        loose = [str(k) for _, k in sorted(scored)[:5]]
+        rows.append(
+            {
+                "ibsenstage_id": oid,
+                "uri": f"{BASE}/organisation/{oid}",
+                "name": name,
+                "functions": SEP.join(sorted(set(g.function))),
+                "events": g.eventid.nunique(),
+                "pmb_same_name": SEP.join(f"{k}: {pmb_orgs[k][0]}" for k in exact),
+                "pmb_candidates": SEP.join(f"{k}: {pmb_orgs[k][0]}" for k in loose),
+            }
+        )
+    return pd.DataFrame(rows).sort_values("name")
 
 
 def names_of(c):
@@ -218,6 +339,9 @@ def main():
         else pd.DataFrame(columns=["contributorid"])
     )
     dates = pd.read_csv(DATA / "pmb" / "dates.csv", dtype=str).fillna("")
+    works = pd.read_csv(DATA / "pmb" / "works.csv", dtype=str).fillna("")
+    eorgs = pd.read_csv(DATA / "event_organisations.csv", dtype=str).fillna("")
+    eorgs = eorgs[~eorgs.eventid.isin(IGNORE_EVENTS)]
     events = events[~events.eventid.isin(IGNORE_EVENTS)]
     ec = ec[~ec.eventid.isin(IGNORE_EVENTS)]
     dates = dates[~dates.eventid.isin(IGNORE_EVENTS)]
@@ -244,14 +368,27 @@ def main():
         .rename(columns={"min": "first", "max": "last", "size": "events"})
     )
     places["uri"] = BASE + "/venue/" + places.venueid
+    # eine Spielstätte mit mehreren PMB-Orten: URI nur einem Ort geben
+    places["uri_unique"] = (
+        ~places.venueid.duplicated(keep=False) & (places.pmb_place_id != "")
+    ).astype(int)
     places.to_csv(OUT / "places.csv", index=False)
+
+    # Werke
+    w = works[works.pmb_work != ""].copy()
+    w["pmb_work_id"] = w.pmb_work.str[3:]
+    w[["pmb_work_id", "url", "ibsenstage_workid", "ibsenstage_title",
+       "titles_in_events", "pmb_title", "events"]].rename(
+        columns={"url": "uri"}).to_csv(OUT / "works_uri.csv", index=False)  # fmt: skip
 
     # welche Produktionen werden (teilweise) neu angelegt?
     to_import = set(dates[dates.status == "fehlt in PMB"].eventid)
     matched_events = dates[dates.status == "in PMB"].groupby("eventid").pmb_event.agg(set)
 
     pmb = read_pmb_persons()
-    event_persons = read_pmb_event_persons(set().union(*matched_events))
+    event_persons, pmb_event_names, organiser = read_pmb_events(
+        set().union(*matched_events)
+    )
     by_surname = defaultdict(set)
     for pid, cand in pmb.items():
         for s, _ in cand["names"]:
@@ -398,6 +535,111 @@ def main():
     write("check", out["check"], ["ibsenstage_id", "uri", "surname", "forename",
                                   "matched_by", "pmb_candidates"])  # fmt: skip
     write("new", out["new"], ["ibsenstage_id", "uri", "surname", "forename"])
+
+    # Organisationen
+    pmb_orgs = read_pmb_orgs()
+    orgs = match_orgs(eorgs, pmb_orgs)
+    orgs.to_csv(OUT / "orgs.csv", index=False)
+    print(f"orgs.csv: {len(orgs)}, davon mit gleichnamigem PMB-Eintrag "
+          f"{(orgs.pmb_same_name != '').sum()}")  # fmt: skip
+    companies = eorgs.groupby("eventid").apply(
+        lambda g: SEP.join(f"{r.organisation} ({r.function})" for r in g.itertuples()),
+        include_groups=False,
+    )
+
+    # Aufführungen
+    ev = events.set_index("eventid")
+    work_title = dict(zip(works.pmb_work, works.pmb_title))
+    person_pmb = {r["ibsenstage_id"]: r["pmb_id"] for r in out["uri"]}
+    person_state = {r["ibsenstage_id"]: k for k, rows in out.items() for r in rows}
+    events_uri, events_new, links = [], [], []
+    for _, d in dates.iterrows():
+        e = ev.loc[d.eventid]
+        reopening = "Reopening of a production" in e.further_information
+        guest = bool(ENSEMBLE_GUEST.search(e.further_information)) or (
+            e.nationality not in ("", "Austria")
+        ) or "Touring Company" in companies.get(d.eventid, "")
+        star = not guest and bool(STAR_GUEST.search(e.further_information))
+        dmy = f"{int(d.date[8:])}.{int(d.date[5:7])}.{d.date[:4]}"
+        if d.status == "in PMB":
+            ref = d.pmb_event
+            events_uri.append(
+                {
+                    "pmb_event_id": d.pmb_event[3:],
+                    "uri": f"{BASE}/event/{d.eventid}#{d.pmb_event}",
+                    "ibsenstage_eventid": d.eventid,
+                    "date": d.date,
+                    "date_kind": d.kind,
+                    "ibsenstage_title": e.eventname,
+                    "pmb_event_name": pmb_event_names.get(d.pmb_event, ""),
+                    "pmb_work_id": d.pmb_work[3:],
+                }
+            )
+        elif d.status == "fehlt in PMB":
+            premiere = (
+                "Wiederaufnahme" if reopening and d.kind == "first_date"
+                else "Premiere" if d.kind == "first_date" and not guest
+                else ""
+            )  # fmt: skip
+            place, place_name = place_for(e.venueid, d.date)
+            org = PLACE_ORGANISERS.get(place) or organiser_for(
+                place_name, organiser.get(place, Counter())
+            )
+            ref = f"is{d.eventid}_{d.date}"
+            events_new.append(
+                {
+                    "performance_id": ref,
+                    "uri": f"{BASE}/event/{d.eventid}#{d.date}",
+                    "date": d.date,
+                    "event_name": f"{'Premiere' if premiere == 'Premiere' else 'Aufführung'}"
+                    f" von {e.eventname}, {dmy}",
+                    "event_type": "Theaterpremiere" if premiere == "Premiere"
+                    else "Theateraufführung",
+                    "premiere": premiere,
+                    "guest_performance": int(guest),
+                    "guest_star": int(star),
+                    "work_pmb_id": d.pmb_work[3:],
+                    "work_title": work_title.get(d.pmb_work, ""),
+                    "place_pmb_id": place,
+                    "place_name": place_name,
+                    "org_pmb_id": org[0],
+                    "org_name": org[1] or "",
+                    "companies": companies.get(d.eventid, ""),
+                    "ibsenstage_eventid": d.eventid,
+                    "date_kind": d.kind,
+                    "language": e.language,
+                    "comment": e.further_information,
+                }
+            )  # fmt: skip
+        else:
+            continue
+        existing = event_persons.get(ref, set())
+        for c in ec[ec.eventid == d.eventid].itertuples():
+            if c.function in WORK_FUNCTIONS:
+                continue
+            pid = person_pmb.get(c.contributorid, "")
+            if pid and pid in existing:
+                continue
+            links.append(
+                {
+                    "event_ref": ref,
+                    "event_is_new": int(d.status != "in PMB"),
+                    "person_pmb_id": pid,
+                    "person_ibsenstage_id": "" if pid else c.contributorid,
+                    "person_status": person_state.get(c.contributorid, ""),
+                    "person_name": c.sortname,
+                    "relation": "hat mitwirkend",
+                    "function": FUNCTIONS.get(c.function, c.function),
+                    "character": c.character,
+                    "date": d.date,
+                    "event_title": e.eventname,
+                }
+            )
+
+    for name, rows in (("events_uri", events_uri), ("events_new", events_new),
+                       ("event_persons", links)):  # fmt: skip
+        pd.DataFrame(rows).to_csv(OUT / f"{name}.csv", index=False)
+        print(f"{name}.csv: {len(rows)}")
     print("\nOrte:")
     print(places[["venueid", "pmb_place_id", "pmb_or_new_name", "events"]]
           .to_string(index=False))  # fmt: skip

@@ -8,6 +8,7 @@ Lädt alle Ibsen-Aufführungen in Österreich bis 1938 aus IbsenStage
 3. Ausgabe:
    - ibsen/data/events.csv             eine Zeile pro Produktion
    - ibsen/data/event_contributors.csv Besetzung und Mitwirkende
+   - ibsen/data/event_organisations.csv beteiligte Ensembles und Bühnen
    - ibsen/data/contributors.csv       Angaben der Personenseiten (Cache in
                                        ibsen/html/contributors/)
 
@@ -180,6 +181,7 @@ def parse_event(eventid, html):
     fields = {}
     contributors = []
     works = []
+    organisations = []
     venueid = ""
     for tr in soup.select("table.record-table > tbody > tr"):
         th = tr.find("th", class_="record-label", recursive=False)
@@ -193,6 +195,19 @@ def parse_event(eventid, html):
             a = td.find("a")
             venueid = a["href"].rsplit("/", 1)[-1] if a else ""
             fields["Venue"] = clean(td.get_text())
+        elif label == "Organisations":
+            for li in td.find_all("li"):
+                a = li.find("a")
+                if a is None:
+                    continue
+                organisations.append(
+                    {
+                        "eventid": eventid,
+                        "organisationid": a["href"].rsplit("/", 1)[-1],
+                        "organisation": clean(a.get_text()),
+                        "function": clean(li.get_text()).rsplit(",", 1)[-1].strip(),
+                    }
+                )
         elif label == "Works":
             for a in td.find_all("a"):
                 works.append((a["href"].rsplit("/", 1)[-1], clean(a.get_text())))
@@ -219,7 +234,7 @@ def parse_event(eventid, html):
             )
         else:
             fields[label] = clean(td.get_text())
-    return fields, venueid, works, contributors
+    return fields, venueid, works, contributors, organisations
 
 
 def pmb_place(venueid, first_date):
@@ -238,10 +253,10 @@ def main():
     )
     print(f"{len(hits)} Treffer")
 
-    events, all_contributors = [], []
+    events, all_contributors, all_organisations = [], [], []
     for n, hit in enumerate(sorted(hits, key=lambda h: h["first_date"]), 1):
         eventid = hit["eventid"]
-        fields, venueid, works, contributors = parse_event(
+        fields, venueid, works, contributors, organisations = parse_event(
             eventid, fetch_event(eventid)
         )
         first_date = parse_date(fields.get("First Date", "")) or hit["first_date"]
@@ -274,6 +289,7 @@ def main():
             }
         )
         all_contributors.extend(contributors)
+        all_organisations.extend(organisations)
         if n % 50 == 0:
             print(f"  {n}/{len(hits)}")
 
@@ -287,6 +303,12 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(all_contributors[0]))
         w.writeheader()
         w.writerows(all_contributors)
+    with open(
+        DATA_DIR / "event_organisations.csv", "w", newline="", encoding="utf-8"
+    ) as f:
+        w = csv.DictWriter(f, fieldnames=list(all_organisations[0]))
+        w.writeheader()
+        w.writerows(all_organisations)
     print(f"{len(events)} Events, {len(all_contributors)} Mitwirkende")
     load_contributors(all_contributors)
 

@@ -96,13 +96,11 @@ VENUE_PLACES = {
 }
 # Wiener Stadttheater: Seilerstätte bis zum Brand 1884 (später Ronacher),
 # ab 1914 das Neue Wiener Stadttheater in der Laudongasse
-# Stadttheater Klagenfurt: das alte Haus bis 1907, das neue ab 22.9.1910;
-# für Februar 1910 ist der Spielort unklar
+# Stadttheater Klagenfurt: das alte Haus bis 21.9.1910, das neue ab 22.9.1910
 VENUE_BY_DATE = {
     "13591": [("1884-05-16", "19", "Ronacher (Wiener Stadttheater, Seilerstätte)"),
               ("9999", "211373", "Neues Wiener Stadttheater, Josefstadt")],
-    "12622": [("1907-12-31", "630889", "Stadttheater Klagenfurt [bis 1907]"),
-              ("1910-09-21", None, "unklar: altes Stadttheater geschlossen, neues noch nicht eröffnet"),
+    "12622": [("1910-09-21", "630889", "Stadttheater Klagenfurt, altes Haus"),
               ("9999", "630887", "Stadttheater Klagenfurt")],
 }  # fmt: skip
 

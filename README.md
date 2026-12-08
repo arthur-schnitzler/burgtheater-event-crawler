@@ -75,6 +75,12 @@ Prepares the PMB import in `ibsen/data/pmb/import/` (needs `listperson.xml`, `li
 
 Contributor pages are cached in `ibsen/html/contributors/` (not in git).
 
+```bash
+uv run ibsen/make_pruefliste.py   # builds ibsen/pruefliste.html
+```
+
+`ibsen/pruefliste.html` (open in a browser) goes through `persons_check.csv` and the unsure automatic matches (duplicates, other candidates without a theatre occupation): candidates with links to the PMB, the person's roles in IbsenStage, keys `1`–`9` (candidate), `N` (new), `L` (later). Decisions are kept in the browser and exported as `persons_decisions.csv`; put that file into `ibsen/data/pmb/import/` and rerun `ibsen/make_pmb_csv.py`, which moves the persons to `persons_uri.csv` (`matched_by` „von Hand“) or `persons_new.csv`.
+
 
 ## entrypoints
 

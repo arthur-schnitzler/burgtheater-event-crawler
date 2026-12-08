@@ -6,6 +6,7 @@ Ausgabe in ibsen/data/pmb/import/:
   persons_uri.csv    schon in der PMB, nur die IbsenStage-URI ergänzen
   persons_check.csv  möglicherweise in der PMB, von Hand entscheiden
   persons_new.csv    neu anzulegen
+  (Entscheidungen von Hand: persons_decisions.csv aus pruefliste.html)
   places.csv         IbsenStage-Spielstätte -> PMB-Ort, mit URI
   works_uri.csv      IbsenStage-Werk -> PMB-Werk, URI ergänzen
   orgs.csv           IbsenStage-Organisationen (Ensembles) mit PMB-Kandidaten
@@ -291,6 +292,16 @@ def match_orgs(event_orgs, pmb_orgs):
     return pd.DataFrame(rows).sort_values("name")
 
 
+def read_decisions():
+    """persons_decisions.csv aus pruefliste.html: IbsenStage-Person ->
+    (PMB-Nummer | 'neu' | 'später' | '', Notiz)."""
+    path = OUT / "persons_decisions.csv"
+    if not path.exists():
+        return {}
+    d = pd.read_csv(path, dtype=str).fillna("")
+    return {r.ibsenstage_id: (r.decision.strip(), r.note) for r in d.itertuples()}
+
+
 def names_of(c):
     """(Nachname, Vorname) aus IbsenStage: Sortiername und 'Other Names'."""
     names = {split_full_name(c["sortname"])}
@@ -397,6 +408,13 @@ def main():
 
     info = info.set_index("contributorid")
     year_of = events.set_index("eventid").first_date.str[:4].astype(int)
+    def describe(p):
+        q = pmb[p]
+        life = f"{q['birth'] or '?'}–{q['death'] or '?'}"
+        occ = ", ".join(o.split("/")[0] for o in q["occupations"][:3])
+        return f"{p}: {q['label']} ({life}{'; ' + occ if occ else ''})"
+
+    decisions = read_decisions()
     out = {"uri": [], "check": [], "new": []}
     for cid, g in ec.groupby("contributorid"):
         first = g.iloc[0]
@@ -431,6 +449,16 @@ def main():
             p = PERSON_OVERRIDES[cid]
             out["uri"].append({"pmb_id": p, **base, "pmb_name": pmb[p]["label"],
                                "matched_by": "override"})  # fmt: skip
+            continue
+        # Entscheidungen aus der Prüfliste (pruefliste.html)
+        choice, note = decisions.get(cid, ("", ""))
+        if choice == "neu":
+            out["new"].append({**base, "note": note})
+            continue
+        if choice.isdigit():
+            label = pmb[choice]["label"] if choice in pmb else ""
+            out["uri"].append({"pmb_id": choice, **base, "pmb_name": label,
+                               "matched_by": "von Hand", "note": note})  # fmt: skip
             continue
 
         cands = set().union(*(by_surname.get(surname_key(s), set()) for s, _ in names))
@@ -476,7 +504,8 @@ def main():
             p = ok[0]
             out["uri"].append({"pmb_id": p, **base, "pmb_name": pmb[p]["label"],
                                "matched_by": "name+beruf, Dubletten",
-                               "other_candidates": SEP.join(ok[1:])})  # fmt: skip
+                               "other_candidates": SEP.join(ok[1:]),
+                               "pmb_candidates": SEP.join(map(describe, ok))})  # fmt: skip
             continue
         # nur einer der passenden Kandidaten hat einen Theaterberuf
         if len(ok) > 1 and len(theatre) == 1:
@@ -484,7 +513,9 @@ def main():
             out["uri"].append({"pmb_id": p, **base, "pmb_name": pmb[p]["label"],
                                "matched_by": "name+beruf, weitere ohne Theaterberuf",
                                "other_candidates": SEP.join(
-                                   q for q in ok if q != p)})  # fmt: skip
+                                   q for q in ok if q != p),
+                               "pmb_candidates": SEP.join(
+                                   map(describe, [p] + [q for q in ok if q != p]))})  # fmt: skip
             continue
 
         # Kandidaten für die Prüfliste: gleicher Vorname, sonst gleiche Initiale
@@ -501,13 +532,6 @@ def main():
         )  # fmt: skip
         shown = (via_event or ok or same or loose)[:8]
         if shown:
-
-            def describe(p):
-                q = pmb[p]
-                life = f"{q['birth'] or '?'}–{q['death'] or '?'}"
-                occ = ", ".join(o.split("/")[0] for o in q["occupations"][:3])
-                return f"{p}: {q['label']} ({life}{'; ' + occ if occ else ''})"
-
             out["check"].append(
                 {
                     **base,

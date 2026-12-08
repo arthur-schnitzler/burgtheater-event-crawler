@@ -86,6 +86,11 @@ PMB_TEI = "https://pmb.acdh.oeaw.ac.at/apis/tei/{kind}/{id}"
 IBSENSTAGE_FEHLER = {
     ("79543", "1923-06-24"): "IbsenStage falsch, letzte Vorstellung 14.6.1923",
 }
+# geprüft: andere Veranstaltung am selben Tag, keine Dublette
+VERSCHIEDEN = {
+    ("79126", "1900-12-21"): "Gastspiel Agnes Sorma im Raimund-Theater; pmb182270 "
+    "ist eine Vortragsübung der Schauspielschule des Konservatoriums",
+}
 # PMB-Aufführungen, die IbsenStage fehlen, aber geprüft und richtig sind
 PMB_GEPRUEFT = {
     "pmb478720": "richtig, fehlt in IbsenStage (Gespenster, 7.6.1919)",
@@ -269,13 +274,19 @@ def main():
         res.append(
             {
                 **d.to_dict(),
-                "pmb_event": best.pmb_event if best is not None else "",
-                "pmb_event_place": best.place_name if best is not None else "",
+                "pmb_event": best.pmb_event if same_place else "",
+                "pmb_event_place": best.place_name if same_place else "",
                 "status": "in PMB"
                 if same_place
-                else IBSENSTAGE_FEHLER.get(
+                else IBSENSTAGE_FEHLER.get((d.eventid, d.date), "fehlt in PMB"),
+                # Aufführung desselben Werks am selben Tag an einem anderen Ort:
+                # eine andere Veranstaltung, kein Treffer
+                "note": ""
+                if same_place or not hits
+                else VERSCHIEDEN.get(
                     (d.eventid, d.date),
-                    "gleicher Tag, anderer Ort" if hits else "fehlt in PMB",
+                    "am selben Tag in der PMB an anderem Ort: "
+                    + ", ".join(f"{p.pmb_event} ({p.place_name})" for p in hits),
                 ),
             }
         )

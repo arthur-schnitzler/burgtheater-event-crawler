@@ -96,6 +96,10 @@ def main():
         )
     people.sort(key=lambda p: (p["group"] != "pruefen", p["surname"], p["forename"]))
 
+    if not people:
+        print("Prüfliste leer: alle Personen sind entschieden, pruefliste.html bleibt "
+              "unverändert (Entscheidungen ändern: Seite öffnen, ggf. Import der CSV).")
+        return
     data = json.dumps(people, ensure_ascii=False).replace("</", "<\\/")
     html = TEMPLATE.replace("__DATA__", data)
     out = HERE / "pruefliste.html"

@@ -65,6 +65,13 @@ PERSON_OVERRIDES = {
     "426902": "11798",  # Henrik Ibsen
 }
 
+# Dubletten in IbsenStage: zweiter Eintrag -> Eintrag, unter dem die Person
+# geführt wird (dessen URI kommt in other_uris)
+SAME_PERSON = {
+    "479272": "445843",  # Großmann, Fritz -> Grossmann, Fritz
+    "443259": "442149",  # Herrmann, Paul (Graz 1907) -> Herrmann, Paul (Linz 1903)
+}
+
 FUNCTIONS = {
     "Actor": "Schauspieler", "Director": "Regisseur", "Designer": "Bühnenbildner",
     "Costume Designer": "Kostümbildner", "Composer": "Komponist",
@@ -354,7 +361,13 @@ def main():
     eorgs = pd.read_csv(DATA / "event_organisations.csv", dtype=str).fillna("")
     eorgs = eorgs[~eorgs.eventid.isin(IGNORE_EVENTS)]
     events = events[~events.eventid.isin(IGNORE_EVENTS)]
-    ec = ec[~ec.eventid.isin(IGNORE_EVENTS)]
+    ec = ec[~ec.eventid.isin(IGNORE_EVENTS)].copy()
+    merged_from = defaultdict(list)
+    for dup, main_id in SAME_PERSON.items():
+        merged_from[main_id].append(dup)
+    sortname = dict(zip(ec.contributorid, ec.sortname))
+    ec["contributorid"] = ec.contributorid.replace(SAME_PERSON)
+    ec["sortname"] = ec.contributorid.map(sortname)
     dates = dates[~dates.eventid.isin(IGNORE_EVENTS)]
 
     # Orte
@@ -430,6 +443,7 @@ def main():
         base = {
             "ibsenstage_id": cid,
             "uri": f"{BASE}/contributor/{cid}",
+            "other_uris": SEP.join(f"{BASE}/contributor/{d}" for d in merged_from[cid]),
             "surname": surname,
             "forename": forename,
             "other_names": c.get("Other Names", ""),

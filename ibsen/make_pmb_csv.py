@@ -546,7 +546,8 @@ def main():
             out["new"].append(base)
 
     def write(kind, rows, first):
-        df = pd.DataFrame(rows)
+        # eine leere Liste (z. B. Prüfliste ganz abgearbeitet) behält ihre Spalten
+        df = pd.DataFrame(rows, columns=None if rows else first + ["needed_for_new_events"])
         cols = first + [c for c in df.columns if c not in first]
         df[cols].sort_values(["surname", "forename"]).to_csv(
             OUT / f"persons_{kind}.csv", index=False, quoting=csv.QUOTE_MINIMAL
@@ -577,6 +578,17 @@ def main():
     person_pmb = {r["ibsenstage_id"]: r["pmb_id"] for r in out["uri"]}
     person_state = {r["ibsenstage_id"]: k for k, rows in out.items() for r in rows}
     events_uri, events_new, links = [], [], []
+    # Ist ein PMB-Event Termin zweier Produktionen (Letztdatum der einen =
+    # Wiederaufnahme der anderen), gilt für die Besetzung die mit dem
+    # genaueren Termin (nicht das Letztdatum)
+    in_pmb = dates[dates.status == "in PMB"]
+    cast_from = (
+        in_pmb.assign(rank=(in_pmb.kind == "last_date").astype(int))
+        .sort_values(["pmb_event", "rank"])
+        .drop_duplicates("pmb_event")
+        .set_index("pmb_event")
+        .eventid
+    )
     for _, d in dates.iterrows():
         e = ev.loc[d.eventid]
         reopening = "Reopening of a production" in e.further_information
@@ -637,6 +649,8 @@ def main():
             )  # fmt: skip
         else:
             continue
+        if d.status == "in PMB" and cast_from[ref] != d.eventid:
+            continue
         existing = event_persons.get(ref, set())
         for c in ec[ec.eventid == d.eventid].itertuples():
             if c.function in WORK_FUNCTIONS:
@@ -659,6 +673,16 @@ def main():
                     "event_title": e.eventname,
                 }
             )
+
+    # dieselbe PMB-Person zweimal an einer Aufführung (Dubletten in IbsenStage):
+    # einmal verknüpfen, Rollen zusammenführen
+    lk = pd.DataFrame(links)
+    key = lk.person_pmb_id.where(lk.person_pmb_id != "", "is" + lk.person_ibsenstage_id)
+    lk = lk.assign(_k=key).groupby(["event_ref", "_k"], sort=False, as_index=False).agg(
+        {**{c: "first" for c in lk.columns if c not in ("character",)},
+         "character": lambda x: " / ".join(dict.fromkeys(v for v in x if v))}
+    )[list(pd.DataFrame(links).columns)]
+    links = lk.to_dict("records")
 
     for name, rows in (("events_uri", events_uri), ("events_new", events_new),
                        ("event_persons", links)):  # fmt: skip

@@ -76,6 +76,7 @@ NAME_FIXES = {
     "437720": "Schiff [I], ",  # IbsenStage "I, Schiff"
     "437721": "Schiff [II], ",  # IbsenStage "II, Schiff"
     "450176": "De Bosis, ",  # IbsenStage "Bosis, De, -"
+    "491906": "Schoenfeld, Bruno",  # IbsenStage "Brune"
 }
 
 # Dubletten in IbsenStage: zweiter Eintrag -> Eintrag, unter dem die Person

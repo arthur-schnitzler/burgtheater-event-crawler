@@ -366,6 +366,7 @@ GENDER_OVERRIDES = {
     "442741": "male",  # Rudi Stehle
     "445070": "male",  # Edi Wolf
     "440451": "female",  # Auguste Zinck
+    "491993": "male",  # Friedl Haaß
 }
 
 

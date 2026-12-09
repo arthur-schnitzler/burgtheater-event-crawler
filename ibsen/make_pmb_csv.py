@@ -65,6 +65,17 @@ PERSON_OVERRIDES = {
     "426902": "11798",  # Henrik Ibsen
 }
 
+# IbsenStage-Einträge, die keine Person sind
+IGNORE_CONTRIBUTORS = {
+    "444136",  # "Nach der Übersetzung der großen Gesamt-Ausgabe (1898-1904)"
+}
+# verdrehte Namen in IbsenStage: Sortiername "Nachname, Vorname" und Namenszusatz
+NAME_FIXES = {
+    "437720": ("Schiff, ", "I"),  # IbsenStage "I, Schiff"
+    "437721": ("Schiff, ", "II"),  # IbsenStage "II, Schiff"
+    "450176": ("De Bosis, ", ""),  # IbsenStage "Bosis, De, -"
+}
+
 # Dubletten in IbsenStage: zweiter Eintrag -> Eintrag, unter dem die Person
 # geführt wird (dessen URI kommt in other_uris)
 SAME_PERSON = {
@@ -206,6 +217,9 @@ def read_pmb_persons():
             "burgtheater": any(
                 i.get("subtype") == "burgtheater" for i in p.findall(T + "idno")
             ),
+            "sex": (p.find(T + "sex").get("value") if p.find(T + "sex") is not None
+                    else ""),
+            "forename": forename,
         }
         p.clear()
     return persons
@@ -322,6 +336,68 @@ TITLES = {"mr", "mrs", "ms", "miss", "fr", "frl", "hr", "herr", "frau", "fraulei
           "mme", "mlle", "sig", "sgra", "signora", "signor"}  # fmt: skip
 
 
+# Anreden, die IbsenStage statt eines Vornamens setzt; 'M.' ist dort eine
+# Initiale (M. Pelagatti spielt die Helene), kein 'Monsieur'
+TITLE_GENDER = {
+    "frl.": "female", "frk.": "female", "fr.": "female", "frau": "female",
+    "mrs.": "female", "ms.": "female", "miss": "female", "mme.": "female",
+    "mlle.": "female", "sgra.": "female", "signora": "female",
+    "mr.": "male", "hr.": "male", "herr": "male", "sig.": "male", "signor": "male",
+}  # fmt: skip
+PMB_SEX = {"male": "male", "female": "female", "transgender": "other"}
+
+
+def strip_title(forename):
+    """'Frl. Anna' -> ('Anna', 'female'); '-' -> ''."""
+    gender, kept = "", []
+    for tok in forename.split():
+        g = TITLE_GENDER.get(tok.lower())
+        if g:
+            gender = gender or g
+        else:
+            kept.append(tok)
+    rest = " ".join(kept)
+    return ("" if rest in ("-", "?") else rest), gender
+
+
+def forename_genders(pmb):
+    """Erster Vorname -> 'male'/'female', wenn er in der PMB bei mindestens
+    drei Personen und zu 90 % bei einem Geschlecht vorkommt."""
+    counts = defaultdict(Counter)
+    for q in pmb.values():
+        toks = name_tokens(q["forename"])
+        if toks and q["sex"] in ("male", "female"):
+            counts[toks[0]][q["sex"]] += 1
+    out = {}
+    for name, c in counts.items():
+        sex, n = c.most_common(1)[0]
+        if sum(c.values()) >= 3 and n / sum(c.values()) >= 0.9:
+            out[name] = sex
+    return out
+
+
+ROLE_GENDER = [
+    (re.compile(r"\b(Mrs|Miss|Madame|Mme|Frau|Fräulein|Fru|Frøken|Signora)\b", re.I), "female"),
+    (re.compile(r"\b(Mr|Herr|Monsieur|Signor)\b", re.I), "male"),
+]
+
+
+def gender_of(pmb_id, title_gender, forename, characters, pmb, by_forename):
+    if pmb_id and PMB_SEX.get(pmb.get(pmb_id, {}).get("sex", "")):
+        return PMB_SEX[pmb[pmb_id]["sex"]], "PMB"
+    if title_gender:
+        return title_gender, "Anrede"
+    toks = name_tokens(forename)
+    if toks and toks[0] in by_forename:
+        return by_forename[toks[0]], "Vorname"
+    votes = Counter(
+        g for ch in characters for rx, g in ROLE_GENDER if rx.search(ch or "")
+    )
+    if len(votes) == 1:
+        return next(iter(votes)), "Rolle"
+    return "", ""
+
+
 def forename_relation(a, b):
     a = tuple(t for t in name_tokens(a) if t not in TITLES)
     b = tuple(t for t in name_tokens(b) if t not in TITLES)
@@ -361,7 +437,10 @@ def main():
     eorgs = pd.read_csv(DATA / "event_organisations.csv", dtype=str).fillna("")
     eorgs = eorgs[~eorgs.eventid.isin(IGNORE_EVENTS)]
     events = events[~events.eventid.isin(IGNORE_EVENTS)]
-    ec = ec[~ec.eventid.isin(IGNORE_EVENTS)].copy()
+    ec = ec[~ec.eventid.isin(IGNORE_EVENTS)
+            & ~ec.contributorid.isin(IGNORE_CONTRIBUTORS)].copy()
+    for cid, (sortname_fixed, _) in NAME_FIXES.items():
+        ec.loc[ec.contributorid == cid, "sortname"] = sortname_fixed
     merged_from = defaultdict(list)
     for dup, main_id in SAME_PERSON.items():
         merged_from[main_id].append(dup)
@@ -428,6 +507,8 @@ def main():
         return f"{p}: {q['label']} ({life}{'; ' + occ if occ else ''})"
 
     decisions = read_decisions()
+    by_forename = forename_genders(pmb)
+    clean_name = {}
     out = {"uri": [], "check": [], "new": []}
     for cid, g in ec.groupby("contributorid"):
         first = g.iloc[0]
@@ -440,10 +521,13 @@ def main():
         years = [year_of[e] for e in g.eventid]
         evs = sorted(set(g.eventid), key=int)
         surname, forename = split_full_name(first.sortname)
+        forename, title_gender = strip_title(forename)
+        clean_name[cid] = f"{surname}, {forename}".strip(", ")
         base = {
             "ibsenstage_id": cid,
             "uri": f"{BASE}/contributor/{cid}",
             "other_uris": SEP.join(f"{BASE}/contributor/{d}" for d in merged_from[cid]),
+            "name_note": NAME_FIXES.get(cid, ("", ""))[1],
             "surname": surname,
             "forename": forename,
             "other_names": c.get("Other Names", ""),
@@ -559,6 +643,40 @@ def main():
         else:
             out["new"].append(base)
 
+    # Geschlecht: PMB (bei zugeordneten Personen), Anrede, Vorname, Rollen
+    characters = ec.groupby("contributorid").character.agg(list)
+    for kind, rows in out.items():
+        for r in rows:
+            _, title_gender = strip_title(
+                split_full_name(
+                    ec[ec.contributorid == r["ibsenstage_id"]].sortname.iloc[0]
+                )[1]
+            )
+            r["gender"], r["gender_source"] = gender_of(
+                r.get("pmb_id", ""), title_gender, r["forename"],
+                characters.get(r["ibsenstage_id"], []), pmb, by_forename,
+            )  # fmt: skip
+    # Rollen, die nur von Frauen bzw. nur von Männern gespielt wurden (nach den
+    # Personen mit bekanntem Geschlecht), bestimmen das Geschlecht der übrigen
+    role_key = lambda ch: " ".join(name_tokens(re.sub(r"\(.*?\)", "", ch)))  # noqa: E731
+    by_role = defaultdict(Counter)
+    rows = [r for v in out.values() for r in v]
+    for r in rows:
+        if r["gender"] in ("male", "female") and r["gender_source"] != "Rolle":
+            for ch in characters.get(r["ibsenstage_id"], []):
+                if role_key(ch):
+                    by_role[role_key(ch)][r["gender"]] += 1
+    for r in rows:
+        if r["gender"]:
+            continue
+        votes = Counter()
+        for ch in characters.get(r["ibsenstage_id"], []):
+            c = by_role.get(role_key(ch))
+            if c and len(c) == 1 and sum(c.values()) >= 2:
+                votes[next(iter(c))] += 1
+        if len(votes) == 1:
+            r["gender"], r["gender_source"] = next(iter(votes)), "Rolle"
+
     def write(kind, rows, first):
         # eine leere Liste (z. B. Prüfliste ganz abgearbeitet) behält ihre Spalten
         df = pd.DataFrame(rows, columns=None if rows else first + ["needed_for_new_events"])
@@ -570,10 +688,11 @@ def main():
               f"{df.needed_for_new_events.sum()}")  # fmt: skip
 
     write("uri", out["uri"], ["pmb_id", "ibsenstage_id", "uri", "surname", "forename",
-                              "pmb_name", "matched_by"])  # fmt: skip
-    write("check", out["check"], ["ibsenstage_id", "uri", "surname", "forename",
-                                  "matched_by", "pmb_candidates"])  # fmt: skip
-    write("new", out["new"], ["ibsenstage_id", "uri", "surname", "forename"])
+                              "gender", "gender_source", "pmb_name", "matched_by"])  # fmt: skip
+    write("check", out["check"], ["ibsenstage_id", "uri", "surname", "forename", "gender",
+                                  "gender_source", "matched_by", "pmb_candidates"])  # fmt: skip
+    write("new", out["new"], ["ibsenstage_id", "uri", "surname", "forename", "gender",
+                              "gender_source"])  # fmt: skip
 
     # Organisationen
     pmb_orgs = read_pmb_orgs()
@@ -679,7 +798,7 @@ def main():
                     "person_pmb_id": pid,
                     "person_ibsenstage_id": "" if pid else c.contributorid,
                     "person_status": person_state.get(c.contributorid, ""),
-                    "person_name": c.sortname,
+                    "person_name": clean_name.get(c.contributorid, c.sortname),
                     "relation": "hat mitwirkend",
                     "function": FUNCTIONS.get(c.function, c.function),
                     "character": c.character,

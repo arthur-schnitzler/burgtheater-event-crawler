@@ -71,6 +71,19 @@ ORG_PMB = {
     "33044": "630885",  # Landestheater Linz (Kleine Bühne) -> Kleine Bühne Linz
     "33081": "211366",  # Compagnia di Roma città Drammatica
     "33168": "200360",  # Compagnia Ermete Zacconi -> Ermete Zacconi mit Gesellschaft
+    # 2026-12-09 von Hand in der PMB angelegt oder zugeordnet
+    "33210": "631014",  # Agnes Sorma Ensemble
+    "33209": "142554",  # Berliner Secessionsbühne -> Secessionsbühne
+    "33192": "211366",  # Compagnia Eleonora Duse -> Compagnia Drammatica della Città di Roma
+    "32953": "631016",  # Das Ibsen-Ensemble
+    "35106": "631018",  # Das Ibsen-Ensemble (Ludwig Stärk)
+    "33212": "631020",  # Das Ibsen-Theater aus Berlin
+    "36699": "37114",  # Die Robertgesellschaft -> Robert-Bühnen
+    "33189": "631022",  # Dr. Carl Heines Ibsen-Theater
+    "33687": "631024",  # Emma Gramatica mit Ensemble
+    "36611": "631026",  # Ensemble-Gastspiel der deutschösterreichischen Bühnen Wiens
+    "32955": "631028",  # Ensemble-Gastspiel der königlich württembergischen Hoffschauspieler
+    "33068": "631030",  # Ensemble-Gastspiel unter Leitung des Direktors Julius Fiala
 }
 NEW_ORG_SAME = {
     "33912": "33882",  # Vereinigte Städtische Bühnen Graz = Vereinigte städtische Theater Graz

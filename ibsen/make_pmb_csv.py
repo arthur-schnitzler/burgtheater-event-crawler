@@ -347,6 +347,24 @@ TITLE_GENDER = {
     "mr.": "male", "hr.": "male", "herr": "male", "sig.": "male", "signor": "male",
 }  # fmt: skip
 PMB_SEX = {"male": "male", "female": "female", "transgender": "other"}
+# von Hand, wo keine andere Quelle greift (eindeutige Vornamen, die in der PMB
+# zu selten vorkommen)
+GENDER_OVERRIDES = {
+    "446793": "female",  # Sonja Ambach
+    "443408": "female",  # Helmine Fick
+    "460974": "female",  # Ila Gerold
+    "444024": "female",  # Bella Gerzhofer
+    "460704": "female",  # Herma Hart
+    "445056": "male",  # Ingo Krauß
+    "460705": "female",  # Lia Lussin
+    "515924": "female",  # Fanni Mannjung
+    "503847": "female",  # Lia Meinrad
+    "515920": "female",  # Adeline Nicoletti
+    "460620": "female",  # Lottie Rothe
+    "442741": "male",  # Rudi Stehle
+    "445070": "male",  # Edi Wolf
+    "440451": "female",  # Auguste Zinck
+}
 
 
 def strip_title(forename):
@@ -680,6 +698,10 @@ def main():
                 votes[next(iter(c))] += 1
         if len(votes) == 1:
             r["gender"], r["gender_source"] = next(iter(votes)), "Rolle"
+    for r in rows:
+        if not r["gender"] and r["ibsenstage_id"] in GENDER_OVERRIDES:
+            r["gender"] = GENDER_OVERRIDES[r["ibsenstage_id"]]
+            r["gender_source"] = "von Hand"
 
     def write(kind, rows, first):
         # eine leere Liste (z. B. Prüfliste ganz abgearbeitet) behält ihre Spalten

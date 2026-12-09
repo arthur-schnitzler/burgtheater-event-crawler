@@ -14,6 +14,8 @@ Ausgabe in ibsen/data/pmb/import/:
   events_new.csv     neu anzulegende Aufführungen
   event_persons.csv  Besetzung: Person -> Aufführung (neu oder vorhanden),
                      ohne Verknüpfungen, die die PMB schon hat
+  add-uris-to-pmb.csv  alle schon vorhandenen Entitäten (Personen, Werke, Orte,
+                     Aufführungen), an die nur die IbsenStage-URI kommt
 
 Eine IbsenStage-Produktion hat mehrere Termine (Premiere, Letztdatum, Daten aus
 dem Freitext); jeder Termin ist eine PMB-Aufführung. Die URI ist die Event-Seite
@@ -173,6 +175,13 @@ PLACE_ORGANISERS = {
     "633": ("37179", "Kammerspiele Wien"),
     "280": ("339979", "Volksbühne (Wien)"),
 }
+
+
+# Spielstätte mit mehreren PMB-Orten: welcher Ort die URI bekommt
+VENUE_URI_PLACE = {
+    "12622": "630887",  # Stadttheater Klagenfurt: IbsenStage-Adresse Theaterplatz 4
+}
+DOMAIN = "ibsenstage"
 
 
 def place_for(venueid, date):
@@ -852,6 +861,28 @@ def main():
                        ("event_persons", links)):  # fmt: skip
         pd.DataFrame(rows).to_csv(OUT / f"{name}.csv", index=False)
         print(f"{name}.csv: {len(rows)}")
+
+    # nur URIs ergänzen: Personen, Werke, Orte, Aufführungen
+    place_rows = places[places.pmb_place_id != ""]
+    place_rows = place_rows[
+        (place_rows.uri_unique == 1)
+        | (place_rows.pmb_place_id == place_rows.venueid.map(VENUE_URI_PLACE))
+    ]
+    uris = pd.concat(
+        [
+            pd.DataFrame(out["uri"])[["pmb_id", "uri"]],
+            w[["pmb_work_id", "url"]].set_axis(["pmb_id", "uri"], axis=1),
+            place_rows[["pmb_place_id", "uri"]].set_axis(["pmb_id", "uri"], axis=1),
+            pd.DataFrame(events_uri)[["pmb_event_id", "uri"]].set_axis(
+                ["pmb_id", "uri"], axis=1
+            ),
+        ]
+    ).drop_duplicates()
+    assert not uris.uri.duplicated().any(), "eine URI für mehrere PMB-Entitäten"
+    uris.set_axis(["pmb", "URI"], axis=1).assign(domain=DOMAIN).to_csv(
+        OUT / "add-uris-to-pmb.csv", index=False
+    )
+    print(f"add-uris-to-pmb.csv: {len(uris)}")
     print("\nOrte:")
     print(places[["venueid", "pmb_place_id", "pmb_or_new_name", "events"]]
           .to_string(index=False))  # fmt: skip

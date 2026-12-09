@@ -65,6 +65,7 @@ PERSON_OVERRIDES = {
     "426902": "11798",  # Henrik Ibsen
     "437720": "neu",  # Schiff [I], Kinderdarsteller (Ivar), Volkstheater 1894
     "437721": "neu",  # Schiff [II], Kinderdarsteller (Bob), Volkstheater 1894
+    "491906": "630995",  # Bruno Schönfeld (IbsenStage "Brune Schoenfeld")
 }
 
 # IbsenStage-Einträge, die keine Person sind
@@ -568,7 +569,9 @@ def main():
             continue
         if cid in PERSON_OVERRIDES:
             p = PERSON_OVERRIDES[cid]
-            out["uri"].append({"pmb_id": p, **base, "pmb_name": pmb[p]["label"],
+            # die Nummer kann neuer sein als der Export
+            out["uri"].append({"pmb_id": p, **base,
+                               "pmb_name": pmb.get(p, {}).get("label", ""),
                                "matched_by": "override"})  # fmt: skip
             continue
         # Entscheidungen aus der Prüfliste (pruefliste.html)

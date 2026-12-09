@@ -180,6 +180,7 @@ PLACE_ORGANISERS = {
 # Spielstätte mit mehreren PMB-Orten: welcher Ort die URI bekommt
 VENUE_URI_PLACE = {
     "12622": "630887",  # Stadttheater Klagenfurt: IbsenStage-Adresse Theaterplatz 4
+    "13591": "19",  # Wiener Stadttheater: Seilerstätte (bis 1884)
 }
 DOMAIN = "ibsenstage"
 

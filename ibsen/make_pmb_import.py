@@ -84,10 +84,19 @@ ORG_PMB = {
     "36611": "631026",  # Ensemble-Gastspiel der deutschösterreichischen Bühnen Wiens
     "32955": "631028",  # Ensemble-Gastspiel der königlich württembergischen Hoffschauspieler
     "33068": "631030",  # Ensemble-Gastspiel unter Leitung des Direktors Julius Fiala
+    "33596": "631014",  # Gastspiel Agnes Symra (Tippfehler) -> Agnes-Sorma-Ensemble
+    "33211": "631035",  # Gustav Lindemanns Ibsen-Theater
+    "33220": "631037",  # Internationale Tournee Maria Rehoff
+    "33830": "631040",  # Landes-Theater Graz
+    "33587": "631043",  # Münchner Hoftheater-Ensemble -> Königlich Bayerische Hoftheater
+    "33174": "45434",  # Neues Theater Berlin -> Neues Theater [Berlin]
+    "32696": "631045",  # Suzanne Després Company -> Suzanne-Desprès-Gesellschaft
+    "33882": "631047",  # Vereinigte städtische Theater Graz
+    "33912": "631047",  # Vereinigte Städtische Bühnen Graz
 }
-NEW_ORG_SAME = {
-    "33912": "33882",  # Vereinigte Städtische Bühnen Graz = Vereinigte städtische Theater Graz
-}
+# IbsenStage-Namen, die als Namensvariante an die PMB-Institution gehen
+ORG_VARIANT = {"33912"}
+NEW_ORG_SAME = {}
 
 LANGUAGES = {"Italian": "Italienisch", "French": "Französisch", "Czech": "Tschechisch",
              "Polish": "Polnisch", "English": "Englisch", "Norwegian": "Norwegisch"}  # fmt: skip
@@ -245,6 +254,8 @@ def main():
             org_ref[o.name] = pid
             row = rows.setdefault(pid, {"domain": DOMAIN, "domain_uri": [],
                                         "pmb_id": pid, "name": names[pid]})  # fmt: skip
+            if o.ibsenstage_id in ORG_VARIANT:
+                row["label_institution_namensvariante"] = o.name
         else:
             main_id = NEW_ORG_SAME.get(o.ibsenstage_id, o.ibsenstage_id)
             main = orgs[orgs.ibsenstage_id == main_id].iloc[0]

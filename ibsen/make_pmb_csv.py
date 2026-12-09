@@ -60,20 +60,22 @@ IGNORE_EVENTS = {
     "100653",  # Gespenster 1918, Ort nur "Austria"
 }
 
-# IbsenStage-Person -> PMB, von Hand festgelegt
+# IbsenStage-Person -> PMB-Nummer oder 'neu', von Hand festgelegt
 PERSON_OVERRIDES = {
     "426902": "11798",  # Henrik Ibsen
+    "437720": "neu",  # Schiff [I], Kinderdarsteller (Ivar), Volkstheater 1894
+    "437721": "neu",  # Schiff [II], Kinderdarsteller (Bob), Volkstheater 1894
 }
 
 # IbsenStage-Einträge, die keine Person sind
 IGNORE_CONTRIBUTORS = {
     "444136",  # "Nach der Übersetzung der großen Gesamt-Ausgabe (1898-1904)"
 }
-# verdrehte Namen in IbsenStage: Sortiername "Nachname, Vorname" und Namenszusatz
+# verdrehte Namen in IbsenStage: richtiger Sortiername "Nachname, Vorname"
 NAME_FIXES = {
-    "437720": ("Schiff, ", "I"),  # IbsenStage "I, Schiff"
-    "437721": ("Schiff, ", "II"),  # IbsenStage "II, Schiff"
-    "450176": ("De Bosis, ", ""),  # IbsenStage "Bosis, De, -"
+    "437720": "Schiff [I], ",  # IbsenStage "I, Schiff"
+    "437721": "Schiff [II], ",  # IbsenStage "II, Schiff"
+    "450176": "De Bosis, ",  # IbsenStage "Bosis, De, -"
 }
 
 # Dubletten in IbsenStage: zweiter Eintrag -> Eintrag, unter dem die Person
@@ -439,7 +441,7 @@ def main():
     events = events[~events.eventid.isin(IGNORE_EVENTS)]
     ec = ec[~ec.eventid.isin(IGNORE_EVENTS)
             & ~ec.contributorid.isin(IGNORE_CONTRIBUTORS)].copy()
-    for cid, (sortname_fixed, _) in NAME_FIXES.items():
+    for cid, sortname_fixed in NAME_FIXES.items():
         ec.loc[ec.contributorid == cid, "sortname"] = sortname_fixed
     merged_from = defaultdict(list)
     for dup, main_id in SAME_PERSON.items():
@@ -527,7 +529,6 @@ def main():
             "ibsenstage_id": cid,
             "uri": f"{BASE}/contributor/{cid}",
             "other_uris": SEP.join(f"{BASE}/contributor/{d}" for d in merged_from[cid]),
-            "name_note": NAME_FIXES.get(cid, ("", ""))[1],
             "surname": surname,
             "forename": forename,
             "other_names": c.get("Other Names", ""),
@@ -543,6 +544,9 @@ def main():
             "needed_for_new_events": int(bool(set(evs) & to_import)),
         }
 
+        if PERSON_OVERRIDES.get(cid) == "neu":
+            out["new"].append(base)
+            continue
         if cid in PERSON_OVERRIDES:
             p = PERSON_OVERRIDES[cid]
             out["uri"].append({"pmb_id": p, **base, "pmb_name": pmb[p]["label"],
